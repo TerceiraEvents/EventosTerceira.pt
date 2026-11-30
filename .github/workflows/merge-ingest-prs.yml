@@ -13,7 +13,6 @@ on:
       - ingest Museu de Angra events
       - ingest Ticketline events
       - ingest touradas calendar
-      - ingest Visit Azores events
       - ingest Whatson Azores events
     types: [completed]
   schedule:
