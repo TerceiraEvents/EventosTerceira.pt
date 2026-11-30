@@ -29,70 +29,9 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), os.pardir))
 
 import icalendar
 import ingest_cmah
-import ingest_jsonld
 import ingest_touradas
 import yaml
 from ingest_common import format_event_yaml, listing_kind
-
-
-class JsonLdHarvesterTests(unittest.TestCase):
-    def test_extracts_single_event_block(self):
-        html = textwrap.dedent(
-            """\
-            <html><head><script type="application/ld+json">
-            {"@type": "Event", "name": "Concerto em Terceira",
-             "startDate": "2026-07-15T21:00",
-             "location": {"name": "Teatro Angrense",
-                          "address": {"streetAddress": "Rua X",
-                                      "addressLocality": "Angra do Heroísmo",
-                                      "postalCode": "9700-073"}},
-             "url": "https://example.com/concerto"}
-            </script></head><body></body></html>
-            """
-        )
-        objs = list(ingest_jsonld._iter_jsonld_objects(html))
-        self.assertEqual(len(objs), 1)
-        self.assertTrue(ingest_jsonld._is_event(objs[0]))
-        start = ingest_jsonld._parse_start("2026-07-15T21:00")
-        self.assertEqual(start, (dt.date(2026, 7, 15), "21:00"))
-
-    def test_filters_by_region_keyword(self):
-        html = textwrap.dedent(
-            """\
-            <html><script type="application/ld+json">[
-              {"@type":"Event","name":"Festa em São Miguel","startDate":"2026-08-01",
-               "location":{"name":"Ponta Delgada"}},
-              {"@type":"Event","name":"Festa em Terceira","startDate":"2026-08-02",
-               "location":{"name":"Angra do Heroísmo"}}
-            ]</script></html>
-            """
-        )
-        from ingest_jsonld import JsonLdSource, harvest
-
-        # Patch fetch to return our fixture instead of hitting the network.
-        original_fetch = ingest_jsonld.fetch
-        ingest_jsonld.fetch = lambda url: html  # type: ignore[assignment]
-        try:
-            events = harvest(JsonLdSource(slug="test.example", listing_url="https://x/y"))
-        finally:
-            ingest_jsonld.fetch = original_fetch
-        names = [e["name"] for e in events]
-        self.assertEqual(names, ["Festa em Terceira"])
-
-    def test_handles_graph_wrapper(self):
-        html = textwrap.dedent(
-            """\
-            <script type="application/ld+json">
-            {"@context":"https://schema.org","@graph":[
-              {"@type":"Event","name":"E1","startDate":"2026-09-01"},
-              {"@type":"WebPage","name":"home"}
-            ]}
-            </script>
-            """
-        )
-        objs = list(ingest_jsonld._iter_jsonld_objects(html))
-        events = [o for o in objs if ingest_jsonld._is_event(o)]
-        self.assertEqual(len(events), 1)
 
 
 class TouradasParserTests(unittest.TestCase):

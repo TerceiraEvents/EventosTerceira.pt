@@ -52,7 +52,7 @@ class WatchdogTests(unittest.TestCase):
 
     def test_config_matches_scheduled_workflows(self):
         windows = json.loads(watchdog.CONFIG.read_text())["windows"]
-        self.assertEqual(len(windows), 6)
+        self.assertEqual(len(windows), 5)
         for window in windows:
             workflow = Path(".github/workflows") / window["workflow"]
             cron = re.search(r'cron: "(\d+) (\d+) \* \* \*"', workflow.read_text())

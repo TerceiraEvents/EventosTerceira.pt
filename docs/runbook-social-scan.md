@@ -57,7 +57,6 @@ Use this as a maintained starting list for Angra and Praia scans. It is not a gu
 | Ticketline | Angra + Praia | Useful for paid shows. Multi-session event pages can be assigned the wrong city/date by the current parser, so verify the Terceira session manually before adding it. |
 | Songkick + Bandsintown | Angra/Terceira | Secondary music discovery. Bandsintown exposed more current local listings than Songkick on 2026-09-04. Confirm the date and venue with the artist, promoter, or venue. |
 | Eventbrite + Shotgun | Terceira | Discovery for organizer-posted workshops, festivals, and independent arts. Expect bot/rate limits and verify local venue details. |
-| Visit Azores | All islands | The configured `/en/events` URL returned 404 on 2026-09-04. Do not count it as scanned until a replacement endpoint is found. |
 | Touradas à corda | Terceira | Covered by `ingest-touradas.yml`. Do not transcribe manually unless the workflow is broken. |
 | Ilha Terceira - Eventos Facebook group | Terceira | Community discovery only. Report explicitly when the group feed could not be scanned completely. |
 | Cine-Clube da Ilha Terceira (`@cineclubedailhaterceira`) | Angra | First-party cinema source. Use its season announcement plus the CMAH season page; enter the actual dated screenings rather than a generic every-Sunday recurrence. |
@@ -463,7 +462,6 @@ These sources have configured daily GitHub Actions workflows. Configuration or a
 | Ticketline (Angra + Praia) | `ingest-ticketline.yml` | Reachable; the 2026-10-08 dry-run found candidates and parse failures, and multi-session pages still require manual city/date verification |
 | Museu de Angra do Heroísmo | `ingest-museu-angra.yml` | 2026-10-10: dated native archives verified in Chrome; unattended HTTP 403. The tested repair reports degraded status and exits 1 without editing YAML |
 | Câmara Municipal Praia da Vitória | `ingest-cmpv.yml` | 2026-10-10: repaired adapter reads the real public agenda, all linked pages, details, and calendar IDs; 16 cards and 4 upcoming cultural duplicates in the live dry-run |
-| Visit Azores | `ingest-visit-azores.yml` | Configured events URL returned 404 |
 | Whatson Azores (government) | `ingest-whatson-azores.yml` | 2026-10-10: repaired adapter reads all 11 advertised website-data pages; 208 records, 24 Terceira records, 25 sessions; 22 duplicates and 2 candidates before manual reconciliation |
 | Touradas à corda | `ingest-touradas.yml` | Keep as the canonical automated source and spot-check Actions |
 

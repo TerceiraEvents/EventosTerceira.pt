@@ -78,9 +78,9 @@ introduce jargon without a demonstrated benefit.
 
 ## Event ingestion pipeline
 
-- Seven ingest workflows (`.github/workflows/ingest-*.yml`, scripts
+- Six ingest workflows (`.github/workflows/ingest-*.yml`, scripts
   `scripts/ingest_*.py`) read CMAH, CMPV, Museu de Angra, Ticketline,
-  parish touradas, Visit Azores and Azores What's On. Six run daily on a
+  parish touradas and Azores What's On. Five run daily on a
   schedule; the Museu de Angra workflow runs only by `workflow_dispatch`
   while the source site's Cloudflare managed challenge blocks automated
   requests. They append new events to the end of

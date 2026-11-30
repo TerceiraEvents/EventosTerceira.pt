@@ -190,7 +190,7 @@ class WorkflowContractTests(unittest.TestCase):
             f for f in os.listdir(WORKFLOWS)
             if f.startswith("ingest-") and f.endswith(".yml")
         )
-        self.assertEqual(len(names), 7)
+        self.assertEqual(len(names), 6)
         for name in names:
             with self.subTest(workflow=name):
                 data = load_workflow(name)

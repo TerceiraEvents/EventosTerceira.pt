@@ -1,8 +1,7 @@
 """Translate ingested event titles and descriptions into the other locale.
 
-The ingest sources publish a single language (Portuguese, except Visit
-Azores which lists in English) while ``test_event_locales.py`` requires
-both locales per event. This module calls an OpenAI-compatible
+The ingest sources publish in Portuguese while ``test_event_locales.py``
+requires both locales per event. This module calls an OpenAI-compatible
 chat-completions endpoint, configured by the environment variables in
 ``ENV_VARS``, for the missing language and stores it in the explicit
 ``_en`` / ``_pt`` sibling field; the bare ``name`` / ``description``
