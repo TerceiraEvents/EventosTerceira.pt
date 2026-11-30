@@ -14108,3 +14108,37 @@ Come join us and support our festivities!"
   - exhibition
 
   id: b197a59b-ec3b-4340-ab77-1eef2f68cde4
+
+# Auto-ingested from CMAH (2026-11-30)
+- date: 2026-12-01
+  name: "Lançamento de livro: «Não é Fácil Deixar de Ser Outono»"
+  name_en: "Book launch: «Não é Fácil Deixar de Ser Outono»"
+  venue: Centro Interpretativo de Angra do Heroísmo
+  address: "Rua do Marquês, Angra do Heroísmo, 9700-143"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Interpretativo%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "20:30"
+  description: "O Centro Interpretativo de Angra do Heroísmo acolhe, no dia 1 de dezembro de 2026, terça-feira, às 20h30, o lançamento do livro «Não é Fácil Deixar de Ser Outono», de José Júlio Rocha. Integrada na 1.ª edição do Monte Brasil Festival – Festival Internacional de Literatura e História, a iniciativa contará com a apresentação de Joel Neto e Marta Cruz, num encontro que convida à descoberta de uma nova obra e ao diálogo em torno da literatura. Entrada livre."
+  description_en: "The Angra do Heroísmo Interpretation Centre will host the launch of the book «Não é Fácil Deixar de Ser Outono», by José Júlio Rocha, on Tuesday, 1 December 2026, at 8:30 p.m. Part of the 1st edition of Monte Brasil Festival – International Literature and History Festival, the event will feature presentations by Joel Neto and Marta Cruz, in a gathering that invites attendees to discover a new work and engage in dialogue around literature. Free entry."
+  source_url: https://angradoheroismo.pt/evento/lancamento-de-livro-nao-e-facil-deixar-de-ser-outono/
+  source_uid: "2072@angradoheroismo.pt"
+  tags:
+  - literature
+
+  id: 309fd90a-77a7-4f86-a759-f1c77e78718f
+- date: 2026-12-13
+  end_date: 2026-12-31
+  kind: exhibition
+  name: "Exposição Products of a Possible World"
+  name_en: "Exhibition Products of a Possible World"
+  venue: Casa do Sal
+  address: "Estrada Gaspar Corte-Real, Angra do Heroísmo, 9700-030"
+  map_url: https://www.google.com/maps/search/?api=1&query=Casa%20do%20Sal%20Angra%20do%20Hero%C3%ADsmo
+  time: "16:00"
+  description: "🎨 EXPOSIÇÃO | Products of a Possible World de Paulo Ávila Sousa A Oficina d'Angra apresenta, na Casa do Sal, a exposição Products of a Possible World, uma proposta artística onde objecto, marca, design e ficção se cruzam de forma inesperada. Partindo da transformação e da reinvenção de objectos, Paulo Ávila Sousa cria peças e universos visuais que habitam a fronteira entre arte e produto, convidando-nos a questionar ideias de valor, identidade e consumo. Entre o funcional e o absurdo, o…"
+  description_en: "🎨 EXHIBITION | Products of a Possible World by Paulo Ávila Sousa Oficina d'Angra presents, at Casa do Sal, the exhibition Products of a Possible World, an artistic proposal where object, brand, design and fiction intersect in an unexpected way. Starting from the transformation and reinvention of objects, Paulo Ávila Sousa creates pieces and visual universes that inhabit the boundary between art and product, inviting us to question ideas of value, identity and consumption. Between the functional and the absurd, the…"
+  source_url: https://angradoheroismo.pt/evento/exposicao-products-of-a-possible-world/
+  source_uid: "2071@angradoheroismo.pt"
+  tags:
+  - exhibition
+
+  id: 241ba5be-043b-4e42-a4e9-850bd8942c5d
