@@ -14142,3 +14142,61 @@ Come join us and support our festivities!"
   - exhibition
 
   id: 241ba5be-043b-4e42-a4e9-850bd8942c5d
+
+# Auto-ingested from Ticketline (2026-12-02)
+- date: 2026-12-06
+  name: "Os Gatos da Cidade"
+  name_en: "The City Cats"
+  venue: Auditório Ramo Grande - Açores
+  map_url: https://www.google.com/maps/search/?api=1&query=Audit%C3%B3rio%20Ramo%20Grande%20-%20A%C3%A7ores%20Angra%20do%20Hero%C3%ADsmo
+  time: "16:30"
+  source_url: https://www.ticketline.pt/evento/os-gatos-da-cidade-109908
+  source_uid: "109908@ticketline.pt"
+
+  id: 147335a7-6117-441b-8d57-0b5dd26d31e0
+- date: 2026-12-13
+  name: "OS GATOS DA CIDADE... Uma Cidade para Todos!"
+  name_en: "OS GATOS DA CIDADE... Uma Cidade para Todos!"
+  venue: Teatro Angrense
+  address: Angra do Heroísmo
+  map_url: https://www.google.com/maps/search/?api=1&query=Teatro%20Angrense%20Angra%20do%20Hero%C3%ADsmo
+  time: "16:30"
+  description: "A cidade acorda em penumbra e, nas sombras, escondem-se todas as comunidades felinas. Primeiro conhecemos os Gatos de Veludo, a aristocracia que ocupa o centro nobre, limpo e seguro. Depois os Gatos dos Becos, traquinas, astutos e imprevisíveis. A seguir os Gatos dos Telhados, livres e unidos, para quem ninguém dança sozinho. Nas margens, quase invisíveis, estão os Filhotinhos e seus Maninhos, a ternura e a fragilidade da cidade."
+  description_en: "The city wakes in the half-light and, in the shadows, all the feline communities are hiding. First we meet the Velvet Cats, the aristocracy who occupy the noble, clean and safe centre. Then the Alley Cats, mischievous, cunning and unpredictable. Next, the Rooftop Cats, free and united, for whom no one dances alone. On the fringes, almost invisible, are the Little Kittens and their Little Brothers, the city’s tenderness and fragility."
+  source_url: https://www.ticketline.pt/evento/os-gatos-da-cidade-uma-cidade-para-todos-109682
+  source_uid: "109682@ticketline.pt"
+
+  id: ae1a6aae-ba66-470c-8fda-90e672f5fca8
+- date: 2026-12-18
+  name: "À PROCURA DE VIOLANTE"
+  name_en: "IN SEARCH OF VIOLANTE"
+  venue: C.C.C. Angra Do Heroísmo - Grande Auditório
+  map_url: https://www.google.com/maps/search/?api=1&query=C.C.C.%20Angra%20Do%20Hero%C3%ADsmo%20-%20Grande%20Audit%C3%B3rio%20Angra%20do%20Hero%C3%ADsmo
+  time: "21:30"
+  source_url: https://www.ticketline.pt/evento/a-procura-de-violante-110114
+  source_uid: "110114@ticketline.pt"
+
+  id: 569867ad-19ba-4d5d-8631-f1b9d4112cfb
+- date: 2026-12-20
+  name: "ASTÉRIX: O REINO DA NÚBIA"
+  name_en: "ASTÉRIX: O REINO DA NÚBIA"
+  venue: Auditório Ramo Grande - Açores
+  map_url: https://www.google.com/maps/search/?api=1&query=Audit%C3%B3rio%20Ramo%20Grande%20-%20A%C3%A7ores%20Angra%20do%20Hero%C3%ADsmo
+  time: "15:00"
+  description: "Os irredutíveis gauleses são transformados em crianças inofensivas quando um raro elixir dajuventude cai acidentalmente na poção mágica. Para encontrarem o antídoto e salvarem a aldeiado ataque dos romanos, Astérix e Obélix embarcam numa louca aventura até ao reino distanteda Núbia"
+  description_en: "The irreducible Gauls are turned into harmless children when a rare youth elixir accidentally falls into the magic potion. To find the antidote and save the village from the Romans’ attack, Asterix and Obelix set off on a crazy adventure to the distant kingdom of Nubia"
+  source_url: https://www.ticketline.pt/evento/asterix-o-reino-da-nubia-110024
+  source_uid: "110024@ticketline.pt"
+
+  id: b99a57e8-81d0-4a24-9ad0-79adb7de1508
+- date: 2026-12-31
+  name: "MEGA REVÉILLON 2027"
+  name_en: "MEGA NEW YEAR’S EVE 2027"
+  venue: Praça De Toiros Ilha Terceira
+  address: Angra do Heroísmo
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20De%20Toiros%20Ilha%20Terceira%20Angra%20do%20Hero%C3%ADsmo
+  time: "23:00"
+  source_url: https://www.ticketline.pt/evento/mega-reveillon-2027-110256
+  source_uid: "110256@ticketline.pt"
+
+  id: d8a64d8c-ec9b-4a2c-88c2-82376786e9e3
