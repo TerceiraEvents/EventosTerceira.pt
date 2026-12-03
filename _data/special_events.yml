@@ -14212,3 +14212,21 @@ Come join us and support our festivities!"
   source_url: https://whatson.azores.gov.pt/evento/viii-bio-feira/
   source_uid: "sdq95qhGXs0ufNMS:2026-12-04@whatson.azores.gov.pt"
   id: 804db76c-beec-425f-a206-69c7cd4b18f4
+
+# Auto-ingested from CMAH (2026-12-03)
+- date: 2026-12-08
+  name: "Concerto: Trio de Trompete, Soprano e Piano – «Do Barroco ao Contemporâneo»"
+  name_en: "Concert: Trumpet, Soprano and Piano Trio – «Do Barroco ao Contemporâneo»"
+  venue: Centro Cultural e de Congressos de Angra do Heroísmo
+  address: "Canada Nova, Angra do Heroísmo, 9700-130"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Cultural%20e%20de%20Congressos%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "18:00"
+  description: "O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, no dia 8 de dezembro de 2026, terça-feira, às 18h00, o concerto «Do Barroco ao Contemporâneo», integrado na Temporada de Música Clássica 2026. A iniciativa reúne Alla Lanova, soprano, Paulo Borges, trompete, e Olga Lysa, piano, num programa que percorre diferentes períodos e linguagens musicais, proporcionando ao público um momento de apreciação e valorização da música clássica. Entrada livre."
+  description_en: "The Centro Cultural e de Congressos de Angra do Heroísmo welcomes, on 8 December 2026, Tuesday, at 18:00, the concert «Do Barroco ao Contemporâneo», part of the 2026 Classical Music Season. The event brings together Alla Lanova, soprano, Paulo Borges, trumpet, and Olga Lysa, piano, in a programme that explores different periods and musical styles, offering the audience a moment to enjoy and appreciate classical music. Free admission."
+  source_url: https://angradoheroismo.pt/evento/concerto-trio-de-trompete-soprano-e-piano-do-barroco-ao-contemporaneo/
+  source_uid: "2082@angradoheroismo.pt"
+  tags:
+  - live-music
+
+  id: 14cc551c-92f7-43de-b136-72068c896181
+  locality: angra
