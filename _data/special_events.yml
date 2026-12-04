@@ -14230,3 +14230,38 @@ Come join us and support our festivities!"
 
   id: 14cc551c-92f7-43de-b136-72068c896181
   locality: angra
+
+# Auto-ingested from CMAH (2026-12-04)
+- date: 2026-12-09
+  name: "84.º Aniversário do Instituto Histórico da Ilha Terceira e entrega do Prémio de Mérito IHIT 2026"
+  name_en: "84th Anniversary of Instituto Histórico da Ilha Terceira and presentation of the IHIT 2026 Merit Award"
+  venue: Paços do Concelho de Angra do Heroísmo
+  address: "Praça Velha, Angra do Heroísmo, 9701-857"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pa%C3%A7os%20do%20Concelho%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "20:00"
+  description: "O Salão Nobre dos Paços do Concelho acolhe, no dia 9 de dezembro de 2026, quarta-feira, às 20h00, a cerimónia comemorativa do 84.º aniversário do Instituto Histórico da Ilha Terceira, promovida pelo Município de Angra do Heroísmo e pelo Instituto Histórico da Ilha Terceira. A iniciativa assinala o percurso e o contributo desta instituição para o estudo, a preservação e a divulgação da história e do património cultural da ilha Terceira, integrando igualmente a entrega do Prémio de Mérito IHIT…"
+  description_en: "Salão Nobre dos Paços do Concelho hosts, on December 9, 2026, Wednesday, at 8:00 p.m., the ceremony celebrating the 84th anniversary of Instituto Histórico da Ilha Terceira, promoted by Município de Angra do Heroísmo and Instituto Histórico da Ilha Terceira. The event marks the history and contribution of this institution to the study, preservation and promotion of the history and cultural heritage of Terceira Island, and also includes the presentation of the IHIT Merit Award…"
+  source_url: https://angradoheroismo.pt/evento/84-o-aniversario-do-instituto-historico-da-ilha-terceira-e-entrega-do-premio-de-merito-ihit-2026/
+  source_uid: "2083@angradoheroismo.pt"
+  tags:
+  - literature
+
+  id: 7e3fc283-032d-4dce-857c-132990dd53a2
+- date: 2027-01-23
+  end_date: 2027-01-24
+  name: "Carnaval Sénior 2027 no Teatro Angrense"
+  name_en: "Senior Carnival 2027 at Teatro Angrense"
+  venue: Teatro Angrense
+  address: "Rua da Esperança, n.º 48-52, Angra do Heroísmo, 9700-073"
+  map_url: https://www.google.com/maps/search/?api=1&query=Teatro%20Angrense%20Angra%20do%20Hero%C3%ADsmo
+  time: "16:00"
+  description: "O Teatro Angrense acolhe, nos dias 23 de janeiro de 2027, sábado, às 17h00, e 24 de janeiro de 2027, domingo, às 16h00, o Carnaval Sénior 2027, que se estreia neste emblemático espaço cultural de Angra do Heroísmo. Entrada gratuita, mediante levantamento obrigatório de bilhete, limitado a 5 bilhetes por pessoa e por dia. Levantamento de bilhetes Bilhetes disponíveis a partir de 11 de janeiro de 2027. Locais de levantamento Centro de Atendimento Integrado da Câmara Municipal de Angra do…"
+  description_en: "Teatro Angrense hosts, on 23 January 2027, Saturday, at 17:00, and 24 January 2027, Sunday, at 16:00, Senior Carnival 2027, making its debut in this iconic cultural venue in Angra do Heroísmo. Free admission, with mandatory ticket collection, limited to 5 tickets per person and per day. Ticket collection Tickets available from 11 January 2027. Ticket collection locations Integrated Customer Service Centre of the Municipal Council of Angra do…"
+  source_url: https://angradoheroismo.pt/evento/carnaval-senior-2027-no-teatro-angrense/
+  source_uid: "2084@angradoheroismo.pt"
+  tags:
+  - bullfighting
+  - live-music
+  - theater
+
+  id: 873b985f-dbf4-49c2-b2ae-dcb582385df7
