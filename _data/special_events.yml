@@ -14265,3 +14265,18 @@ Come join us and support our festivities!"
   - theater
 
   id: 873b985f-dbf4-49c2-b2ae-dcb582385df7
+
+# Start date from the source record's own datetime_start_date (2026-12-01) and its
+# "vitrinecuriosidades_dez26" asset name; the public label prints only "Até 3 de janeiro".
+- date: 2026-12-01
+  id: e7ecfa59-a8e9-40b5-b901-1a0cdda73ab4
+  end_date: 2027-01-03
+  kind: exhibition
+  name: "Vitrine de Curiosidades – Contador de Células Adams"
+  name_en: "Curiosity Showcase: Adams Cell Counter"
+  venue: Museu de Angra do Heroísmo
+  address: "Ladeira de São Francisco, 9700-181 Angra do Heroísmo"
+  description: "The museum's Curiosity Showcase series presents a cell counter made by the American company Clay-Adams Co. Inc. The instrument could count and record eight types of blood cells using individual keys and dedicated readouts. From the 1970s and 1980s onward, faster and more practical systems put such counters out of general use. The piece belongs to the Science and Technology Management Unit of the Museum of Angra do Heroísmo, held in the Dr. Henrique Henriques Flores laboratory reserve. Displayed in the Edifício de São Francisco, Sala Memórias, until 3 January 2027, during museum opening hours. Entry with ticket purchase."
+  description_pt: "A rubrica Vitrine de Curiosidades do Museu de Angra do Heroísmo apresenta um contador de células produzido pela empresa norte-americana Clay-Adams Co. Inc. Este equipamento permitia contar e registar oito tipos de células sanguíneas, através de teclas individuais e visores próprios. A partir das décadas de 1970 e 1980, a introdução de sistemas mais rápidos e práticos contribuiu para que estes contadores deixassem de ter um uso generalizado. A peça integra a Unidade de Gestão de Ciência e Tecnologia do Museu de Angra do Heroísmo, na reserva Laboratório Dr. Henrique Henriques Flores. Exibida no Edifício de São Francisco, Sala Memórias, até 3 de janeiro de 2027, durante o horário de funcionamento do museu. Acesso mediante aquisição de ingresso."
+  source_url: https://whatson.azores.gov.pt/evento/vitrine-de-curiosidades-contador-de-celulas-adams/
+  tags: [exhibition]
