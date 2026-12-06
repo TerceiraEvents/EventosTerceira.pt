@@ -8,7 +8,7 @@ The Museu, CMPV, and What's On adapters use `ingest_health.run_ingester` for rec
 | CMPV | `index.php?op=agenda`, linked pagination, and agenda detail IDs | Listing dates verified against details; touradas belong to their dedicated adapter; venue and time come from the event body |
 | What's On | Public Bondlayer website structure and the website's `repeater.bondlayer.com/fetch` read-only data query | Every advertised page; explicit Terceira island references; Portuguese displayed dates and venue names; discrete dates produce separate records |
 
-What's On CMS timestamps can represent publication or administrative dates. The adapter uses the published date label for event dates and explicitly printed times for session times. An end-only exhibition needs a previously verified start in the canonical YAML. Recurring programmes are recorded as review warnings and belong in weekly data or dated session listings.
+What's On CMS timestamps can represent publication or administrative dates. The adapter uses the published date label for event dates and explicitly printed times for session times. An end-only exhibition needs a previously verified start in the canonical YAML; when none is found, the listing is rejected with a review warning instead of failing the run. Recurring programmes are recorded as review warnings and belong in weekly data or dated session listings.
 
 Museum HTTP requests can be blocked by the source's Cloudflare challenge even when the public pages are readable in Chrome. Such a run is degraded and fails with a health artifact. Use the browser for the manual audit and compare official tourism listings; an automated museum feed requires access permitted by the source operator.
 
