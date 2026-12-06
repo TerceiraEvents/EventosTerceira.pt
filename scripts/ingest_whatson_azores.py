@@ -134,6 +134,10 @@ def fetch_records(health: SourceHealth) -> tuple[list[dict], dict]:
     raise SourceError("What’s On: pagination cap reached before completion")
 
 
+class UnknownEndOnlyError(SourceError):
+    """An end-only listing has no previously verified start date."""
+
+
 def parse_record(item: dict, related: dict, known_events: list[dict] | None = None) -> list[dict]:
     """Parse actual displayed session dates; CMS publication timestamps are not starts."""
     title = clean_description(localized(item.get("_title")))
@@ -157,7 +161,9 @@ def parse_record(item: dict, related: dict, known_events: list[dict] | None = No
                           and event["date"] <= end
                           and is_similar_match(title, event.get("name", ""))), None)
             if known is None:
-                raise ValueError("end-only exhibition has no previously verified start date")
+                raise UnknownEndOnlyError(
+                    f"What’s On: {title}: end-only exhibition has no previously verified start date"
+                )
             dates = [(known["date"], end)]
         else:
             dates = published_dates(label, year)
@@ -220,6 +226,9 @@ def discover_events(today: dt.date, lookahead: dt.date, health: SourceHealth) ->
             parsed = parse_record(item, related, health.known_events)
             events.extend(parsed)
             health.parsed += len(parsed)
+        except UnknownEndOnlyError as exc:
+            health.rejected += 1
+            health.warnings.append(str(exc))
         except SourceError as exc:
             health.rejected += 1
             errors.append(str(exc))

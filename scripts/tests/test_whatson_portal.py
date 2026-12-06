@@ -2,10 +2,14 @@
 from __future__ import annotations
 
 import copy
+import contextlib
 import datetime as dt
+import io
 import json
 import os
+from pathlib import Path
 import sys
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -53,6 +57,154 @@ class WhatsonPortalTests(unittest.TestCase):
         event = portal.parse_record(item, RELATED, known)[0]
         self.assertEqual(event["date"], dt.date(2026, 8, 31))
         self.assertEqual(event["end_date"], dt.date(2026, 11, 23))
+
+    def test_unknown_end_only_listing_is_rejected_with_warning_without_failing_batch(self):
+        regular = event_record()
+        end_only = event_record()
+        end_only.update(
+            id="end-only",
+            _title={"all": "Vitrine de teste"},
+            _slug={"all": "vitrine-de-teste"},
+            text_display_date={"all": "Até 23 de novembro de 2026"},
+        )
+        health = SourceHealth("test")
+        with patch.object(portal, "fetch_records", return_value=([regular, end_only], RELATED)):
+            events = portal.discover_events(dt.date(2026, 10, 1), dt.date(2027, 1, 1), health)
+        self.assertEqual([event["name"] for event in events], ["Concerto de teste"])
+        self.assertEqual((health.local, health.parsed, health.rejected), (2, 1, 1))
+        self.assertEqual(health.errors, [])
+        self.assertEqual(len(health.warnings), 1)
+        self.assertIn("Vitrine de teste", health.warnings[0])
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path, report = Path(tmp) / "events.yml", Path(tmp) / "health.json"
+            path.write_text("[]\n", encoding="utf-8")
+
+            def fake_fetch(run_health):
+                run_health.listed += 2
+                return [regular, end_only], RELATED
+
+            with patch.object(portal, "fetch_records", side_effect=fake_fetch), patch.object(
+                sys,
+                "argv",
+                [
+                    "ingest_whatson_azores",
+                    "--dry-run",
+                    "--yaml-path",
+                    str(path),
+                    "--health-report",
+                    str(report),
+                    "--today",
+                    "2026-10-10",
+                ],
+            ), contextlib.redirect_stdout(io.StringIO()):
+                exit_code = portal.main()
+            self.assertEqual(exit_code, 0)
+            status = json.loads(report.read_text(encoding="utf-8"))
+        self.assertEqual(status["status"], "healthy")
+        self.assertEqual((status["listed"], status["local"], status["parsed"], status["rejected"]), (2, 2, 1, 1))
+        self.assertEqual(status["candidates"], 1)
+        self.assertEqual(status["errors"], [])
+        self.assertEqual(len(status["warnings"]), 1)
+        self.assertIn("Vitrine de teste", status["warnings"][0])
+
+    def test_other_per_record_errors_remain_fatal_with_end_only_warning(self):
+        regular = event_record()
+        end_only = event_record()
+        end_only.update(
+            id="end-only",
+            _title={"all": "Vitrine de teste"},
+            _slug={"all": "vitrine-de-teste"},
+            text_display_date={"all": "Até 23 de novembro de 2026"},
+        )
+        bad_date = event_record()
+        bad_date.update(
+            id="bad-date",
+            _title={"all": "Evento sem data"},
+            _slug={"all": "evento-sem-data"},
+            text_display_date={"all": "em breve"},
+        )
+        health = SourceHealth("test")
+        with patch.object(portal, "fetch_records", return_value=([regular, end_only, bad_date], RELATED)), \
+             self.assertRaises(SourceError) as caught:
+            portal.discover_events(dt.date(2026, 10, 1), dt.date(2027, 1, 1), health)
+        self.assertIn("Evento sem data", str(caught.exception))
+        self.assertNotIn("Vitrine de teste", str(caught.exception))
+        self.assertEqual((health.local, health.parsed, health.rejected), (3, 1, 2))
+        self.assertEqual(len(health.warnings), 1)
+        self.assertIn("Vitrine de teste", health.warnings[0])
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path, report = Path(tmp) / "events.yml", Path(tmp) / "health.json"
+            path.write_text("[]\n", encoding="utf-8")
+            with patch.object(portal, "fetch_records", return_value=([regular, bad_date], RELATED)), patch.object(
+                sys,
+                "argv",
+                [
+                    "ingest_whatson_azores",
+                    "--dry-run",
+                    "--yaml-path",
+                    str(path),
+                    "--health-report",
+                    str(report),
+                    "--today",
+                    "2026-10-10",
+                ],
+            ), contextlib.redirect_stdout(io.StringIO()):
+                exit_code = portal.main()
+            self.assertEqual(exit_code, 1)
+            status = json.loads(report.read_text(encoding="utf-8"))
+        self.assertEqual(status["status"], "degraded")
+        self.assertEqual(len(status["errors"]), 1)
+        self.assertIn("Evento sem data", status["errors"][0])
+
+    def test_known_end_only_listing_discovers_without_warning(self):
+        end_only = event_record()
+        end_only.update(
+            id="known-end-only",
+            _title={"all": "Mostra conhecida"},
+            _slug={"all": "mostra-conhecida"},
+            text_display_date={"all": "Até 23 de novembro de 2026"},
+        )
+        health = SourceHealth("test", known_events=[{"name": "Mostra conhecida", "date": dt.date(2026, 8, 31)}])
+        with patch.object(portal, "fetch_records", return_value=([end_only], RELATED)):
+            events = portal.discover_events(dt.date(2026, 10, 1), dt.date(2027, 1, 1), health)
+        self.assertEqual(len(events), 1)
+        self.assertEqual((events[0]["date"], events[0]["end_date"]), (dt.date(2026, 8, 31), dt.date(2026, 11, 23)))
+        self.assertEqual((health.local, health.parsed, health.rejected), (1, 1, 0))
+        self.assertEqual(health.warnings, [])
+        self.assertEqual(health.errors, [])
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path, report = Path(tmp) / "events.yml", Path(tmp) / "health.json"
+            path.write_text(
+                "- date: 2026-08-31\n"
+                "  name: \"Mostra conhecida\"\n"
+                "  venue: \"Teatro Angrense\"\n"
+                "  source_url: \"https://whatson.azores.gov.pt/evento/mostra-conhecida/\"\n",
+                encoding="utf-8",
+            )
+            with patch.object(portal, "fetch_records", return_value=([end_only], RELATED)), patch.object(
+                sys,
+                "argv",
+                [
+                    "ingest_whatson_azores",
+                    "--dry-run",
+                    "--yaml-path",
+                    str(path),
+                    "--health-report",
+                    str(report),
+                    "--today",
+                    "2026-10-10",
+                ],
+            ), contextlib.redirect_stdout(io.StringIO()):
+                exit_code = portal.main()
+            self.assertEqual(exit_code, 0)
+            status = json.loads(report.read_text(encoding="utf-8"))
+        self.assertEqual(status["status"], "healthy")
+        self.assertEqual((status["parsed"], status["rejected"], status["duplicates"]), (1, 0, 1))
+        self.assertEqual(status["warnings"], [])
+        self.assertEqual(status["errors"], [])
 
     def test_island_filter_uses_reference_not_title_mentions(self):
         local = event_record()
