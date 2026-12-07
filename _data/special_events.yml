@@ -12769,8 +12769,12 @@ Come join us and support our festivities!"
   - free
 
 # social-scan 2026-11-16 · source: https://www.instagram.com/p/DfQJc7jCEH_ (published 2026-11-02) · confidence: low · evidence: flyer-vision-qwen · OCR conflict [?]: time 11:00 and one speaker surname uncertain
+# Curation (2026-12-06 social scan): Lar Doce Livro announced this debate postponed
+# to an unconfirmed January date due to the SATA strike
+# (https://www.instagram.com/p/DgNjcIlovj3/ — "ADIADO. Em resultado da greve da SATA").
 - date: 2026-11-28
   id: feaace1d-0396-46bc-b557-5766881e767b
+  cancelled: true
   name: "Grande debate «Maçonaria e Opus Dei — são opostas? O que as distingue?»"
   name_en: "Debate: \"Freemasonry and Opus Dei — Are They Opposites? What Distinguishes Them?\""
   venue: "Lar Doce Livro, Rua de São João, Angra do Heroísmo"
@@ -13464,7 +13468,6 @@ Come join us and support our festivities!"
   id: c834e914-b42f-4612-9fe3-f08f21155065
   locality: angra
 - date: 2026-12-01
-  end_date: 2027-01-01
   name: "Oficina Fios de Natal - ornamentos natalícios em tecelagem"
   name_en: "Workshop Fios de Natal - Christmas ornaments in weaving"
   venue: Casa do Sal
@@ -13521,6 +13524,8 @@ Come join us and support our festivities!"
   description: "A Oficina d'Angra Associação Cultural promove, de 7 a 11 de dezembro de 2026, a oficina \"EXPERIMENTA CERÂMICA - Iniciação\", uma proposta formativa destinada a todos os que desejam descobrir e experimentar os fundamentos da criação cerâmica. Orientada pelos ceramistas Renato Costa e Silva e Kerstin Thomas, esta formação convida os participantes a explorar, ao longo de cinco sessões, diferentes técnicas de conformação do barro, desde a modelagem manual às técnicas da lastra e do rolinho,…"
   description_en: "A Oficina d'Angra Associação Cultural is organizing, from December 7 to 11, 2026, the workshop \"TRY CERAMICS - Introduction\", a training opportunity for everyone who wants to discover and try the fundamentals of ceramic creation. Led by ceramic artists Renato Costa e Silva and Kerstin Thomas, this course invites participants to explore, over five sessions, different techniques for shaping clay, from hand-building to slab and coil techniques,…"
   source_url: https://angradoheroismo.pt/evento/experimenta-ceramica-iniciacao/
+  instagram: https://www.instagram.com/p/Df4-VJ4FurA/
+  price: "100 € (90 € sócios)"
   source_uid: "2040@angradoheroismo.pt"
   tags:
   - workshop
@@ -13656,7 +13661,6 @@ Come join us and support our festivities!"
   id: e3b22c16-bd17-4835-956b-9625f2d1472e
   locality: angra
 - date: 2026-12-06
-  end_date: 2027-01-06
   name: "Corrida do Património 2026 – Angra do Heroísmo"
   name_en: "Heritage Run 2026 – Angra do Heroísmo"
   venue: Praça Velha
@@ -13874,7 +13878,6 @@ Come join us and support our festivities!"
 
 # Auto-ingested from CMAH (2026-11-25)
 - date: 2026-12-04
-  end_date: 2027-01-04
   name: "Lançamento de livro: A Arca de Noémia"
   name_en: "Book launch: A Arca de Noémia"
   venue: Centro Interpretativo de Angra do Heroísmo
@@ -13902,6 +13905,7 @@ Come join us and support our festivities!"
   source_uid: "2063@angradoheroismo.pt"
   tags:
   - literature
+  - free
 
   id: 8da96b81-c229-4848-9bac-3d88c22e9504
 
@@ -13918,8 +13922,9 @@ Come join us and support our festivities!"
   source_url: https://angradoheroismo.pt/evento/passagem-de-ano-2026-2027-em-angra-do-heroismo/
   source_uid: "2065@angradoheroismo.pt"
   tags:
-  - bullfighting
   - live-music
+  - outdoor
+  - free
 
   id: 06b78d98-6df2-4a64-bff9-34bc633812ea
 
@@ -14074,6 +14079,7 @@ Come join us and support our festivities!"
   source_uid: "2066@angradoheroismo.pt"
   tags:
   - literature
+  - free
 
   id: 93607b36-f50b-420f-aa04-d69b6a0c6097
 - date: 2026-12-11
@@ -14089,6 +14095,7 @@ Come join us and support our festivities!"
   source_uid: "2069@angradoheroismo.pt"
   tags:
   - literature
+  - free
 
   id: 3cff3ef6-5b71-42cc-8fd6-7e03ca8f03cf
 - date: 2026-12-20
@@ -14106,6 +14113,7 @@ Come join us and support our festivities!"
   source_uid: "2068@angradoheroismo.pt"
   tags:
   - exhibition
+  - free
 
   id: b197a59b-ec3b-4340-ab77-1eef2f68cde4
 
@@ -14125,6 +14133,9 @@ Come join us and support our festivities!"
   - literature
 
   id: 309fd90a-77a7-4f86-a759-f1c77e78718f
+# Visiting hours discrepancy: IG caption (/p/DgVDbRsFc7l/) states Mon-Fri
+# 16:00-18:30 while flyer (/p/DgZm666hGot/) states Mon-Fri 16:00-18:00; hold
+# visiting_hours until verified with Casa do Sal.
 - date: 2026-12-13
   end_date: 2026-12-31
   kind: exhibition
@@ -14137,9 +14148,11 @@ Come join us and support our festivities!"
   description: "🎨 EXPOSIÇÃO | Products of a Possible World de Paulo Ávila Sousa A Oficina d'Angra apresenta, na Casa do Sal, a exposição Products of a Possible World, uma proposta artística onde objecto, marca, design e ficção se cruzam de forma inesperada. Partindo da transformação e da reinvenção de objectos, Paulo Ávila Sousa cria peças e universos visuais que habitam a fronteira entre arte e produto, convidando-nos a questionar ideias de valor, identidade e consumo. Entre o funcional e o absurdo, o…"
   description_en: "🎨 EXHIBITION | Products of a Possible World by Paulo Ávila Sousa Oficina d'Angra presents, at Casa do Sal, the exhibition Products of a Possible World, an artistic proposal where object, brand, design and fiction intersect in an unexpected way. Starting from the transformation and reinvention of objects, Paulo Ávila Sousa creates pieces and visual universes that inhabit the boundary between art and product, inviting us to question ideas of value, identity and consumption. Between the functional and the absurd, the…"
   source_url: https://angradoheroismo.pt/evento/exposicao-products-of-a-possible-world/
+  instagram: https://www.instagram.com/p/DgVDbRsFc7l/
   source_uid: "2071@angradoheroismo.pt"
   tags:
   - exhibition
+  - free
 
   id: 241ba5be-043b-4e42-a4e9-850bd8942c5d
 
@@ -14227,6 +14240,7 @@ Come join us and support our festivities!"
   source_uid: "2082@angradoheroismo.pt"
   tags:
   - live-music
+  - free
 
   id: 14cc551c-92f7-43de-b136-72068c896181
   locality: angra
@@ -14343,7 +14357,7 @@ Come join us and support our festivities!"
   name: "Concertos de Natal AMIT"
   name_en: "AMIT Christmas Concerts"
   venue: "Sábado: Santuário Diocesano de Nossa Senhora dos Milagres da Serreta Domingo: Igreja da Misericórdia, Angra do Heroísmo"
-  time: "18:00"
+  time: "16:30"
   description: "📅 Data: 5 e 6 de dezembro de 2026 🎵 Categoria: Música / Concertos de Natal 🎟️ Preço: Entrada livre Sábado, 5 de dezembro 🕒 Horário: 18:00 📍 Local: Santuário Diocesano de Nossa Senhora dos Milagres da Serreta Domingo, 6 de dezembro 🕒 Horário: 16:30 📍 Local: Igreja da Misericórdia, Angra do Heroísmo No próximo fim de semana, o Coro Padre Tomás de Borba – AMIT, sob a direção artística do maestro Gerson Silva, junta-se ao Orfeão de Águeda, dirigido artisticamente pelo Prof. Paulo Neto, e à…"
   description_en: "📅 Date: 5 and 6 December 2026 🎵 Category: Music / Christmas Concerts 🎟️ Price: Free entry Saturday, 5 December 🕒 Time: 18:00 📍 Location: Santuário Diocesano de Nossa Senhora dos Milagres da Serreta Sunday, 6 December 🕒 Time: 16:30 📍 Location: Igreja da Misericórdia, Angra do Heroísmo Next weekend, Coro Padre Tomás de Borba – AMIT, under the artistic direction of conductor Gerson Silva, joins Orfeão de Águeda, under the artistic direction of Prof. Paulo Neto, and…"
   source_url: https://whatson.azores.gov.pt/evento/concertos-de-natal-amit/
@@ -14471,3 +14485,41 @@ Come join us and support our festivities!"
   tags:
   - outdoor
   id: b24baa8f-e9c4-4f4e-9893-d9eb17e45036
+
+# Curatorial (not auto-ingested): two live dated events from the 2026-12-06 social scan.
+- date: 2026-12-07
+  name: "Apresentação do álbum «BWF ao VIVirtual» — Bruno Walter & Friends"
+  name_en: "Album Launch: «BWF ao VIVirtual» — Bruno Walter & Friends"
+  venue: "Casa do Sal / Oficina d'Angra"
+  address: "Estrada Gaspar Corte-Real, 9700-030 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Casa%20do%20Sal%20Angra%20do%20Hero%C3%ADsmo
+  locality: angra
+  time: "22:00"
+  description: "Bruno Walter & Friends present the album «BWF ao VIVirtual» with Paulo Cunha and Duarte Silva at Casa do Sal on 7 December 2026, closing with a DJ session by Paulo Cunha. Free admission. Start time (22:00) per co-performer flyer (https://www.instagram.com/p/DgifWyao0r1/); the main venue post omits the time."
+  description_pt: "Bruno Walter & Friends apresentam o álbum «BWF ao VIVirtual» com Paulo Cunha e Duarte Silva na Casa do Sal a 7 de dezembro de 2026, encerrando com DJ Session de Paulo Cunha. Entrada livre. Hora de início (22h00) indicada no cartaz de co-intérprete (https://www.instagram.com/p/DgifWyao0r1/); a publicação principal do espaço omite a hora."
+  source_url: https://www.instagram.com/p/DgiGbj1lmey/
+  instagram: https://www.instagram.com/p/DgiGbj1lmey/
+  tags:
+  - live-music
+  - free
+
+  id: 582d5c15-7e90-4c68-a908-4228063f8cdb
+- date: 2026-12-12
+  name: "ESCAMA: de peixe 2# — Smoked Falmon, Felix the First, Melo Rift"
+  name_en: "ESCAMA: de peixe 2# — Smoked Falmon, Felix the First, Melo Rift"
+  venue: "Casa do Sal / Oficina d'Angra"
+  address: "Estrada Gaspar Corte-Real, 9700-030 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Casa%20do%20Sal%20Angra%20do%20Hero%C3%ADsmo
+  locality: angra
+  time: "21:30"
+  festival: "ESCAMA"
+  organizer: "AAIP — Associação de Artistas Independentes de Portugal"
+  price: "Sócios AAIP 6 € / Não sócios 8 €"
+  description: "AAIP's ESCAMA series returns to Casa do Sal on 12 December 2026 at 21:30 with Smoked Falmon (psychedelic post-rock), Felix the First (folk/blues) and Melo Rift (vinyl funk/disco). Admission: 6 € AAIP members, 8 € non-members."
+  description_pt: "O ciclo ESCAMA da AAIP regressa à Casa do Sal a 12 de dezembro de 2026, às 21h30, com Smoked Falmon (post-rock psicadélico), Felix the First (folk/blues) e Melo Rift (funk/disco em vinil). Entrada: 6 € sócios AAIP / 8 € não sócios."
+  source_url: https://www.instagram.com/p/DglDO3tRgsR/
+  instagram: https://www.instagram.com/p/DglDO3tRgsR/
+  tags:
+  - live-music
+  - nightlife
+  id: 401fb31d-68e7-4859-831a-97cd66122168
