@@ -14523,3 +14523,37 @@ Come join us and support our festivities!"
   - live-music
   - nightlife
   id: 401fb31d-68e7-4859-831a-97cd66122168
+
+# Auto-ingested from CMAH (2026-12-07)
+- date: 2026-12-12
+  name: "Visita orientada: «Olhar de Perto» – Pintura sobre cobre"
+  name_en: "Guided visit: «Olhar de Perto» – Painting on copper"
+  venue: Centro Interpretativo de Angra do Heroísmo
+  address: "Rua do Marquês, Angra do Heroísmo, 9700-143"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Interpretativo%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "15:00"
+  description: "O Centro Interpretativo de Angra do Heroísmo acolhe, no dia 12 de dezembro de 2026, sábado, às 15h00, a terceira e última sessão do ano da iniciativa «Olhar de Perto», dedicada a uma interessante pintura sobre cobre de procedência flamenga, que apresenta no reverso a assinatura ou inscrição «P. P. Rubens». A atividade integra o projeto Ars Conservatio, dedicado à investigação, conservação e restauração de bens culturais, e pretende aprofundar o estudo das peças da coleção «Coleção Francisco…"
+  description_en: "The Centro Interpretativo de Angra do Heroísmo welcomes, on December 12, 2026, Saturday, at 15h00, the third and final session of the year of the «Olhar de Perto» initiative, dedicated to an interesting painting on copper of Flemish provenance, which bears the signature or inscription «P. P. Rubens» on the reverse. The activity is part of the Ars Conservatio project, dedicated to the research, conservation and restoration of cultural assets, and aims to deepen the study of pieces from the «Coleção Francisco…"
+  source_url: https://angradoheroismo.pt/evento/visita-orientada-olhar-de-perto-pintura-sobre-cobre/
+  source_uid: "2094@angradoheroismo.pt"
+  tags:
+  - literature
+  - exhibition
+
+  id: d58c105a-458c-43f8-86c4-15a44ebc296e
+- date: 2027-02-20
+  name: "Concerto acústico: Angra Convida Miguel Gameiro & Pólo Norte"
+  name_en: "Acoustic concert: Angra Convida Miguel Gameiro & Pólo Norte"
+  venue: Centro Cultural e de Congressos de Angra do Heroísmo
+  address: "Canada Nova, Angra do Heroísmo, 9700-130"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Cultural%20e%20de%20Congressos%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "21:30"
+  description: "O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, no dia 20 de fevereiro de 2027, sábado, às 21h30, o concerto acústico «Angra Convida Miguel Gameiro & Pólo Norte». Liderado pelo vocalista e compositor Miguel Gameiro, o projeto Pólo Norte construiu, ao longo de mais de três décadas de percurso, um repertório marcante na música portuguesa, afirmando-se como uma referência do pop rock nacional. Neste formato acústico, o público é convidado a revisitar canções emblemáticas de uma…"
+  description_en: "The Centro Cultural e de Congressos de Angra do Heroísmo hosts, on Saturday, February 20, 2027, at 9:30 p.m., the acoustic concert «Angra Convida Miguel Gameiro & Pólo Norte». Led by vocalist and composer Miguel Gameiro, the project Pólo Norte has built, over more than three decades, a notable repertoire in Portuguese music, establishing itself as a reference in national pop rock. In this acoustic format, the audience is invited to revisit emblematic songs from a…"
+  source_url: https://angradoheroismo.pt/evento/concerto-acustico-angra-convida-miguel-gameiro-polo-norte/
+  source_uid: "2091@angradoheroismo.pt"
+  tags:
+  - live-music
+
+  id: 2e0207b2-84ed-4d3d-bffb-51f28b4d8e45
+  locality: angra
