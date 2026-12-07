@@ -9,6 +9,8 @@ sPuegaTkuwF4BaPF = "sPuegaTkuwF4BaPF"
 sTuYuZIdNd9mdNJF = "sTuYuZIdNd9mdNJF"
 # Opaque What's On record id for the Jazz O’Phonia concert.
 sM8GqvRJcXMJuViw = "sM8GqvRJcXMJuViw"
+# Opaque What's On record id for the Natal em Biscoitos / community gathering.
+sWOGtgtoYurLf7lx = "sWOGtgtoYurLf7lx"
 
 [default]
 # `lang: portugese` is a deliberate example of a bad front-matter value.
@@ -57,6 +59,8 @@ fase = "fase"
 feministas = "feministas"
 flor = "flor"
 funcional = "funcional"
+importante = "importante"
+individuais = "individuais"
 infantis = "infantis"
 inicial = "inicial"
 instituto = "instituto"
@@ -81,6 +85,7 @@ participantes = "participantes"
 # Portuguese invitation to take part in the Christmas wreath workshop.
 Participe = "Participe"
 presentes = "presentes"
+Presidencial = "Presidencial"
 professores = "professores"
 # Portuguese for "progress" in the band name Sociedade Progresso Lajense.
 Progresso = "Progresso"
