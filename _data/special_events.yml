@@ -14683,3 +14683,33 @@ Come join us and support our festivities!"
   - workshop
 
   id: 3325f43b-085e-447a-9716-eb55ce73fbe6
+
+# Auto-ingested from What's On Azores (2026-12-09)
+- date: 2026-11-06
+  end_date: 2026-12-30
+  name: "Mostra Bibliográfica – A Ilha e a Escrita"
+  name_en: "Bibliographic Exhibition – A Ilha e a Escrita"
+  venue: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro
+  description: "📅 Data: 6 de novembro a 30 de dezembro de 2026 🕒 Hora: Conforme o horário de funcionamento da biblioteca 📍 Local: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro A mostra bibliográfica «A Ilha e a Escrita» celebra a rica produção literária de escritores de territórios arquipelágicos, com especial destaque para os universos criativos dos Açores, da Madeira e de Cabo Verde. Através de um olhar sensível e plural, a mostra revela como a condição insular — marcada pelo isolamento…"
+  description_en: "📅 Date: November 6 to December 30, 2026 🕒 Time: According to the library’s opening hours 📍 Location: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro The exhibition «A Ilha e a Escrita» celebrates the rich literary output of writers from archipelagic territories, with special emphasis on the creative worlds of the Açores, Madeira and Cabo Verde. Through a sensitive and multifaceted perspective, the exhibition reveals how island life — marked by isolation…"
+  source_url: https://whatson.azores.gov.pt/evento/mostra-bibliografica-a-ilha-e-a-escrita/
+  source_uid: "sK6J6aGcNQ99urD5:2026-11-06@whatson.azores.gov.pt"
+  tags:
+  - literature
+
+  id: 431bf054-158e-4f18-9948-d1f9d2ccef79
+  locality: angra
+- date: 2026-12-26
+  end_date: 2026-12-28
+  name: "Cinema – Cavalo Selvagem Nove"
+  name_en: "Cinema – Cavalo Selvagem Nove"
+  venue: Centro Cultural e de Congressos de Angra do Heroísmo
+  time: "21:00"
+  description: "📅 Data: 26 a 28 de dezembro de 2026 🕒 Hora: 21:00 📍 Local: Centro Cultural e de Congressos de Angra do Heroísmo Pouco antes do golpe chileno de 1973, os agentes da CIA Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa, por indicação do seu chefe, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha, os dois parceiros de longa data confrontam-se com um passado obscuro e conspirações do presente. Entretanto, o vínculo inesperado de Chris com duas…"
+  description_en: "📅 Date: December 26 to 28, 2026 🕒 Time: 21:00 📍 Venue: Centro Cultural e de Congressos de Angra do Heroísmo Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are sent from Santiago to Ilha de Páscoa, on the recommendation of their boss, MJ (Steve Buscemi). Among the island’s iconic statues, the two longtime partners confront a dark past and present-day conspiracies. Meanwhile, Chris’s unexpected bond with two…"
+  source_url: https://whatson.azores.gov.pt/evento/cinema-cavalo-selvagem-nove/
+  source_uid: "suglR6XIzPtqkHxu:2026-12-26@whatson.azores.gov.pt"
+  tags:
+  - cinema
+  id: d36abcba-bbed-488e-8d5c-3a5c5fd12632
+  locality: angra
