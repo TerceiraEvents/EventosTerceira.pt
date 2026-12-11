@@ -14713,3 +14713,58 @@ Come join us and support our festivities!"
   - cinema
   id: d36abcba-bbed-488e-8d5c-3a5c5fd12632
   locality: angra
+
+# Auto-ingested from What's On Azores (2026-12-11)
+- date: 2026-12-11
+  name: "Workshop | Maquilhagem Festiva"
+  name_en: "Workshop | Festive Makeup"
+  venue: Junta de Freguesia do Porto Martins
+  time: "19:00"
+  description: "📅 11 de dezembro 🕒 19h00 📍 Junta de Freguesia do Porto Martins Workshop de Maquilhagem Festiva, orientado por Catarina Rocha Lima, dedicado à aprendizagem de técnicas de maquilhagem para celebrar a época natalícia. Mais informações."
+  description_en: "📅 December 11 🕒 7:00 p.m. 📍 Junta de Freguesia do Porto Martins Festive Makeup Workshop, led by Catarina Rocha Lima, dedicated to learning makeup techniques to celebrate the Christmas season. More information."
+  source_url: https://whatson.azores.gov.pt/evento/workshop-or-maquilhagem-festiva/
+  source_uid: "sQ5a0M4593eCBiRc:2026-12-11@whatson.azores.gov.pt"
+  tags:
+  - workshop
+
+  id: 4d6b6fa3-e6df-4f67-83b9-83ebf1cabf67
+- date: 2026-12-12
+  name: "Red One – Missão Secreta"
+  name_en: "Red One – Missão Secreta"
+  venue: Cine-Teatro da Sociedade Filarmónica União Sebastiense
+  time: "21:00"
+  description: "📅 12 de dezembro 🕒 21h00 📍 Cine-Teatro da Sociedade Filarmónica União Sebastiense Exibição do filme “Red One – Missão Secreta”, uma aventura de ação e comédia passada na época natalícia, em que, após o desaparecimento do Pai Natal, um agente de segurança e um famoso caçador de recompensas se unem numa missão inesperada para o encontrar e salvar o Natal. Mais informações."
+  description_en: "📅 December 12 🕒 9:00 PM 📍 Cine-Teatro da Sociedade Filarmónica União Sebastiense Screening of the film “Red One – Missão Secreta”, an action-comedy adventure set during the Christmas season, in which, after Santa Claus goes missing, a security agent and a famous bounty hunter join forces on an unexpected mission to find him and save Christmas. More information."
+  source_url: https://whatson.azores.gov.pt/evento/red-one-missao-secreta/
+  source_uid: "smDBNKlqbOcqCwCN:2026-12-12@whatson.azores.gov.pt"
+  tags:
+  - cinema
+
+  id: ccab1365-2b70-410a-993a-25566c2c74e9
+- date: 2026-12-13
+  name: "Grinch"
+  name_en: "Grinch"
+  venue: Cine-Teatro da Sociedade Filarmónica União Sebastiense
+  time: "17:00"
+  description: "📅 13 de dezembro 🕒 17h00 📍 Cine-Teatro da Sociedade Filarmónica União Sebastiense Exibição do filme “O Grinch”, uma divertida aventura de Natal que acompanha uma criatura rabugenta que planeia roubar o Natal da Vila dos Quem, mas acaba por descobrir o verdadeiro significado desta época festiva. Mais informações."
+  description_en: "📅 13 December 🕒 17h00 📍 Cine-Teatro da Sociedade Filarmónica União Sebastiense Screening of the film “O Grinch”, a fun Christmas adventure that follows a grumpy creature who plans to steal Christmas from Vila dos Quem, but ends up discovering the true meaning of this festive season. More information."
+  source_url: https://whatson.azores.gov.pt/evento/grinch/
+  source_uid: "sZylEAw2Yp2rEXcV:2026-12-13@whatson.azores.gov.pt"
+  tags:
+  - cinema
+
+  id: 0eacc0a3-a845-4334-87f0-342de09e7afe
+- date: 2026-12-19
+  name: "Tafiti"
+  name_en: "Tafiti"
+  venue: Recreio dos Artistas
+  time: "15:00"
+  description: "📅 19 de dezembro 🕒 15h00 📍 Recreio dos Artistas Sessão Especial de Natal do Cineclube da Ilha Terceira, com a exibição de um filme de animação que acompanha a amizade entre Tafiti, um suricata, e Bristles, um porco-do-mato, numa aventura pelo deserto. Uma sessão para toda a família, dedicada aos valores da amizade, solidariedade, empatia e entreajuda. Entrada livre para menores de 18 anos e respetivos acompanhantes. Mais informações."
+  description_en: "📅 December 19 🕒 3:00 p.m. 📍 Recreio dos Artistas Cineclube da Ilha Terceira’s special Christmas screening, featuring an animated film that follows the friendship between Tafiti, a meerkat, and Bristles, a bush pig, on an adventure through the desert. A screening for the whole family, dedicated to the values of friendship, solidarity, empathy and mutual support. Free admission for under-18s and their accompanying adults. More information."
+  source_url: https://whatson.azores.gov.pt/evento/tafiti/
+  source_uid: "sjHUFtgyN8RcBUls:2026-12-19@whatson.azores.gov.pt"
+  tags:
+  - cinema
+  - free
+  id: 53279010-a92d-463d-8b93-81f0ac77be54
+  locality: angra
