@@ -14768,3 +14768,46 @@ Come join us and support our festivities!"
   - free
   id: 53279010-a92d-463d-8b93-81f0ac77be54
   locality: angra
+
+# Auto-ingested from What's On Azores (2026-12-11)
+- date: 2026-01-28
+  end_date: 2026-12-30
+  name: "Aventuras Fantásticas"
+  name_en: "Aventuras Fantásticas"
+  venue: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro
+  time: "15:00"
+  description: "📅 Data: 28 de janeiro a 30 de dezembro de 2026 (quartas-feiras) 🕒 Hora: 15:00–17:00 📍 Local: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro A Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro dinamiza a atividade «Aventuras Fantásticas», baseada na coleção homónima dos britânicos Ian Livingstone e Steve Jackson, criadores dos famosos livros-jogos, nos quais o leitor é desafiado a enfrentar sucessivos obstáculos, com níveis de dificuldade progressivos. A iniciativa…"
+  description_en: "📅 Date: January 28 to December 30, 2026 (Wednesdays) 🕒 Time: 15:00–17:00 📍 Venue: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro is running the activity «Aventuras Fantásticas», based on the collection of the same name by British authors Ian Livingstone and Steve Jackson, creators of the famous gamebooks, in which the reader is challenged to overcome successive obstacles, with progressively increasing levels of difficulty. The initiative…"
+  source_url: https://whatson.azores.gov.pt/evento/aventuras-fantasticas-1796986301009/
+  source_uid: "sAWuzvRdg7xsKxYj:2026-01-28@whatson.azores.gov.pt"
+  tags:
+  - literature
+
+  id: 9d44b934-a794-4b83-8b69-3fe85c8da384
+  locality: angra
+- date: 2026-12-19
+  name: "Contos e Encantos de Natal"
+  name_en: "Christmas Stories and Enchantments"
+  venue: Sede da Associação Os Montanheiros
+  time: "09:30"
+  description: "📅 Data: 19 de dezembro de 2026 🕒 Hora: 09:30 📍 Local: Sede da Associação Os Montanheiros A Associação Os Montanheiros promove «Contos e Encantos de Natal», uma manhã de histórias, imaginação, criatividade e surpresas, dedicada às famílias. A atividade inclui um conto de Natal com Sofia Goulart, coautora do livro «As Aves Terrestres dos Açores», proporcionando um momento de aprendizagem sobre a avifauna local. Segue-se uma oficina de construção e pintura de ornamentos natalícios inspirados nas…"
+  description_en: "📅 Date: 19 December 2026 🕒 Time: 09:30 📍 Location: Headquarters of Associação Os Montanheiros Associação Os Montanheiros is presenting «Christmas Stories and Enchantments», a morning of stories, imagination, creativity and surprises, dedicated to families. The activity includes a Christmas story with Sofia Goulart, co-author of the book «As Aves Terrestres dos Açores», offering an opportunity to learn about the local birdlife. This is followed by a workshop to make and paint Christmas ornaments inspired by the…"
+  source_url: https://whatson.azores.gov.pt/evento/contos-e-encantos-de-natal/
+  source_uid: "sFTsdGiCSAck0Jd4:2026-12-19@whatson.azores.gov.pt"
+  tags:
+  - workshop
+
+  id: f518ffac-f37d-4168-8423-237b36c10ddc
+- date: 2027-01-09
+  name: "Sinfonietta de Angra do Heroísmo | Concerto de Ano Novo"
+  name_en: "Sinfonietta de Angra do Heroísmo | New Year’s Concert"
+  venue: Centro Cultural e de Congressos de Angra do Heroísmo
+  time: "21:30"
+  description: "📅 9 de janeiro 🕒 21h30 📍 Centro Cultural e de Congressos de Angra do Heroísmo A Sinfonietta de Angra do Heroísmo apresenta o seu Concerto de Ano Novo, sob a direção do Maestro Antero Ávila, com a participação especial do trompista Telmo Rocha como solista convidado. O programa inclui obras de Mozart, Rossini e Strauss. Bilhetes à venda nos locais habituais. Mais informações."
+  description_en: "📅 January 9 🕒 9:30 p.m. 📍 Centro Cultural e de Congressos de Angra do Heroísmo Sinfonietta de Angra do Heroísmo presents its New Year’s Concert, conducted by Conductor Antero Ávila, with special participation by horn player Telmo Rocha as guest soloist. The programme includes works by Mozart, Rossini and Strauss. Tickets on sale at the usual outlets. More information."
+  source_url: https://whatson.azores.gov.pt/evento/sinfonietta-de-angra-do-heroismo-or-concerto-de-ano-novo/
+  source_uid: "sPdUdrKSK1SnspBW:2027-01-09@whatson.azores.gov.pt"
+  tags:
+  - live-music
+  id: 7e0d4f4f-7af9-427e-a9a2-feefe7981226
+  locality: angra
