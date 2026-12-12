@@ -504,6 +504,26 @@ class DiscoverTests(unittest.TestCase):
         with self.assertRaises(SourceError):
             ingest_cmpv.discover_events(self.today, self.lookahead, health)
 
+    def test_series_cards_share_detail_printing_both_dates(self):
+        # The venue published one Cortejos entry per day (ids 924 and 925)
+        # while both detail pages print the full two-date programme. Each
+        # card date appears in the shared detail, so discovery must accept
+        # both events instead of aborting on the second card.
+        pages = {
+            ingest_cmpv.AGENDA_URL: fixture("agenda_cortejos.html"),
+            page_url(1): fixture("agenda_cortejos.html"),
+            detail_url("924"): fixture("detail_cortejos.html"),
+            detail_url("925"): fixture("detail_cortejos.html"),
+        }
+        events, health = self.discover(pages=pages)
+        by_date = {e["date"]: e for e in events}
+        self.assertEqual(sorted(by_date), [dt.date(2026, 12, 12), dt.date(2026, 12, 20)])
+        # Each card keeps the time printed beside its own date line.
+        self.assertEqual(by_date[dt.date(2026, 12, 12)]["time"], "19:00")
+        self.assertEqual(by_date[dt.date(2026, 12, 20)]["time"], "18:30")
+        self.assertEqual(len({e["source_uid"] for e in events}), 2)
+        self.assertEqual(health.parsed, 2)
+
     def test_foreign_card_link_raises(self):
         pages = {
             ingest_cmpv.AGENDA_URL: fixture("agenda_foreign_card.html"),
