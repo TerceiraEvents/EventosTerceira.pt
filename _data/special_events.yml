@@ -14835,3 +14835,24 @@ Come join us and support our festivities!"
   source_url: https://museu-angra.cultura.azores.gov.pt/wp-content/uploads/2026/11/Agenda_MAH_Dezembro-2026-scaled.jpg
   tags: [literature]
   id: bd1ba6f1-984a-46a3-b8b3-e7f3ca59936d
+
+# Auto-ingested from CMPV (2026-12-12)
+- date: 2026-12-12
+  name: "Cortejos de Natal na Praia da Vitória"
+  name_en: "Christmas Parades in Praia da Vitória"
+  venue: "Percurso: Largo da Luz - Praça Francisco Ornelas da Câmara"
+  map_url: https://www.google.com/maps/search/?api=1&query=Percurso%3A%20Largo%20da%20Luz%20-%20Pra%C3%A7a%20Francisco%20Ornelas%20da%20C%C3%A2mara%20Praia%20da%20Vit%C3%B3ria
+  time: "19:00"
+  source_url: https://www.cmpv.pt/index.php?op=agenda&id=924
+  source_uid: "cmpv-924-2026-12-12"
+
+  id: b9c38304-a28a-4669-bdf9-eb67f33c96f8
+- date: 2026-12-20
+  name: "Cortejos de Natal na Praia da Vitória"
+  name_en: "Christmas Parades in Praia da Vitória"
+  venue: "Percurso: Largo da Luz - Praça Francisco Ornelas da Câmara"
+  map_url: https://www.google.com/maps/search/?api=1&query=Percurso%3A%20Largo%20da%20Luz%20-%20Pra%C3%A7a%20Francisco%20Ornelas%20da%20C%C3%A2mara%20Praia%20da%20Vit%C3%B3ria
+  time: "18:30"
+  source_url: https://www.cmpv.pt/index.php?op=agenda&id=925
+  source_uid: "cmpv-925-2026-12-20"
+  id: ce0dbdb7-d8f4-46d2-aa49-94534b1b67b5
