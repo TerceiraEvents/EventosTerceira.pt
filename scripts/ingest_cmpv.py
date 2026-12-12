@@ -249,17 +249,24 @@ def _listing_range(date_text: str, year: int) -> tuple:
     return sessions[0]
 
 
-def _detail_range(lines: list, year: int) -> tuple | None:
-    """Return the event's date range from its detail label, if any is printed."""
+def _detail_sessions(lines: list, year: int) -> list | None:
+    """Return every session range the detail label prints, or None when it
+    prints no date line.
+
+    The venue may publish one card per day of a repeated event while every
+    card's detail prints the whole programme, so callers verify the card's
+    date by membership in these sessions.
+    """
+    sessions: list = []
     for line in lines:
         try:
-            sessions = published_dates(_LEADING_PREP_RE.sub("", line), year)
+            found = published_dates(_LEADING_PREP_RE.sub("", line), year)
         except ValueError:
             continue
-        if len(sessions) != 1:
+        if len(found) != 1:
             raise SourceError(f"detail date is ambiguous: {line!r}")
-        return sessions[0]
-    return None
+        sessions.append(found[0])
+    return sessions or None
 
 
 def _detail_lines(node: HtmlNode) -> list:
@@ -327,8 +334,33 @@ def _find_venue(lines: list) -> str:
     return ""
 
 
-def _find_time(lines: list) -> str | None:
-    """Return the session time printed in the detail body, if any is shown."""
+def _find_time(lines: list, card_date: dt.date | None = None) -> str | None:
+    """Return the session time printed in the detail body, if any is shown.
+
+    A card of a repeated event shares one detail body printing the whole
+    programme, so when a line prints the card's own date, take the time from
+    that date's block instead of the first time anywhere in the body.
+    """
+    if card_date is not None:
+        block_start = None
+        for index, line in enumerate(lines):
+            try:
+                sessions = published_dates(_LEADING_PREP_RE.sub("", line), card_date.year)
+            except ValueError:
+                continue
+            if any(first == card_date for first, _ in sessions):
+                block_start = index
+                break
+        if block_start is not None:
+            block_end = len(lines)
+            for index in range(block_start + 1, len(lines)):
+                try:
+                    published_dates(_LEADING_PREP_RE.sub("", lines[index]), card_date.year)
+                except ValueError:
+                    continue
+                block_end = index
+                break
+            return published_time("\n".join(lines[block_start:block_end]))
     return published_time("\n".join(lines))
 
 
@@ -479,10 +511,18 @@ def discover_events(today: dt.date, lookahead: dt.date, health: SourceHealth) ->
             health.rejected += 1
             health.warnings.append(f"{title}: detail names no venue line, skipped ({url})")
             continue
-        detail_session = _detail_range(lines, start.year)
-        if detail_session is not None and detail_session != (start, end):
+        detail_sessions = _detail_sessions(lines, start.year)
+        if detail_sessions is not None and not any(
+            first <= start and end <= last
+            for first, last in detail_sessions
+        ):
+            printed = ", ".join(
+                first.isoformat() if first == last
+                else f"{first.isoformat()}..{last.isoformat()}"
+                for first, last in detail_sessions
+            )
             raise SourceError(
-                f"{title!r}: detail date disagrees with listing "
+                f"{title!r}: detail dates ({printed}) disagree with listing "
                 f"{start.isoformat()}..{end.isoformat()}"
             )
         body_text = "\n".join(lines)
@@ -501,7 +541,7 @@ def discover_events(today: dt.date, lookahead: dt.date, health: SourceHealth) ->
         }
         if end > start:
             event["end_date"] = end
-        found_time = _find_time(lines)
+        found_time = _find_time(lines, start)
         if found_time is not None:
             event["time"] = found_time
         events.append(event)
