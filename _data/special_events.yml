@@ -14811,3 +14811,27 @@ Come join us and support our festivities!"
   - live-music
   id: 7e0d4f4f-7af9-427e-a9a2-feefe7981226
   locality: angra
+- date: 2026-12-12
+  name: "Canções para livrar"
+  name_en: "Canções para livrar (Liberating Songs)"
+  venue: Praça Velha
+  address: "Praça Velha, Angra do Heroísmo"
+  locality: angra
+  time: "16:00"
+  description: "Open-air session of «Canções para livrar», the musical project in which Biblioteca Luís da Silva Ribeiro technicians João Félix and Ricardo Ávila toured island schools with songs by José Barata Moura — author of childhood classics such as \"Joana come a papa\" and \"Fungagá da bicharada\" — and with humorous texts carrying humanist messages. After the school tour, the project is presented publicly on 12 December at 16:00 in Praça Velha, as announced in the regional culture agenda."
+  description_pt: "Sessão ao ar livre de «Canções para livrar», o projeto musical em que os técnicos da Biblioteca Luís da Silva Ribeiro João Félix e Ricardo Ávila percorreram as escolas da ilha com canções de José Barata Moura — autor de clássicos da infância como «Joana come a papa» e «Fungagá da bicharada» — e de textos de humor com mensagens humanistas. Depois da digressão pelas escolas, o projeto é apresentado publicamente a 12 de dezembro, às 16h00, na Praça Velha, conforme anunciado na agenda cultural regional."
+  source_url: https://culturacores.azores.gov.pt/agenda/default.aspx?id=51606
+  tags: [live-music, outdoor, kid-friendly]
+  id: fccf4a99-c4e9-480c-aab6-02d6363e1892
+- date: 2027-01-07
+  end_date: 2027-01-09
+  name: "MOB DICK — IX Minimaratona de Leitura"
+  name_en: "MOB DICK — 9th Mini Reading Marathon"
+  venue: Museu de Angra do Heroísmo
+  address: "Ladeira de São Francisco, 9700-181 Angra do Heroísmo"
+  locality: angra
+  description: "The Museu de Angra do Heroísmo January programme, announced on the museum's December agenda poster: the ninth edition of the Minimaratona de Leitura reading marathon, themed «MOB DICK», on 7, 8 and 9 January 2027 at the museum. The poster prints no session times or registration terms."
+  description_pt: "O programa de janeiro do Museu de Angra do Heroísmo, anunciado no cartaz da agenda mensal de dezembro do museu: a 9.ª edição da Minimaratona de Leitura, com o tema «MOB DICK», nos dias 7, 8 e 9 de janeiro de 2027, no museu. O cartaz não publica horários nem condições de inscrição."
+  source_url: https://museu-angra.cultura.azores.gov.pt/wp-content/uploads/2026/11/Agenda_MAH_Dezembro-2026-scaled.jpg
+  tags: [literature]
+  id: bd1ba6f1-984a-46a3-b8b3-e7f3ca59936d
