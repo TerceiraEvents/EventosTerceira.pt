@@ -14811,3 +14811,24 @@ Come join us and support our festivities!"
   - live-music
   id: 7e0d4f4f-7af9-427e-a9a2-feefe7981226
   locality: angra
+
+# Auto-ingested from CMPV (2026-12-12)
+- date: 2026-12-12
+  name: "Cortejos de Natal na Praia da Vitória"
+  name_en: "Christmas Parades in Praia da Vitória"
+  venue: "Percurso: Largo da Luz - Praça Francisco Ornelas da Câmara"
+  map_url: https://www.google.com/maps/search/?api=1&query=Percurso%3A%20Largo%20da%20Luz%20-%20Pra%C3%A7a%20Francisco%20Ornelas%20da%20C%C3%A2mara%20Praia%20da%20Vit%C3%B3ria
+  time: "19:00"
+  source_url: https://www.cmpv.pt/index.php?op=agenda&id=924
+  source_uid: "cmpv-924-2026-12-12"
+
+  id: 98c25156-cc62-40eb-a8ad-c68e5a33e44a
+- date: 2026-12-20
+  name: "Cortejos de Natal na Praia da Vitória"
+  name_en: "Christmas Parades in Praia da Vitória"
+  venue: "Percurso: Largo da Luz - Praça Francisco Ornelas da Câmara"
+  map_url: https://www.google.com/maps/search/?api=1&query=Percurso%3A%20Largo%20da%20Luz%20-%20Pra%C3%A7a%20Francisco%20Ornelas%20da%20C%C3%A2mara%20Praia%20da%20Vit%C3%B3ria
+  time: "18:30"
+  source_url: https://www.cmpv.pt/index.php?op=agenda&id=925
+  source_uid: "cmpv-925-2026-12-20"
+  id: 288ab85c-f50b-4c14-b0d8-c4a3d1cca5c7
