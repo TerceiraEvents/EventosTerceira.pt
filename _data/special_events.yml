@@ -14856,3 +14856,34 @@ Come join us and support our festivities!"
   source_url: https://www.cmpv.pt/index.php?op=agenda&id=925
   source_uid: "cmpv-925-2026-12-20"
   id: ce0dbdb7-d8f4-46d2-aa49-94534b1b67b5
+
+# Auto-ingested from CMAH (2026-12-15)
+- date: 2026-12-18
+  end_date: 2026-12-19
+  name: "1.ª Mostra de Teatro Juvenil \"Ativamente\""
+  name_en: "1st Youth Theatre Showcase \"Ativamente\""
+  venue: Centro Cultural e de Congressos de Angra do Heroísmo
+  address: "Canada Nova, Angra do Heroísmo, 9700-130"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Cultural%20e%20de%20Congressos%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  description: "O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, nos dias 18 e 19 de dezembro de 2026, sexta-feira e sábado, a 1.ª Mostra de Teatro Juvenil Ativamente. Promovida pela Cães do Mar, no âmbito do projeto Ativamente, esta iniciativa reúne jovens da Terceira, de Santa Maria, da Graciosa, do Pico e do Faial, num encontro dedicado ao teatro de intervenção social, à criatividade e à reflexão. Ao longo de dois dias, os diferentes grupos apresentam interpretações de duas peças de curta…"
+  description_en: "The Centro Cultural e de Congressos de Angra do Heroísmo hosts, on 18 and 19 December 2026, Friday and Saturday, the 1st Youth Theatre Showcase Ativamente. Promoted by Cães do Mar, as part of the Ativamente project, this initiative brings together young people from Terceira, Santa Maria, Graciosa, Pico and Faial for a gathering dedicated to socially engaged theatre, creativity and reflection. Over two days, the different groups present interpretations of two short plays…"
+  source_url: https://angradoheroismo.pt/evento/1-a-mostra-de-teatro-juvenil-ativamente/
+  source_uid: "2106@angradoheroismo.pt"
+  tags:
+  - theater
+
+  id: 9315e5d4-48e8-4987-9195-47a2deb8e675
+  locality: angra
+- date: 2027-01-10
+  name: "Corrida dos Reis 2027"
+  name_en: "Kings Race 2027"
+  venue: Angra do Heroísmo
+  address: "Concelho de Angra do Heroísmo, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "10:00"
+  description: "O Largo de São Bento acolhe, no dia 10 de janeiro de 2027, domingo, às 10h00, a Corrida dos Reis 2027. Uma iniciativa desportiva que convida à prática de atividade física e à participação numa manhã de convívio, promovendo o desporto e um estilo de vida ativo. Inscrições via: fpacompeticoes.pt"
+  description_en: "Largo de São Bento hosts, on Sunday, January 10, 2027, at 10:00 a.m., the Kings Race 2027. A sporting initiative that invites people to take part in physical activity and enjoy a morning together, promoting sport and an active lifestyle. Registrations via: fpacompeticoes.pt"
+  source_url: https://angradoheroismo.pt/evento/corrida-dos-reis-2027/
+  source_uid: "2108@angradoheroismo.pt"
+
+  id: be076346-d04f-454c-b57b-4a037eef7281
