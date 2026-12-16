@@ -106,6 +106,8 @@ def _duplicate(event: dict, existing: list[dict]) -> bool:
     """
     conflict = None
     for other in existing:
+        if event.get("source_uid") and event["source_uid"] == other.get("superseded_whatson_uid"):
+            return True
         same_uid = event.get("source_uid") and event["source_uid"] == other.get("source_uid")
         if same_uid and other.get("cancelled") is True:
             return True

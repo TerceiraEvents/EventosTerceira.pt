@@ -7,7 +7,7 @@ lang_alt: /pt/resources/
 
 <h2>Other Places to Find Events</h2>
 
-<p class="section-intro">We're not the only game in town. These sources were checked on 4 September 2026. Prefer official municipal, organizer, and venue sources for final details. Aggregators and community listings are discovery tools and may be incomplete or stale.</p>
+<p class="section-intro">Find local programmes by town, venue or organiser. Check the original announcement for the date, meeting point and any booking requirements. Some social posts are only visible when signed in.</p>
 
 <div class="venue-card">
   <h3>Bullfight Finder App</h3>
@@ -62,6 +62,22 @@ lang_alt: /pt/resources/
   <div class="venue-regulars">
     <p>First-party programme from the Public Library and Regional Archive Lu&iacute;s da Silva Ribeiro, including BiblioAgenda, talks, workshops, exhibitions, and calendar exports.</p>
     <p><a href="https://bparlsr.azores.gov.pt/destaques/">bparlsr.azores.gov.pt</a></p>
+  </div>
+</div>
+
+<div class="venue-card">
+  <h3>Museu de Angra do Heroísmo</h3>
+  <div class="venue-regulars">
+    <p>Check the monthly agenda for family activities, talks and concerts. Exhibition pages give opening and closing dates.</p>
+    <p><a href="https://museu-angra.cultura.azores.gov.pt/agenda/">Monthly agenda</a> &middot; <a href="https://museu-angra.cultura.azores.gov.pt/events/">Events</a> &middot; <a href="https://museu-angra.cultura.azores.gov.pt/exhibition/temporarias/">Temporary exhibitions</a> &middot; <a href="https://museu-angra.cultura.azores.gov.pt/exhibition/mostras/">Displays</a></p>
+  </div>
+</div>
+
+<div class="venue-card">
+  <h3>The Texan &amp; The Garden Club</h3>
+  <div class="venue-regulars">
+    <p>For special dinners, live music and watch parties in Angra, open the event to see seating times and prices.</p>
+    <p><a href="https://tableamigo.com/events">Events and bookings</a></p>
   </div>
 </div>
 
@@ -151,6 +167,11 @@ lang_alt: /pt/resources/
       <li><a href="https://www.instagram.com/espacoamit/">@espacoamit</a> &middot; <a href="https://www.instagram.com/cjazzamit/">@cjazzamit</a> &mdash; AMIT event space and jazz course</li>
       <li><a href="https://www.instagram.com/aaipazores/">@aaipazores</a> &mdash; independent arts and cultural events</li>
       <li><a href="https://www.instagram.com/caes.do.mar/">@caes.do.mar</a> &middot; <a href="https://www.instagram.com/ruadireita.azores/">@ruadireita.azores</a> &mdash; seasonal independent culture and festivals</li>
+      <li><a href="https://www.instagram.com/bpar.lsr/">@bpar.lsr</a> &mdash; public library events and bookmobile routes</li>
+      <li><a href="https://www.instagram.com/escudoe20cafe/">@escudoe20cafe</a> &mdash; Escudo &amp; 20 game nights and Saturday karaoke</li>
+      <li><a href="https://www.instagram.com/azoresbookhotel/">@azoresbookhotel</a> &mdash; public readings and special dinners</li>
+      <li><a href="https://www.instagram.com/azoresgamefest/">@azoresgamefest</a> &mdash; gaming festival, tournaments and guest announcements</li>
+      <li><a href="https://www.instagram.com/ebruartterceira/">@ebruartterceira</a> &mdash; paper marbling and weaving workshops</li>
       <li><a href="https://www.instagram.com/museu.angra/">@museu.angra</a> &mdash; Museu de Angra do Hero&iacute;smo</li>
       <li><a href="https://www.instagram.com/twinstheclub/">@twinstheclub</a> &mdash; Twins Club</li>
       <li><a href="https://www.instagram.com/winenot.terceira/">@winenot.terceira</a> &mdash; Wine Not?</li>
@@ -159,7 +180,7 @@ lang_alt: /pt/resources/
   </div>
 </div>
 
-<h2>Facebook Pages</h2>
+<h2>Facebook Pages and Groups</h2>
 
 <p class="section-intro">Some venues and organizations post events primarily on Facebook.</p>
 
@@ -170,8 +191,18 @@ lang_alt: /pt/resources/
       <li><a href="https://www.facebook.com/oficinadangra/">Oficina d'Angra / Casa do Sal</a> &mdash; alternative music and cultural events</li>
       <li><a href="https://www.facebook.com/p/Havanna-Terceira-100059128671983/">Havanna Terceira</a> &mdash; party nights and DJ events</li>
       <li><a href="https://www.facebook.com/livrarialardocelivro/">Lar Doce Livro</a> &mdash; readings, book launches, cultural events</li>
+      <li><a href="https://www.facebook.com/cmangradoheroismo/">Câmara Municipal de Angra do Heroísmo</a> &mdash; city events, concerts and cinema</li>
       <li><a href="https://www.facebook.com/MunicipioPraiaVitoria/">Munic&iacute;pio Praia da Vit&oacute;ria</a> &mdash; official Praia da Vit&oacute;ria city council page</li>
       <li><a href="https://www.facebook.com/agendapraiacultural/">Agenda Praia Cultural</a> &mdash; cultural programming from Praia da Vit&oacute;ria</li>
+      <li><a href="https://www.facebook.com/bparlsr/">Biblioteca Luís da Silva Ribeiro</a> &mdash; library activities and bookmobile schedules</li>
+      <li><a href="https://www.facebook.com/MuseuDeAngraDoHeroismo/">Museu de Angra do Heroísmo</a> &mdash; museum activities and concerts</li>
+      <li><a href="https://www.facebook.com/cineclubeilhaterceira/">Cine-Clube da Ilha Terceira</a> &mdash; screenings and season announcements</li>
+      <li><a href="https://www.facebook.com/p/Library-Boutique-Hotel-61556135734547/">Azores Book Hotel</a> &mdash; cultural events and seasonal dinners</li>
+      <li><a href="https://www.facebook.com/azoresgamefest/">Azores GameFest</a> &mdash; festival programme and registration</li>
+      <li><a href="https://www.facebook.com/jfscpraiadavitoria/">Junta de Freguesia de Santa Cruz</a> &mdash; community activities in Praia da Vitória</li>
+      <li><a href="https://www.facebook.com/azoresbravostrail/">Azores Bravos Trail</a> &mdash; trail runs and race notices</li>
+      <li><a href="https://www.facebook.com/soundstoreazores/">Soundstore / The Vinyl Lounge</a> &mdash; Angra record shop and music events</li>
+      <li><a href="https://www.facebook.com/groups/1301827598546888/">Eventos Ilha Terceira</a> &mdash; community listings shared across the island</li>
       <li><a href="https://www.facebook.com/groups/308361896484142/">Ilha Terceira - Eventos</a> &mdash; community group for sharing events across the island</li>
     </ul>
   </div>

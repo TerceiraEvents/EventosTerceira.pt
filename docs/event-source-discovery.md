@@ -1,6 +1,17 @@
 # Terceira event-source discovery
 
-Companion to [the scan runbook](runbook-social-scan.md). Latest pass: **2026-10-30 Asia/Tokyo / 2026-10-29 Atlantic/Azores**. The [dated coverage and candidate ledger](audit-2026-10-30.md) records the checked sources and remaining gaps. A source is useful when it supplies new, verifiable local events or corrects existing details, not simply when its homepage loads.
+Companion to [the scan runbook](runbook-social-scan.md). The [16 December 2026 scan ledger](audit-2026-12-16.md) covers the public routes and their limits.
+
+## Pair social announcements with programmes
+
+| Start with | Follow through to | What to check |
+|---|---|---|
+| [Lar Doce Livro](https://www.instagram.com/livraria_lardocelivro/) | The agenda carousel and posts published after it | Read all slides, including dates on the second half of a month, price exceptions and closing dates. A pinned post may be months old. |
+| [Library](https://www.instagram.com/bpar.lsr/) | [Destaques](https://bparlsr.azores.gov.pt/destaques/) and the next page link | Read the live month and individual session dates. The library reuses pages across months. |
+| [Praia municipality](https://www.facebook.com/MunicipioPraiaVitoria/) | [Agenda](https://www.cmpv.pt/index.php?op=agenda), each poster, [municipal news](https://www.cmpv.pt/index.php?op=noticias) | Verify the actual venue, meeting point and admission. Ticket office hours and poster text can differ from the caption. |
+| [Angra municipality](https://www.instagram.com/angradoheroismo/) | [City calendar](https://angradoheroismo.pt/eventos/), iCal and linked seasonal programmes | Compare individual dates with later corrections. Check each show and exhibition separately against existing listings. |
+| [Escudo &amp; 20](https://www.instagram.com/escudoe20cafe/), [Garden Club](https://www.instagram.com/thegardenclub.angra/) and [The Texan](https://www.instagram.com/thetexanbar/) | Individual weekend posters and [Texan event reservations](https://tableamigo.com/events) | Match the room and date. A choice of seatings does not establish one show time. |
+| [Ilha Terceira - Eventos](https://www.facebook.com/groups/308361896484142/) and [Eventos Ilha Terceira](https://www.facebook.com/groups/1301827598546888/) | The original organiser’s announcement | Record how far each accessible feed reaches. Keep shares with no confirmed local venue as leads. |
 
 ## Search procedure
 

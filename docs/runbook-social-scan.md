@@ -3,7 +3,7 @@
 > **Purpose:** Find and verify Terceira events across official calendars, organizer websites, search, Instagram, and Facebook, then update the data through a PR.
 > **Cadence:** Run once a week (or whenever you notice the upcoming-events list is getting thin).
 > **Time required:** ~30–60 minutes depending on how active venues have been.
-> **Latest source pass:** 2026-12-12; see the [dated coverage ledger and remaining gaps](audit-2026-12-12.md).
+> The [16 December 2026 public scan](audit-2026-12-16.md) records which sources were visible and where access stopped.
 
 ---
 
@@ -41,7 +41,7 @@ Use this as a maintained starting list for Angra and Praia scans. It is not a gu
 | Lar Doce Livro (`@livraria_lardocelivro`) | Angra | Scan every slide of the pinned monthly agenda carousel and individual corrections. Do not infer a weekly recurrence from one month's dated programme. |
 | AMIT (`@amit.academiamusical`, `@espacoamit`, `@cjazzamit`) | Angra | Check the academy, event-space, and jazz-course accounts. The former `@auditorioamit` handle is unavailable. |
 | AAIP (`@aaipazores`) | Angra | Independent arts source. Cross-check ticketed events on Shotgun when its search is accessible. |
-| Tasca do Camões, Havanna, Porta 42, Texan, Garden Club, Twins, Wine Not?, Sala 319 | Angra/Praia nightlife | Scan recent grids, reels, and highlights. Revalidate `_data/weekly.yml` against current posts before treating a recurring night as already covered. |
+| Tasca do Camões, Havanna, Porta 42, Texan, Garden Club, Twins, Wine Not?, Sala 319 | Angra/Praia nightlife | Scan recent public posts, reels and programme links. Revalidate `_data/weekly.yml` against current posts before treating a recurring night as already covered. |
 | CMPV agenda (`cmpv.pt/index.php?op=agenda`), `@cmpraiadavitoria`, `@agendapraiacultural` | Praia | Primary municipal sources. Read the direct agenda and social programmes; Agenda Praia Cultural supplies the October cinema and Concertos Únicos 2027 posters. |
 | Auditório do Ramo Grande | Praia | Cross-check CMPV, Agenda Praia Cultural, and Ticketline. |
 | Casa Museu Vitorino Nemésio / Biblioteca Municipal Silvestre Ribeiro | Praia | Check CMPV and Agenda Praia Cultural directly. |
@@ -58,7 +58,7 @@ Use this as a maintained starting list for Angra and Praia scans. It is not a gu
 | Songkick + Bandsintown | Angra/Terceira | Secondary music discovery. Bandsintown exposed more current local listings than Songkick on 2026-09-04. Confirm the date and venue with the artist, promoter, or venue. |
 | Eventbrite + Shotgun | Terceira | Discovery for organizer-posted workshops, festivals, and independent arts. Expect bot/rate limits and verify local venue details. |
 | Touradas à corda | Terceira | Covered by `ingest-touradas.yml`. Do not transcribe manually unless the workflow is broken. |
-| Ilha Terceira - Eventos Facebook group | Terceira | Community discovery only. Report explicitly when the group feed could not be scanned completely. |
+| Ilha Terceira - Eventos and Eventos Ilha Terceira Facebook groups | Terceira | Community discovery only. Report explicitly when the group feed could not be scanned completely. |
 | Cine-Clube da Ilha Terceira (`@cineclubedailhaterceira`) | Angra | First-party cinema source. Use its season announcement plus the CMAH season page; enter the actual dated screenings rather than a generic every-Sunday recurrence. |
 | Sabores da Horta (`@sabores_dahort_a`) | Praia | First-party source for strawberry-picking hours and family activities. Recheck the profile because hours can be seasonal. |
 
@@ -95,7 +95,7 @@ Treat `_data/weekly.yml` as a current schedule, not a permanent catalogue:
 1. Recheck each affected venue's most recent first-party post or profile before changing a weekly record.
 2. Record the evidence URL where available and the date and scope of verification. A dated YAML comment can distinguish organizer evidence from a maintainer's local confirmation. Never make `verified_on` imply that an unconfirmed start time was rechecked.
 3. Add a weekly event when the organizer states a recurring day, recent first-party history demonstrates a stable cadence, or a maintainer explicitly confirms the current recurrence. A single dated poster is not sufficient by itself.
-4. Remove or pause a weekly listing only with affirmative evidence of cancellation, closure, an expired seasonal programme, or a maintainer's correction. Sparse posts, login failures, and unsuccessful searches do not demonstrate cancellation. Preserve the existing listing and report what remains uncertain. The 2026-09-04 maintainer confirmations of Camões Thursday Latin night and ongoing Texan karaoke must not be undone merely because a fresh flyer is unavailable.
+4. Remove or pause a weekly listing only with affirmative evidence of cancellation, closure, an expired seasonal programme, or a maintainer's correction. Sparse posts, login failures, and unsuccessful searches do not demonstrate cancellation. Preserve the existing listing and report what remains uncertain. Camões is closed at least through January 2027. Its Monday, Wednesday and Sunday karaoke nights are suspended until reopening. Keep The Texan’s Friday and Saturday karaoke times unless the venue or maintainer confirms a change.
 5. Put monthly agendas, seasonal cinema programmes with skipped weeks, rotating concerts, and other specifically dated schedules in `_data/special_events.yml`.
 6. Update the matching summary in `_data/venues.yml` whenever a weekly schedule changes so the venue and weekly pages do not contradict one another.
 
@@ -103,8 +103,8 @@ Treat `_data/weekly.yml` as a current schedule, not a permanent catalogue:
 
 ## Prerequisites
 
-- You are logged into **Instagram** in the browser (the account that follows all the venue accounts).
-- You are logged into **Facebook** in the same browser session.
+- Check access to **Instagram** and **Facebook** separately. If a site asks for a login, record the limit and continue with accessible public evidence. Only a signed-in pass can cover account-only posts.
+- Stay read-only. Skip stories, highlights and other features that register a view with the author. Do not join groups, react, message, follow accounts or use private posts as public evidence.
 - You have a GitHub account with write access to this repo (or can open a PR from a fork).
 - Today's date is noted — you will need it to distinguish upcoming vs already-past events.
 
@@ -176,13 +176,17 @@ Priority targets:
 
 ## Step 4 — Scan Instagram accounts
 
-Navigate to each account below and scroll the grid looking for event flyers. Read captions, every carousel slide, pinned programmes, highlights, and later corrections. Use Step 2's overlapping publication window, and record the actual publication date where available rather than treating search-result freshness as the event date.
+Navigate to each account below and scroll the grid looking for event flyers. Read captions, every carousel slide, pinned programmes and later corrections. Record which grids ended early and which flyers were unreadable. A grid link alone only establishes that a post exists. Use Step 2's overlapping publication window, and record the actual publication date where available rather than treating search-result freshness as the event date.
 
 ### Priority accounts (most likely to have new events)
 
 | Account | Platform | What to look for |
 |---|---|---|
 | `@angradoheroismo` | Instagram | CMAH-sponsored concerts, exhibitions, festival announcements |
+| [@bpar.lsr](https://www.instagram.com/bpar.lsr/) | Instagram | Check library talks against every page of the dated library calendar. Separate the bookmobile route from events. |
+| [@escudoe20cafe](https://www.instagram.com/escudoe20cafe/) | Instagram | Compare the Saturday karaoke announcement with each weekend’s actual time and games list. |
+| [@azoresbookhotel](https://www.instagram.com/azoresbookhotel/) | Instagram | Read the final carousel slide for standalone dinner prices. Separate dated readings from hotel offers. |
+| [@azoresgamefest](https://www.instagram.com/azoresgamefest/) | Instagram | Check the festival dates, venue and any separately bookable sessions. |
 | `@museu.angra` | Instagram | Official Museu de Angra do Heroísmo account; exhibitions, family programs, outdoor museum events |
 | `@amit.academiamusical` | Instagram | Academy concerts, showcases, auditions |
 | `@espacoamit`, `@cjazzamit` | Instagram | AMIT event-space programme and jazz-course events |
@@ -191,9 +195,9 @@ Navigate to each account below and scroll the grid looking for event flyers. Rea
 | `@livraria_lardocelivro` | Instagram | Pinned monthly agenda carousel, concert/workshop/poetry posts; scan every slide |
 | `@havannaangra` | Instagram | Weekend DJ/live-act schedule posts (Fri/Sat/Sun) |
 | `@porta_42` | Instagram | Saturday night DJ/theme nights |
-| `@tascadocamoes` | Instagram + Facebook | Live music acts (check both — Facebook often has more detail) |
+| `@tascadocamoes` | Instagram + Facebook | Check for an explicit reopening notice before listing any nights |
 | `@thegardenclub.angra` | Instagram | Periodic special nights (less frequent) |
-| `@thetexanbar` | Instagram | Check "Eventos" story highlight; grid posts rare |
+| `@thetexanbar` | Instagram | Compare dated posts with [TableAmigo](https://tableamigo.com/events) for seating times and prices |
 | `@twinstheclub` | Instagram | Major nightclub; skip recurring weekly nights, add one-off guest DJ/special events |
 | `@cineclubedailhaterceira` | Instagram | First-party season announcements and individual cinema screenings |
 | `@sabores_dahort_a` | Instagram | Seasonal strawberry-picking schedule and family activities |
@@ -202,6 +206,7 @@ Navigate to each account below and scroll the grid looking for event flyers. Rea
 
 | Account | Platform | Notes |
 |---|---|---|
+| [@ebruartterceira](https://www.instagram.com/ebruartterceira/) | Instagram | Look for dated public workshops. Private bookings alone do not establish a session. |
 | `@winenot.terceira` | Instagram | Occasional live music nights |
 | `@sala.319` | Instagram | Primarily daily lunch menus; skip unless something unusual |
 | `@caes.do.mar`, `@ruadireita.azores` | Instagram | Seasonal independent culture and festival programmes |
@@ -229,13 +234,19 @@ Some venues post events primarily or exclusively on Facebook. Check these pages:
 
 | Page | What to look for |
 |---|---|
-| **Tasca do Camões** (`facebook.com/tascadocamoes`) | Live music acts — the Photos tab often shows flyers most clearly |
+| **Tasca do Camões** (`facebook.com/tascadocamoes`) | Check for an explicit reopening notice |
 | **Oficina d'Angra / Casa do Sal** (`facebook.com/oficinadangra`) | Casa do Sal cultural events and workshop flyers |
 | **Lar Doce Livro** (`facebook.com/livrarialardocelivro`) | Book launches, poetry nights, weekly agenda cross-posts |
 | **Havanna Terceira** (`facebook.com/p/Havanna-Terceira-100059128671983/`) | Weekend nightlife flyers when Instagram lacks detail |
+| [Câmara Municipal de Angra do Heroísmo](https://www.facebook.com/cmangradoheroismo/) | Compare city concerts, films and announcements with the dated municipal programme. |
+| [Azores Book Hotel](https://www.facebook.com/p/Library-Boutique-Hotel-61556135734547/) | Cross-check public readings, dinners and booking details. |
 | **Município Praia da Vitória** (`facebook.com/MunicipioPraiaVitoria`) | Praia municipal programs, exhibitions, family activities |
 | **Agenda Praia Cultural** (`facebook.com/agendapraiacultural`) | Praia-specific cultural events and venue posts |
-| **Ilha Terceira - Eventos** (community group) | Community-shared events from sources not otherwise covered |
+| [Biblioteca Luís da Silva Ribeiro](https://www.facebook.com/bparlsr/) and [Museu de Angra](https://www.facebook.com/MuseuDeAngraDoHeroismo/) | Talks, workshops and changes to posted times |
+| [Cine-Clube](https://www.facebook.com/cineclubeilhaterceira/) and [Azores GameFest](https://www.facebook.com/azoresgamefest/) | Season posters, age limits and registration |
+| [Twins](https://www.facebook.com/twinsclubazores/) and [Soundstore](https://www.facebook.com/soundstoreazores/) | Guest DJs and concerts |
+| [Santa Cruz](https://www.facebook.com/jfscpraiadavitoria/), [Montanheiros](https://www.facebook.com/Associa%C3%A7%C3%A3o-Os-Montanheiros-105692642853849/), [Bravos Trail](https://www.facebook.com/azoresbravostrail/) and [ADA](https://www.facebook.com/p/ADA-Academia-Desportiva-dos-A%C3%A7ores-100044012323496/) | Parish events, walks, races and open sessions |
+| [Ilha Terceira - Eventos](https://www.facebook.com/groups/308361896484142/) and [Eventos Ilha Terceira](https://www.facebook.com/groups/1301827598546888/) | Check each feed separately. Follow a public share to its organiser and verify the venue on Terceira, date, time and subsequent changes. |
 
 > Note: The direct Casa do Sal page (`facebook.com/casadosal.angra`) and an apparent Teatro Angrense Facebook profile were still not useful on 2026-09-04. Use CMAH, Ticketline, `@oficinadangra`, and venue websites instead.
 
@@ -246,6 +257,8 @@ For Facebook, the **Photos** tab of a page is often the fastest way to spot even
 ## Step 6 — Deduplicate against `special_events.yml`
 
 Search the complete file for each candidate's date, distinctive title, venue, and source identity. Account for Portuguese/English titles, date ranges, and alternative names. Compare detail fields, not just presence: a matching event may need its time, location, race distance, cancellation, or registration information corrected. Check open PRs as well. Run the duplicate validator in Step 8d after editing.
+
+Replay each affected feed after a date correction. If a specific What’s On session would create a second listing for a date the organiser has corrected, follow the [dated session matching rule](event-ingestion.md#duplicate-matching).
 
 Raw file URL for fast Ctrl+F: https://raw.githubusercontent.com/TerceiraEvents/EventosTerceira.pt/main/_data/special_events.yml
 

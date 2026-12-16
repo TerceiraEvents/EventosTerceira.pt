@@ -1,19 +1,6 @@
 - day: Monday
   day_pt: Segunda-feira
   events:
-  - name: Clube de Leitura
-    name_pt: Clube de Leitura
-    venue: Lar Doce Livro
-    address: Rua de São João 22-24, 9700-182 Angra do Heroísmo
-    map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Heroísmo
-    time: "18:15"
-    description: "Weekly reading club. The book and coordinator change monthly; the pinned monthly cultural agenda gives each meeting date."
-    description_pt: "Clube de leitura semanal. O livro e o coordenador mudam todos os meses; a agenda cultural mensal afixada indica as datas de cada encontro."
-    note: "Check the current monthly agenda on Instagram before attending."
-    note_pt: "Consulta a agenda mensal atual no Instagram antes de ir."
-    instagram: https://www.instagram.com/livraria_lardocelivro/
-    source_url: https://www.instagram.com/livraria_lardocelivro/p/Dclfu54CNpn/
-    verified_on: "2026-09-04"
   - name: Karaoke Night
     name_pt: Noite de Karaoke
     venue: Tasca do Camões
@@ -113,6 +100,19 @@
     instagram: https://www.instagram.com/sabores_dahort_a/
     source_url: https://www.instagram.com/sabores_dahort_a/
     verified_on: "2026-09-04"
+  - name: Karaoke Night
+    name_pt: Noite de Karaoke
+    venue: Escudo & 20
+    address: Rua da Palha 86, Angra do Heroísmo
+    map_url: https://www.google.com/maps/search/?api=1&query=Escudo+%26+20%2C+Rua+da+Palha+86%2C+Angra+do+Hero%C3%ADsmo
+    time: "20:30 / 21:00"
+    description: "Saturday karaoke with a minimum spend. The regular announcement lists €2."
+    description_pt: "Karaoke ao sábado com consumo mínimo. O anúncio semanal indica 2 €."
+    note: "Recent start times vary between 20:30 and 21:00. Check this weekend’s post before going."
+    note_pt: "A hora de início varia entre as 20h30 e as 21h00. Confirma o horário na publicação deste fim de semana."
+    instagram: https://www.instagram.com/escudoe20cafe/
+    source_url: https://www.instagram.com/p/DgNF5_5ILhz/
+    verified_on: "2026-12-16"
   - name: Karaoke Night
     name_pt: Noite de Karaoke
     venue: The Texan

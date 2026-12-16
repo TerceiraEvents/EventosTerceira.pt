@@ -9,7 +9,7 @@ lang_alt: /resources/
 
 <h2>Outros Sítios Para Encontrar Eventos</h2>
 
-<p class="section-intro">Não somos os únicos. Estas fontes foram verificadas a 4 de setembro de 2026. Para os dados finais, dá prioridade às fontes oficiais dos municípios, organizações e espaços. Os agregadores e as listagens comunitárias servem para descoberta e podem estar incompletos ou desatualizados.</p>
+<p class="section-intro">Encontra atividades por concelho, espaço ou organização. Confirma o dia, o ponto de encontro e as condições de inscrição no anúncio original. Algumas publicações só ficam visíveis depois de iniciar sessão.</p>
 
 <div class="venue-card">
   <h3>App Bullfight Finder</h3>
@@ -64,6 +64,22 @@ lang_alt: /resources/
   <div class="venue-regulars">
     <p>Programação oficial da Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro, incluindo a BiblioAgenda, conversas, oficinas, exposições e exportações de calendário.</p>
     <p><a href="https://bparlsr.azores.gov.pt/destaques/">bparlsr.azores.gov.pt</a></p>
+  </div>
+</div>
+
+<div class="venue-card">
+  <h3>Museu de Angra do Heroísmo</h3>
+  <div class="venue-regulars">
+    <p>Consulta a agenda mensal para encontrar atividades em família, conversas e concertos. As páginas das exposições indicam quando abrem e encerram as mostras.</p>
+    <p><a href="https://museu-angra.cultura.azores.gov.pt/agenda/">Agenda mensal</a> &middot; <a href="https://museu-angra.cultura.azores.gov.pt/events/">Eventos</a> &middot; <a href="https://museu-angra.cultura.azores.gov.pt/exhibition/temporarias/">Exposições temporárias</a> &middot; <a href="https://museu-angra.cultura.azores.gov.pt/exhibition/mostras/">Mostras</a></p>
+  </div>
+</div>
+
+<div class="venue-card">
+  <h3>The Texan &amp; The Garden Club</h3>
+  <div class="venue-regulars">
+    <p>Para jantares especiais, música ao vivo e transmissões desportivas em Angra, abre a página do evento para consultar horários e preços.</p>
+    <p><a href="https://tableamigo.com/events">Eventos e reservas</a></p>
   </div>
 </div>
 
@@ -153,6 +169,11 @@ lang_alt: /resources/
       <li><a href="https://www.instagram.com/espacoamit/">@espacoamit</a> &middot; <a href="https://www.instagram.com/cjazzamit/">@cjazzamit</a> &mdash; espaço de eventos da AMIT e curso de jazz</li>
       <li><a href="https://www.instagram.com/aaipazores/">@aaipazores</a> &mdash; artes independentes e eventos culturais</li>
       <li><a href="https://www.instagram.com/caes.do.mar/">@caes.do.mar</a> &middot; <a href="https://www.instagram.com/ruadireita.azores/">@ruadireita.azores</a> &mdash; cultura independente e festivais sazonais</li>
+      <li><a href="https://www.instagram.com/bpar.lsr/">@bpar.lsr</a> &mdash; atividades da biblioteca pública e percursos da Bibliomóvel</li>
+      <li><a href="https://www.instagram.com/escudoe20cafe/">@escudoe20cafe</a> &mdash; noites de jogos e karaoke ao sábado no Escudo &amp; 20</li>
+      <li><a href="https://www.instagram.com/azoresbookhotel/">@azoresbookhotel</a> &mdash; leituras públicas e jantares especiais</li>
+      <li><a href="https://www.instagram.com/azoresgamefest/">@azoresgamefest</a> &mdash; festival de videojogos, torneios e convidados</li>
+      <li><a href="https://www.instagram.com/ebruartterceira/">@ebruartterceira</a> &mdash; oficinas de marmoreado de papel e tecelagem</li>
       <li><a href="https://www.instagram.com/museu.angra/">@museu.angra</a> &mdash; Museu de Angra do Hero&iacute;smo</li>
       <li><a href="https://www.instagram.com/twinstheclub/">@twinstheclub</a> &mdash; Twins Club</li>
       <li><a href="https://www.instagram.com/winenot.terceira/">@winenot.terceira</a> &mdash; Wine Not?</li>
@@ -161,7 +182,7 @@ lang_alt: /resources/
   </div>
 </div>
 
-<h2>Páginas de Facebook</h2>
+<h2>Páginas e grupos de Facebook</h2>
 
 <p class="section-intro">Alguns espaços e organizações publicam eventos sobretudo no Facebook.</p>
 
@@ -172,8 +193,18 @@ lang_alt: /resources/
       <li><a href="https://www.facebook.com/oficinadangra/">Oficina d'Angra / Casa do Sal</a> &mdash; música alternativa e eventos culturais</li>
       <li><a href="https://www.facebook.com/p/Havanna-Terceira-100059128671983/">Havanna Terceira</a> &mdash; noites de festa e DJs</li>
       <li><a href="https://www.facebook.com/livrarialardocelivro/">Lar Doce Livro</a> &mdash; leituras, lançamentos e eventos culturais</li>
+      <li><a href="https://www.facebook.com/cmangradoheroismo/">Câmara Municipal de Angra do Heroísmo</a> &mdash; eventos municipais, concertos e cinema</li>
       <li><a href="https://www.facebook.com/MunicipioPraiaVitoria/">Munic&iacute;pio Praia da Vit&oacute;ria</a> &mdash; página oficial da Câmara Municipal da Praia da Vitória</li>
       <li><a href="https://www.facebook.com/agendapraiacultural/">Agenda Praia Cultural</a> &mdash; programação cultural da Praia da Vitória</li>
+      <li><a href="https://www.facebook.com/bparlsr/">Biblioteca Luís da Silva Ribeiro</a> &mdash; atividades da biblioteca e itinerários da Bibliomóvel</li>
+      <li><a href="https://www.facebook.com/MuseuDeAngraDoHeroismo/">Museu de Angra do Heroísmo</a> &mdash; atividades e concertos no museu</li>
+      <li><a href="https://www.facebook.com/cineclubeilhaterceira/">Cine-Clube da Ilha Terceira</a> &mdash; sessões e ciclos de cinema</li>
+      <li><a href="https://www.facebook.com/p/Library-Boutique-Hotel-61556135734547/">Azores Book Hotel</a> &mdash; atividades culturais e jantares festivos</li>
+      <li><a href="https://www.facebook.com/azoresgamefest/">Azores GameFest</a> &mdash; agenda e inscrições no festival</li>
+      <li><a href="https://www.facebook.com/jfscpraiadavitoria/">Junta de Freguesia de Santa Cruz</a> &mdash; atividades na Praia da Vitória</li>
+      <li><a href="https://www.facebook.com/azoresbravostrail/">Azores Bravos Trail</a> &mdash; provas de trail e avisos da organização</li>
+      <li><a href="https://www.facebook.com/soundstoreazores/">Soundstore / The Vinyl Lounge</a> &mdash; loja de discos e eventos musicais em Angra</li>
+      <li><a href="https://www.facebook.com/groups/1301827598546888/">Eventos Ilha Terceira</a> &mdash; divulgação de iniciativas de toda a ilha</li>
       <li><a href="https://www.facebook.com/groups/308361896484142/">Ilha Terceira - Eventos</a> &mdash; grupo comunitário para partilhar eventos por toda a ilha</li>
     </ul>
   </div>
