@@ -13768,9 +13768,9 @@ Come join us and support our festivities!"
   venue: Centro Cultural e de Congressos de Angra do Heroísmo
   address: "Canada Nova, Angra do Heroísmo, 9700-130"
   map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Cultural%20e%20de%20Congressos%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
-  time: "15:00"
-  description: "Na nova saga mágica dos Walt Disney Animation Studios, Billie, uma adolescente impulsiva e pouco convencional, descobre possuir poderes mágicos que, uma vez libertados, a lançam numa viagem repleta de desafios, levando-a para lá dos limites da sua vida suburbana até Hexe, um vasto reino oculto de bruxas. Obrigada a unir forças com Alice, a sua cautelosa mãe, as duas acabam por desvendar mistérios familiares que poderão mudar para sempre o mundo das bruxas. Em exibição: 19 e 20 de dezembro de…"
-  description_en: "In the new magical saga from Walt Disney Animation Studios, Billie, an impulsive and unconventional teenager, discovers she has magical powers which, once unleashed, send her on a journey full of challenges, taking her beyond the limits of her suburban life to Hexe, a vast hidden realm of witches. Forced to join forces with Alice, her cautious mother, the two end up uncovering family mysteries that could change the world of witches forever. Showing: December 19 and 20…"
+  time: "15:00 / 18:00"
+  description: "Sessões em português às 15h00 e às 18h00, tanto no sábado, dia 19, como no domingo, dia 20. Billie e a mãe entram num reino de bruxas para desvendar um segredo de família. Animação, 1 h 50 min, M/6."
+  description_en: "Screenings in Portuguese at 15:00 and 18:00 on both Saturday 19 and Sunday 20 December. Billie and her mother enter a realm of witches to uncover a family secret. Animated film, 1 hour 50 minutes, rated M/6."
   source_url: https://angradoheroismo.pt/evento/cinema-hexe-o-reino-da-magia-vp/
   source_uid: "2060@angradoheroismo.pt"
   tags:
@@ -14134,15 +14134,19 @@ Come join us and support our festivities!"
 
   id: 569867ad-19ba-4d5d-8631-f1b9d4112cfb
 - date: 2026-12-20
-  name: "ASTÉRIX: O REINO DA NÚBIA"
-  name_en: "ASTÉRIX: O REINO DA NÚBIA"
-  venue: Auditório Ramo Grande - Açores
-  map_url: https://www.google.com/maps/search/?api=1&query=Audit%C3%B3rio%20Ramo%20Grande%20-%20A%C3%A7ores%20Angra%20do%20Hero%C3%ADsmo
+  name: "Astérix: O Reino da Núbia"
+  name_en: "Astérix: O Reino da Núbia"
+  venue: "Auditório do Ramo Grande"
+  locality: praia
+  address: "Auditório do Ramo Grande, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Audit%C3%B3rio+do+Ramo+Grande+Praia+da+Vit%C3%B3ria
   time: "15:00"
-  description: "Os irredutíveis gauleses são transformados em crianças inofensivas quando um raro elixir dajuventude cai acidentalmente na poção mágica. Para encontrarem o antídoto e salvarem a aldeiado ataque dos romanos, Astérix e Obélix embarcam numa louca aventura até ao reino distanteda Núbia"
-  description_en: "The irreducible Gauls are turned into harmless children when a rare youth elixir accidentally falls into the magic potion. To find the antidote and save the village from the Romans’ attack, Asterix and Obelix set off on a crazy adventure to the distant kingdom of Nubia"
+  description: "Astérix e Obélix partem para a Núbia em busca de um antídoto. Podes comprar bilhetes online na Ticketline. A bilheteira da Academia de Juventude e das Artes funciona de segunda a sexta-feira, das 08:30 às 13:00 e das 14:00 às 16:30. No domingo, a bilheteira do auditório abre duas horas antes do filme."
+  description_en: "Astérix and Obélix travel to Nubia to find an antidote. Buy tickets online through Ticketline. The youth academy sells tickets Monday to Friday, 08:30–13:00 and 14:00–16:30. On Sunday the auditorium box office opens two hours before the film."
   source_url: https://www.ticketline.pt/evento/asterix-o-reino-da-nubia-110024
   source_uid: "110024@ticketline.pt"
+  tags:
+  - cinema
 
   id: b99a57e8-81d0-4a24-9ad0-79adb7de1508
 - date: 2026-12-31

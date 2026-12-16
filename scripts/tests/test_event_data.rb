@@ -140,6 +140,18 @@ assert_eq bookshop.reject { |e| e.fetch("tags").include?("free") }.map { |e| e["
   assert_eq matches, 1, "one listing for #{title.source} on #{day}"
 end
 
+hexe = special.find { |e| e["id"] == "9e5d4c8a-544c-4961-8f45-0913122cc814" }
+assert_eq hexe&.values_at("date", "end_date", "time"),
+          [Date.new(2026, 12, 19), Date.new(2026, 12, 20), "15:00 / 18:00"], "Hexe has two screenings each day"
+asterix = special.find { |e| e["id"] == "b99a57e8-81d0-4a24-9ad0-79adb7de1508" }
+assert_eq asterix&.values_at("date", "time", "locality", "venue"),
+          [Date.new(2026, 12, 20), "15:00", "praia", "Auditório do Ramo Grande"], "Astérix screens in Praia"
+assert_eq asterix&.fetch("map_url")&.include?("Praia+da+Vit%C3%B3ria"), true, "Astérix map points to Praia"
+
+%w[description description_en].each do |field|
+  assert_eq %w[08:30 13:00 14:00 16:30].all? { |time| asterix[field].include?(time) }, true, "Astérix weekday box office hours in #{field}"
+end
+
 inflatables = special.select { |e| e["date"] == Date.new(2026, 12, 20) && e["name"].include?("Insufláveis") }
 assert_eq inflatables.map { |e| e["locality"] }.sort, %w[angra praia], "both Christmas programmes have inflatables"
 film = special.find { |e| e["id"] == "798f8b88-b88e-4c3d-8601-f7178ef22e9f" }
