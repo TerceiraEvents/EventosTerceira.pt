@@ -66,6 +66,12 @@ def validate_events(data, require_ids: true)
     if event.key?("cancelled") && !(event["cancelled"] == true || event["cancelled"] == false)
       errors << "#{name}: `cancelled` must be a boolean; omit it for live events"
     end
+    if event.key?("superseded_whatson_uid")
+      session = event["superseded_whatson_uid"].to_s.match(/\A[^:\s@]+:(\d{4})-(\d{2})-(\d{2})@whatson\.azores\.gov\.pt\z/)
+      unless session && Date.valid_date?(*session.captures.map(&:to_i))
+        errors << "#{name}: `superseded_whatson_uid` must identify a dated What's On session"
+      end
+    end
     source_uid = event["source_uid"]
     if source_uid.is_a?(String) && !source_uid.empty?
       previous = seen_source_uids[source_uid]

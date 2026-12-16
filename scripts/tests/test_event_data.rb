@@ -116,6 +116,54 @@ assert_eq workflow.fetch('jobs').fetch('validate').fetch('steps').any? { |step| 
 
 puts "published browser-source records"
 special = YAML.safe_load(File.read("_data/special_events.yml"), permitted_classes: [Date])
+[
+  ["6d6d2ca6-afb3-435a-8591-5dcc3272c827", "2026-12-27", "19:00", "Praça Velha"],
+  ["ceef264e-a3a4-4d60-97cf-c9f0540a5467", "2026-12-19", "20:30", "Auditório do Ramo Grande"]
+].each do |id, date, time, venue|
+  record = special.find { |event| event["id"] == id }
+  assert_eq record&.values_at("date", "time", "venue"), [Date.iso8601(date), time, venue], "municipal programme for #{venue}"
+end
+bookshop = special.select { |event| event["source_url"].to_s.include?("/Dg0SQWOiDM8/") }
+slots = %w[16/18:15 17/15:30 18/18:15 18/20:30 19/18:30 19/20:30 20/10:00 20/18:30 22/18:30 23/18:15 26/20:30 27/18:30 31/16:00]
+assert_eq bookshop.map { |e| "#{e["date"]}/#{e["time"]}" }.sort,
+          slots.map { |slot| "2026-12-#{slot}" }, "Lar Doce Livro December programme from the 16th"
+assert_eq bookshop.reject { |e| e.fetch("tags").include?("free") }.map { |e| e["time"] },
+          ["10:00"], "chess tournament has tiered entry fees"
+[
+  [/Azores GameFest/i, "2027-01-29"], [/Tafiti/i, "2026-12-19"],
+  [/Cavalo Selvagem Nove/i, "2026-12-26"], [/Anjos de Natal/i, "2026-11-30"],
+  [/Hora do Conto/i, "2026-12-19"], [/Hora do Conto/i, "2026-12-26"],
+  [/Carolina Deslandes/i, "2027-01-02"], [/Carolina Deslandes/i, "2027-01-03"]
+].each do |title, day|
+  date = Date.iso8601(day)
+  matches = special.count { |e| title.match?(e["name"]) && date.between?(e["date"], e.fetch("end_date", e["date"])) }
+  assert_eq matches, 1, "one listing for #{title.source} on #{day}"
+end
+
+inflatables = special.select { |e| e["date"] == Date.new(2026, 12, 20) && e["name"].include?("Insufláveis") }
+assert_eq inflatables.map { |e| e["locality"] }.sort, %w[angra praia], "both Christmas programmes have inflatables"
+film = special.find { |e| e["id"] == "798f8b88-b88e-4c3d-8601-f7178ef22e9f" }
+assert_eq film&.fetch("source_url"), "https://www.ticketline.pt/evento/cavalo-selvagem-nove-109249", "cinema booking link"
+festival = special.find { |e| e["id"] == "65d77572-a275-4076-9da7-b628b6504ead" }
+assert_eq festival&.fetch("tags")&.include?("free"), true, "GameFest advertises free admission"
+special.select { |e| e["name"].include?("Carolina Deslandes") && e["date"].year == 2027 }.each do |e|
+  copy = e.values_at("description", "description_en", "description_pt").compact.join(" ")
+  assert_eq [/November tickets remain valid/i, /bilhetes de novembro mantêm-se válidos/i].all? { |r| r.match?(copy) },
+            true, "rescheduled tickets for #{e["date"]}"
+end
+assert_eq special.any? { |e| e["id"] == "cd816950-dc82-4bcc-9bd5-fdc012985e10" && e["date"] == Date.new(2027, 11, 23) },
+          false, "airport display does not start in November 2027"
+
+dinner = special.find { |e| e["source_url"].to_s.include?("/Dg-rBARM5_i/") }
+assert_eq dinner&.values_at("date", "venue", "time", "price"),
+          [Date.new(2026, 12, 24), "Azores Book Hotel", nil, "€45"], "Christmas Eve dinner without a room or inferred time"
+
+race = { "name" => "Road race", "date" => Date.new(2026, 12, 27) }
+[false, "", "2054@angradoheroismo.pt", "x:2026-12-32@whatson.azores.gov.pt"].each do |uid|
+  errors = validate_fixture_events([race.merge("superseded_whatson_uid" => uid)])
+  assert_eq errors.any? { |error| error.include?("superseded_whatson_uid") }, true, "reject invalid session #{uid.inspect}"
+end
+
 advent = special.find { |event| event['id'] == '0be9ca7c-280e-4650-94be-9ac94545cb80' }
 assert_eq advent && advent['date'], Date.new(2026, 11, 28), 'Advent preserves official structured and poster date'
 assert_eq advent && advent['time'], '18:00', 'Advent preserves municipal poster time'
@@ -148,6 +196,31 @@ assert_eq nfl && nfl["time"], "17:00", "NFL lists the venue-advertised kickoff"
 assert_eq nfl && nfl["source_url"], "https://www.instagram.com/thetexanbar/p/Ddqy2UfCY6S/",
           "NFL cites the venue announcement"
 venues = YAML.safe_load(File.read("_data/venues.yml"))
+[
+  ["Azores Book Hotel", "azoresbookhotel", "p/Library-Boutique-Hotel-61556135734547"],
+  ["Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro", "bpar.lsr", "bparlsr"]
+].each do |venue, instagram, facebook|
+  profiles = ["https://www.instagram.com/#{instagram}/", "https://www.facebook.com/#{facebook}/"]
+  entry = venues.find { |v| v["name"] == venue }
+  links = entry ? entry.fetch("links").map { |link| link["url"] } : []
+  assert_eq profiles - links, [], "social profiles for #{venue}"
+  %w[resources.md pt/resources.md].each do |page|
+    assert_eq profiles - File.read(page).scan(/href="([^"]+)"/).flatten, [], "links for #{venue} in #{page}"
+  end
+end
+
+shop = venues.find { |v| v["name"] == "Lar Doce Livro" }
+assert_eq weekly.flat_map { |day| day["events"] }.any? { |e| e["venue"] == shop["name"] && e["name"] == "Clube de Leitura" },
+          false, "December reading club has no ongoing weekly slot"
+assert_eq shop.fetch("weekly", []).any? { |e| e["name"].include?("Reading club") }, false, "bookshop lists confirmed dates only"
+
+escudo = weekly.flat_map do |day|
+  day.fetch("events").filter_map { |e| day["day"] if e["venue"] == "Escudo & 20" && e["name"].include?("Karaoke") }
+end
+assert_eq escudo, ["Saturday"], "Escudo & 20 advertises Saturday karaoke"
+club = venues.find { |v| v["name"] == "Escudo & 20" }
+assert_eq club.fetch("weekly", []).filter_map { |e| e["day"] if e["name"].include?("Karaoke") }, escudo, "Escudo & 20 venue and weekly days agree"
+
 texan = venues.find { |venue| venue["name"] == "The Texan / The Garden Club" }
 assert_eq texan.fetch("weekly").any? { |entry| entry["day"] == "Sunday" && entry["name"].include?("NFL") },
           true, "Texan venue summary includes Sunday NFL"

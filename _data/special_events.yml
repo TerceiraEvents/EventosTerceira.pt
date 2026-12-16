@@ -4112,21 +4112,19 @@ Come join us and support our festivities!"
   tags:
   - live-music
 
-# social-scan 2026-11-16 (CHANGE): rescheduled from 13-14 Nov 2026 to 2-3 Jan 2027 per organizer posts https://www.instagram.com/p/DfjxqAPlph8/ (published 2026-11-10) + https://www.instagram.com/p/DfU8widllQy (published 2026-11-04) · confidence: high
 - date: 2027-01-02
-  locality: angra
   id: 7a3f4487-011b-4625-adfa-69dc96533c51
-  end_date: 2027-01-03
-  name: "Concerto: Angra Convida Carolina Deslandes — Voz & Guitarra"
-  name_en: "Concert: Angra Convida Carolina Deslandes — Voice & Guitar"
-  venue: Centro Cultural e de Congressos de Angra do Heroísmo
-  address: "Canada Nova, Santa Luzia, 9700-178 Angra do Heroísmo"
-  map_url: https://www.google.com/maps/search/?api=1&query=CCCAH+Angra+do+Hero%C3%ADsmo
+  name: "Angra Convida Carolina Deslandes — Voz & Guitarra"
+  name_en: "Angra Convida Carolina Deslandes — Voice and Guitar"
+  venue: "Centro Cultural e de Congressos de Angra do Heroísmo"
+  locality: angra
+  address: "Canada Nova, Santa Luzia, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Canada+Nova%2C+Santa+Luzia%2C+Angra+do+Hero%C3%ADsmo
   time: "21:30"
-  description: "Carolina Deslandes performs an intimate voice-and-guitar show on two nights at the CCCAH, on 2 and 3 January 2027 at 21:30. The shows were rescheduled by the organiser from 13 and 14 November 2026; purchased tickets remain valid and refunds are available until 20 November 2026."
-  description_pt: "Carolina Deslandes apresenta um concerto intimista de voz e guitarra em duas noites no CCCAH, a 2 e 3 de janeiro de 2027, às 21h30. Os espetáculos foram reagendados pela organização, deixando as datas de 13 e 14 de novembro de 2026; os bilhetes adquiridos mantêm-se válidos e os reembolsos podem ser pedidos até 20 de novembro de 2026."
-  source_url: https://angradoheroismo.pt/evento/concerto-angra-convida-carolina-deslandes-voz-guitarra/
-  instagram: https://www.instagram.com/angradoheroismo/p/DdoeeiTo3Iz/
+  description: "Carolina Deslandes performs with just voice and guitar. The two nights have separate tickets. November tickets remain valid for the corresponding January performance. Ages 6 and up."
+  description_pt: "Carolina Deslandes apresenta um concerto em formato de voz e guitarra. Cada sessão tem bilhete próprio. Os bilhetes de novembro mantêm-se válidos para a respetiva sessão de janeiro. M/6."
+  source_url: https://whatson.azores.gov.pt/evento/comunicado-or-adiamento-dos-concertos-de-carolina-deslandes-na-ilha-terceira/
+  instagram: https://www.instagram.com/p/DfjxqAPlph8/
   tags:
   - live-music
 
@@ -8251,13 +8249,16 @@ Come join us and support our festivities!"
   end_date: 2027-01-31
   name: "Azores GameFest 2027"
   name_en: "Azores GameFest 2027"
-  venue: Parque Multissetorial da Ilha Terceira
+  venue: "Parque Multissetorial da Ilha Terceira"
   address: "Vinha Brava, 9700-240 Angra do Heroísmo"
   time: "10:00"
   description: "Gaming and esports festival with tournaments, guests, workshops, panels, and family-oriented activities at the Parque Multissetorial's Pavilhão Multiusos."
   description_pt: "Festival de gaming e esports com torneios, convidados, workshops, painéis e atividades para toda a família no Pavilhão Multiusos do Parque Multissetorial."
   source_url: https://angradoheroismo.pt/evento/azores-gamefest/
+  source_uid: "1937@angradoheroismo.pt"
+  instagram: https://www.instagram.com/p/DgPkEAUiXYf/
   tags:
+  - free
   - kid-friendly
 
 - date: 2027-03-13
@@ -9776,13 +9777,18 @@ Come join us and support our festivities!"
   id: 3e536df1-fa6b-47c5-997c-7a456aa3e8d8
   name: "Hora do Conto — Ana Couto e Paulo Freitas"
   name_en: "Story Hour — Ana Couto and Paulo Freitas"
-  venue: Praça Velha
+  venue: "Praça Velha"
   address: "Praça Velha, Angra do Heroísmo"
   time: "11:00"
   description: "Free storytelling for children and families with Ana Couto and Paulo Freitas, in the published municipal October–December programme."
   description_pt: "Sessão gratuita de contos para crianças e famílias com Ana Couto e Paulo Freitas, no programa municipal de outubro a dezembro."
+  source_url: https://angradoheroismo.pt/evento/hora-do-conto-natal-em-angra-2026/
+  source_uid: "2062@angradoheroismo.pt"
   instagram: https://www.instagram.com/angradoheroismo/p/DeSVk0_x9Cg/
-  tags: [literature, kid-friendly, free]
+  tags:
+  - literature
+  - kid-friendly
+  - free
 
 - date: 2026-12-05
   id: e3601cf6-5224-4595-92ed-d215e45d69f8
@@ -9812,25 +9818,35 @@ Come join us and support our festivities!"
   id: 985f0bf2-6eed-449a-9de1-f3954f1a5ed6
   name: "Hora do Conto — Ana Couto e Paulo Freitas"
   name_en: "Story Hour — Ana Couto and Paulo Freitas"
-  venue: Praça Velha
+  venue: "Praça Velha"
   address: "Praça Velha, Angra do Heroísmo"
   time: "11:00"
   description: "Free storytelling for children and families with Ana Couto and Paulo Freitas, in the published municipal October–December programme."
   description_pt: "Sessão gratuita de contos para crianças e famílias com Ana Couto e Paulo Freitas, no programa municipal de outubro a dezembro."
+  source_url: https://whatson.azores.gov.pt/evento/hora-do-conto-1793360673214/
+  source_uid: "sFVYfd4nnra3amrz:2026-12-19@whatson.azores.gov.pt"
   instagram: https://www.instagram.com/angradoheroismo/p/DeSVk0_x9Cg/
-  tags: [literature, kid-friendly, free]
+  tags:
+  - literature
+  - kid-friendly
+  - free
 
 - date: 2026-12-26
   id: 6cdc5163-62ae-4d32-a97f-9ae5c8d0771e
   name: "Hora do Conto — Ana Couto e Paulo Freitas"
   name_en: "Story Hour — Ana Couto and Paulo Freitas"
-  venue: Praça Velha
+  venue: "Praça Velha"
   address: "Praça Velha, Angra do Heroísmo"
   time: "11:00"
   description: "Free storytelling for children and families with Ana Couto and Paulo Freitas, in the published municipal October–December programme."
   description_pt: "Sessão gratuita de contos para crianças e famílias com Ana Couto e Paulo Freitas, no programa municipal de outubro a dezembro."
+  source_url: https://whatson.azores.gov.pt/evento/hora-do-conto-1793360673214/
+  source_uid: "sFVYfd4nnra3amrz:2026-12-26@whatson.azores.gov.pt"
   instagram: https://www.instagram.com/angradoheroismo/p/DeSVk0_x9Cg/
-  tags: [literature, kid-friendly, free]
+  tags:
+  - literature
+  - kid-friendly
+  - free
 
 # Source: https://bparlsr.azores.gov.pt/destaque/biblioagenda-outubro-2/
 
@@ -11923,23 +11939,22 @@ Come join us and support our festivities!"
   - workshop
 
   id: 956d0f60-ac46-4332-a985-0ea37b00a04b
-# social-scan 2026-11-16 (CHANGE): rescheduled from 14 Nov 2026 (this session) to 3 Jan 2027 per organizer posts https://www.instagram.com/p/DfjxqAPlph8/ (published 2026-11-10) + https://www.instagram.com/p/DfU8widllQy (published 2026-11-04) · confidence: high
 - date: 2027-01-03
-  name: "Concerto: Angra Convida Carolina Deslandes – Voz & Guitarra"
-  name_en: "Concert: Angra Convida Carolina Deslandes – Voz & Guitarra"
-  venue: Centro Cultural e de Congressos de Angra do Heroísmo
-  address: "Canada Nova, Angra do Heroísmo, 9700-130"
-  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Cultural%20e%20de%20Congressos%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  id: b660b64e-0f81-4c79-a66c-fe84c5c335b9
+  name: "Angra Convida Carolina Deslandes — Voz & Guitarra"
+  name_en: "Angra Convida Carolina Deslandes — Voice and Guitar"
+  venue: "Centro Cultural e de Congressos de Angra do Heroísmo"
+  locality: angra
+  address: "Canada Nova, Santa Luzia, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Canada+Nova%2C+Santa+Luzia%2C+Angra+do+Hero%C3%ADsmo
   time: "21:30"
-  description: "[REAGENDADO para 2 e 3 de janeiro de 2027] Angra Convida Carolina Deslandes – Voz & Guitarra O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, nos dias 13 e 14 de novembro de 2026, sexta-feira e sábado, às 21h30, o espetáculo «Angra Convida Carolina Deslandes – Voz & Guitarra». Devido à elevada procura por parte do público, foi aberta uma sessão extra para o dia 13 de novembro. Em formato intimista, voz e guitarra, Carolina Deslandes apresenta algumas das canções mais marcantes da música portuguesa contemporânea,… Reagendado pela organização: os espetáculos de 13 e 14 de novembro de 2026 realizam-se a 2 e 3 de janeiro de 2027; bilhetes válidos; reembolsos até 20 de novembro de 2026 (fontes: https://www.instagram.com/p/DfjxqAPlph8/ e https://www.instagram.com/p/DfU8widllQy)."
-  description_en: "[RESCHEDULED to 2 and 3 January 2027] Angra Convida Carolina Deslandes – Voz & Guitarra The Cultural and Congress Centre of Angra do Heroísmo hosts, on Friday and Saturday, 13 and 14 November 2026, at 21:30, the show «Angra Convida Carolina Deslandes – Voz & Guitarra». Due to high demand from the public, an extra session was opened for 13 November. In an intimate format, voice and guitar, Carolina Deslandes presents some of the most striking songs of contemporary Portuguese music,… Rescheduled by the organiser: the 13 and 14 November 2026 shows now take place on 2 and 3 January 2027; tickets remain valid; refunds available until 20 November 2026 (sources: https://www.instagram.com/p/DfjxqAPlph8/ and https://www.instagram.com/p/DfU8widllQy)."
-  source_url: https://angradoheroismo.pt/evento/concerto-angra-convida-carolina-deslandes-voz-guitarra/
+  description: "Carolina Deslandes apresenta um concerto em formato de voz e guitarra. Cada sessão tem bilhete próprio. Os bilhetes de novembro mantêm-se válidos para a respetiva sessão de janeiro. M/6."
+  description_en: "Carolina Deslandes performs with just voice and guitar. The two nights have separate tickets. November tickets remain valid for the corresponding January performance. Ages 6 and up."
+  source_url: https://whatson.azores.gov.pt/evento/comunicado-or-adiamento-dos-concertos-de-carolina-deslandes-na-ilha-terceira/
   source_uid: "1498@angradoheroismo.pt"
+  instagram: https://www.instagram.com/p/DfjxqAPlph8/
   tags:
   - live-music
-
-  id: b660b64e-0f81-4c79-a66c-fe84c5c335b9
-  locality: angra
 - date: 2026-11-27
   name: "Festival Fado Atlântico"
   name_en: "Fado Atlântico Festival"
@@ -11954,21 +11969,6 @@ Come join us and support our festivities!"
   - live-music
 
   id: b22b0460-534b-4774-8433-901b919cb27c
-- date: 2027-01-29
-  end_date: 2027-01-31
-  name: "Azores GameFest"
-  name_en: "Azores GameFest"
-  venue: Parque Multissetorial da Ilha Terceira
-  address: "Vinha Brava, Angra do Heroísmo, 9700-240"
-  map_url: https://www.google.com/maps/search/?api=1&query=Parque%20Multissetorial%20da%20Ilha%20Terceira%20Angra%20do%20Hero%C3%ADsmo
-  time: "10:00"
-  description: "O Azores GameFest, um dos maiores eventos de Gaming e Esports dos Açores regressa à Ilha Terceira, no Pavilhão Multiusos do Parque Multissetorial, entre os dias 29 e 31 de janeiro e promete novas áreas, torneios, convidados, workshops e painéis com muitas novidades e conteúdos dedicados aos fãs do gaming mas também para toda a família."
-  description_en: "The Azores GameFest, one of the largest Gaming and Esports events in the Azores, returns to Terceira Island, at the Multi-Use Pavilion of the Parque Multissetorial, between 29 and 31 January, and promises new areas, tournaments, guests, workshops and panels with many novelties and content dedicated to gaming fans but also for the whole family."
-  source_url: https://angradoheroismo.pt/evento/azores-gamefest/
-  source_uid: "1937@angradoheroismo.pt"
-
-  id: 669a2215-ddc0-421d-ae18-232755e363a9
-
 # Auto-ingested from Ticketline (2026-11-01)
 - date: 2026-11-07
   name: "ENQUANTO HOUVER QUEM CANTE"
@@ -12487,20 +12487,23 @@ Come join us and support our festivities!"
 
   id: 15c2721c-939f-4ee1-981d-a1fe056af974
 - date: 2026-11-28
-  end_date: 2027-01-30
+  id: 90ce8aba-c75d-4c9f-a981-855348994308
+  end_date: 2027-03-14
   kind: exhibition
   name: "Exposição de Pintura de Vasco Pereira da Costa"
   name_en: "Painting Exhibition by Vasco Pereira da Costa"
-  venue: Museu de Angra do Heroísmo
+  venue: "Museu de Angra do Heroísmo"
+  locality: angra
+  address: "Ladeira de São Francisco, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Museu+de+Angra+do+Hero%C3%ADsmo
   time: "15:00"
-  description: "📅 Inauguração: 28 de novembro de 2026 🕒 15h00 📍 Museu de Angra do Heroísmo — Sala Dacosta 🎟️ Entrada livre O Museu de Angra do Heroísmo inaugura uma exposição de pintura de Vasco Pereira da Costa, que convida o público a descobrir o universo criativo deste artista terceirense. Nascido na ilha Terceira, em 1948, Vasco Pereira da Costa desenvolveu um percurso ligado às artes plásticas, à literatura e à dinamização cultural. A sua pintura caracteriza-se pela expressividade das cores, pela…"
-  description_en: "📅 Opening: 28 November 2026 🕒 15h00 📍 Museu de Angra do Heroísmo — Sala Dacosta 🎟️ Free admission Museu de Angra do Heroísmo opens a painting exhibition by Vasco Pereira da Costa, inviting the public to discover the creative universe of this artist from Terceira. Born on Terceira Island in 1948, Vasco Pereira da Costa developed a career connected to the visual arts, literature and cultural activities. His painting is characterised by the expressiveness of its colours, by…"
-  source_url: https://whatson.azores.gov.pt/evento/exposicao-de-pintura-de-vasco-pereira-da-costa/
+  description: "A Sala Dacosta do Edifício de São Francisco recebe a pintura de Vasco Pereira da Costa. Entrada livre até 14 de março."
+  description_en: "Paintings by Vasco Pereira da Costa in Sala Dacosta at the São Francisco building. Free admission through 14 March."
+  source_url: https://museu-angra.cultura.azores.gov.pt/exhibitions/pintura-de-vasco-pereira-da-costa/
   source_uid: "snUMwLqYZHCtDl1L:2026-11-28@whatson.azores.gov.pt"
   tags:
   - exhibition
   - free
-  id: 90ce8aba-c75d-4c9f-a981-855348994308
 
 # Auto-ingested from CMPV (2026-11-15)
 - date: 2026-12-06
@@ -13090,19 +13093,6 @@ Come join us and support our festivities!"
   - workshop
 
   id: 47e647c0-a2fa-4a1d-bfc3-9642215a47dd
-- date: 2026-12-19
-  name: "Hora do Conto"
-  name_en: "Story Time"
-  venue: Centro Cultural e de Congressos de Angra do Heroísmo e Praça Velha
-  description: "📅 31 de outubro; 7, 14, 21 e 28 de novembro; 5, 12, 19 e 26 de dezembro 🕒 De acordo com a programação 📍 Centro Cultural e de Congressos de Angra do Heroísmo e Praça Velha, Terceira (Google Maps) A iniciativa Hora do Conto convida crianças e famílias a embarcar em viagens pelo mundo da imaginação através da leitura e narração de histórias. Com sessões dinamizadas por Ana Couto e Paulo Freitas, a atividade promove o gosto pela leitura e proporciona momentos de descoberta, aprendizagem e partilha.…"
-  description_en: "📅 October 31; November 7, 14, 21 and 28; December 5, 12, 19 and 26 🕒 According to the schedule 📍 Centro Cultural e de Congressos de Angra do Heroísmo and Praça Velha, Terceira (Google Maps) The Story Time initiative invites children and families to embark on journeys through the world of imagination through reading and storytelling. With sessions led by Ana Couto and Paulo Freitas, the activity promotes a love of reading and offers moments of discovery, learning and sharing…"
-  source_url: https://whatson.azores.gov.pt/evento/hora-do-conto-1793360673214/
-  source_uid: "sFVYfd4nnra3amrz:2026-12-19@whatson.azores.gov.pt"
-  tags:
-  - literature
-  - free
-  id: 735471c0-e115-44b2-bf30-9ed120e2fd01
-
 # Auto-ingested from What's On Azores (2026-11-17)
 - date: 2026-11-17
   name: "O Amor tem Quatro Patas"
@@ -13170,45 +13160,6 @@ Come join us and support our festivities!"
   - free
 
   id: 36e710b4-00e1-4cd7-a0ba-c8bc35fc0eca
-- date: 2026-12-26
-  name: "Hora do Conto"
-  name_en: "Story Time"
-  venue: Centro Cultural e de Congressos de Angra do Heroísmo e Praça Velha
-  description: "📅 31 de outubro; 7, 14, 21 e 28 de novembro; 5, 12, 19 e 26 de dezembro 🕒 De acordo com a programação 📍 Centro Cultural e de Congressos de Angra do Heroísmo e Praça Velha, Terceira (Google Maps) A iniciativa Hora do Conto convida crianças e famílias a embarcar em viagens pelo mundo da imaginação através da leitura e narração de histórias. Com sessões dinamizadas por Ana Couto e Paulo Freitas, a atividade promove o gosto pela leitura e proporciona momentos de descoberta, aprendizagem e partilha.…"
-  description_en: "📅 October 31; November 7, 14, 21 and 28; December 5, 12, 19 and 26 🕒 According to the programme 📍 Centro Cultural e de Congressos de Angra do Heroísmo and Praça Velha, Terceira (Google Maps) The Story Time initiative invites children and families to embark on journeys through the world of imagination through reading and storytelling. With sessions led by Ana Couto and Paulo Freitas, the activity encourages a love of reading and provides moments of discovery, learning and sharing…"
-  source_url: https://whatson.azores.gov.pt/evento/hora-do-conto-1793360673214/
-  source_uid: "sFVYfd4nnra3amrz:2026-12-26@whatson.azores.gov.pt"
-  tags:
-  - literature
-  - free
-
-  id: 2179c769-64a0-46f3-b541-8b07a1976c5d
-- date: 2027-01-02
-  name: "COMUNICADO | ADIAMENTO DOS CONCERTOS DE CAROLINA DESLANDES NA ILHA TERCEIRA"
-  name_en: "ANNOUNCEMENT | POSTPONEMENT OF CAROLINA DESLANDES CONCERTS ON TERCEIRA ISLAND"
-  venue: Centro Cultural e de Congressos de Angra do Heroísmo
-  description: "Por motivos de saúde que impedem atualmente a deslocação aérea da artista, os concertos de Carolina Deslandes, inicialmente agendados para os dias 13 e 14 de novembro de 2026 no Centro Cultural e de Congressos de Angra do Heroísmo, foram adiados para os dias 2 e 3 de janeiro de 2027. ✅ Os bilhetes já adquiridos mantêm-se válidos para as novas datas, não sendo necessária qualquer troca. 💳 Os espectadores que pretendam solicitar o reembolso deverão dirigir-se ao respetivo local de compra até ao…"
-  description_en: "For health reasons that currently prevent the artist from travelling by air, Carolina Deslandes’ concerts, initially scheduled for 13 and 14 November 2026 at Centro Cultural e de Congressos de Angra do Heroísmo, have been postponed to 2 and 3 January 2027. ✅ Tickets already purchased remain valid for the new dates, and no exchange is necessary. 💳 Spectators wishing to request a refund should go to the respective point of purchase by…"
-  source_url: https://whatson.azores.gov.pt/evento/comunicado-or-adiamento-dos-concertos-de-carolina-deslandes-na-ilha-terceira/
-  source_uid: "seFwf1uLm6qhKo43:2027-01-02@whatson.azores.gov.pt"
-  tags:
-  - live-music
-
-  id: 09719d63-8381-4b4c-a933-c7a5ddddb314
-  locality: angra
-- date: 2027-01-03
-  name: "COMUNICADO | ADIAMENTO DOS CONCERTOS DE CAROLINA DESLANDES NA ILHA TERCEIRA"
-  name_en: "ANNOUNCEMENT | POSTPONEMENT OF CAROLINA DESLANDES CONCERTS ON TERCEIRA ISLAND"
-  venue: Centro Cultural e de Congressos de Angra do Heroísmo
-  description: "Por motivos de saúde que impedem atualmente a deslocação aérea da artista, os concertos de Carolina Deslandes, inicialmente agendados para os dias 13 e 14 de novembro de 2026 no Centro Cultural e de Congressos de Angra do Heroísmo, foram adiados para os dias 2 e 3 de janeiro de 2027. ✅ Os bilhetes já adquiridos mantêm-se válidos para as novas datas, não sendo necessária qualquer troca. 💳 Os espectadores que pretendam solicitar o reembolso deverão dirigir-se ao respetivo local de compra até ao…"
-  description_en: "For health reasons that currently prevent the artist from travelling by air, Carolina Deslandes’s concerts, initially scheduled for 13 and 14 November 2026 at Centro Cultural e de Congressos de Angra do Heroísmo, have been postponed to 2 and 3 January 2027. ✅ Tickets already purchased remain valid for the new dates, and no exchange is necessary. 💳 Spectators wishing to request a refund should go to the respective place of purchase by…"
-  source_url: https://whatson.azores.gov.pt/evento/comunicado-or-adiamento-dos-concertos-de-carolina-deslandes-na-ilha-terceira/
-  source_uid: "seFwf1uLm6qhKo43:2027-01-03@whatson.azores.gov.pt"
-  tags:
-  - live-music
-
-  id: d8796992-f7fb-4934-b820-3efe0bda974a
-  locality: angra
 - date: 2027-01-10
   name: "Concerto de Ano Novo"
   name_en: "New Year's Concert"
@@ -13722,19 +13673,22 @@ Come join us and support our festivities!"
   - live-music
 
   id: 35f5eda1-a629-4812-8f89-f0462dfa126b
-- date: 2026-12-26
+- date: 2026-12-27
+  id: 6d6d2ca6-afb3-435a-8591-5dcc3272c827
   name: "Corrida de São Silvestre 2026 – Angra do Heroísmo"
   name_en: "2026 São Silvestre Race – Angra do Heroísmo"
-  venue: Praça Velha
-  address: "Praça Velha, Angra do Heroísmo, 9701-857"
-  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20Velha%20Angra%20do%20Hero%C3%ADsmo
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
   time: "19:00"
-  description: "A Praça Velha acolhe, no dia 26 de dezembro de 2026, sábado, às 19h00, a Corrida de São Silvestre 2026 – Angra do Heroísmo. Organizada pela Associação de Atletismo da Ilha Terceira, em parceria com a Câmara Municipal de Angra do Heroísmo, esta iniciativa desportiva convida atletas e entusiastas da corrida a participar em mais uma edição de uma prova que promove a prática desportiva e proporciona uma forma ativa de assinalar o final do ano. Inscrições via: fpacompeticoes.pt"
-  description_en: "Praça Velha hosts, on Saturday, December 26, 2026, at 7:00 p.m., the 2026 São Silvestre Race – Angra do Heroísmo. Organised by Associação de Atletismo da Ilha Terceira, in partnership with Câmara Municipal de Angra do Heroísmo, this sporting initiative invites athletes and running enthusiasts to take part in another edition of an event that promotes sport and provides an active way to mark the end of the year. Registrations via: fpacompeticoes.pt"
+  description: "A concentração para a São Silvestre é no domingo, 27 de dezembro, às 19h00, na Praça Velha. A Associação de Atletismo da Ilha Terceira e a Câmara Municipal de Angra do Heroísmo organizam a prova."
+  description_en: "Meet in Praça Velha on Sunday 27 December at 19:00 for the São Silvestre road race, organised by the island athletics association and Angra city council."
   source_url: https://angradoheroismo.pt/evento/corrida-de-sao-silvestre-2026-angra-do-heroismo/
   source_uid: "2054@angradoheroismo.pt"
-
-  id: 6d6d2ca6-afb3-435a-8591-5dcc3272c827
+  superseded_whatson_uid: "sWCYYopqdp4dw5bc:2026-12-26@whatson.azores.gov.pt"
+  tags:
+  - outdoor
 - date: 2027-01-30
   name: "Concerto: Rita Guerra – Voz & Piano (angracomvida)"
   name_en: "Concert: Rita Guerra – Voice & Piano (angracomvida)"
@@ -13807,26 +13761,6 @@ Come join us and support our festivities!"
 
   id: 3c2a1012-8098-4387-b51e-4b582a8768f0
   locality: angra
-- date: 2026-11-28
-  end_date: 2026-12-26
-  kind: exhibition
-  name: "Hora do Conto (Natal em Angra 2026)"
-  name_en: "Storytime (Christmas in Angra 2026)"
-  venue: Praça Velha
-  address: "Praça Velha, Angra do Heroísmo, 9701-857"
-  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20Velha%20Angra%20do%20Hero%C3%ADsmo
-  time: "11:00"
-  description: "A Praça Velha acolhe, nos dias 28 de novembro e 5, 12, 19 e 26 de dezembro de 2026, sábados, às 11h00, a iniciativa «Hora do Conto», com Ana Couto e Paulo Freitas. Entrada livre."
-  description_en: "Praça Velha hosts the “Storytime” event on November 28 and December 5, 12, 19 and 26, 2026, Saturdays, at 11:00, with Ana Couto and Paulo Freitas. Free admission."
-  source_url: https://angradoheroismo.pt/evento/hora-do-conto-natal-em-angra-2026/
-  source_uid: "2062@angradoheroismo.pt"
-  tags:
-  - literature
-  - exhibition
-  - live-music
-  - theater
-
-  id: 7d3c37f2-20cf-4588-96e8-39f83ab4baac
 - date: 2026-12-19
   end_date: 2026-12-20
   name: "Cinema: Hexe – O Reino da Magia (VP)"
@@ -13845,36 +13779,41 @@ Come join us and support our festivities!"
   id: 9e5d4c8a-544c-4961-8f45-0913122cc814
   locality: angra
 - date: 2026-12-26
+  id: 798f8b88-b88e-4c3d-8601-f7178ef22e9f
   end_date: 2026-12-28
-  name: "https://www.youtube.com/watch?v=WdN0qTUQ_lQ"
-  name_en: "https://www.youtube.com/watch?v=WdN0qTUQ_lQ"
-  venue: Centro Cultural e de Congressos de Angra do Heroísmo
-  address: "Canada Nova, Angra do Heroísmo, 9700-130"
-  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Cultural%20e%20de%20Congressos%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  name: "Cavalo Selvagem Nove"
+  name_en: "Wild Horse Nine"
+  venue: "Centro Cultural e de Congressos de Angra do Heroísmo"
+  locality: angra
+  address: "Canada Nova, Santa Luzia, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Canada+Nova%2C+Santa+Luzia%2C+Angra+do+Hero%C3%ADsmo
   time: "21:00"
-  description: "Pouco antes do golpe chileno de 1973, os agentes da CIA Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa, por indicação do seu chefe, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha, os dois parceiros de longa data confrontam-se com um passado obscuro e conspirações do presente. Entretanto, o vínculo inesperado de Chris com duas estudantes rebeldes (Mariana di Girolamo e Ailín Salas) ameaça transformar a estadia neste paraíso remoto numa…"
-  description_en: "Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are sent from Santiago to Easter Island at the recommendation of their boss, MJ (Steve Buscemi). Among the island’s iconic statues, the two longtime partners confront a dark past and present-day conspiracies. Meanwhile, Chris’s unexpected bond with two rebellious students (Mariana di Girolamo and Ailín Salas) threatens to turn their stay in this remote paradise into a…"
-  source_url: https://angradoheroismo.pt/evento/https-www-youtube-com-watchvwdn0qtuq_lq/
+  description: "John Malkovich e Sam Rockwell interpretam dois agentes enviados à Ilha de Páscoa em 1973. Sessões no Pequeno Auditório às 21h00 nos dias 26, 27 e 28 de dezembro."
+  description_en: "John Malkovich and Sam Rockwell play two agents sent to Easter Island in 1973. Screenings at 21:00 on 26, 27 and 28 December in the small auditorium."
+  source_url: https://www.ticketline.pt/evento/cavalo-selvagem-nove-109249
   source_uid: "2061@angradoheroismo.pt"
   tags:
   - cinema
 
-  id: 798f8b88-b88e-4c3d-8601-f7178ef22e9f
-  locality: angra
-
 # Auto-ingested from CMPV (2026-11-24)
 - date: 2026-12-19
+  id: ceef264e-a3a4-4d60-97cf-c9f0540a5467
   name: "Os Descendentes"
   name_en: "Os Descendentes"
-  venue: "- Nas duas horas que antecedem o espetáculo"
-  address: no Auditório do Ramo Grande
-  map_url: https://www.google.com/maps/search/?api=1&query=-%20Nas%20duas%20horas%20que%20antecedem%20o%20espet%C3%A1culo%20Praia%20da%20Vit%C3%B3ria
+  venue: "Auditório do Ramo Grande"
+  locality: praia
+  address: "Auditório do Ramo Grande, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Audit%C3%B3rio+do+Ramo+Grande+Praia+da+Vit%C3%B3ria
   time: "20:30"
-  description: "O grupo musical alentejano “Os Descendentes” marca presença na Praia da Vitória, com um espetáculo no dia 19 de dezembro, pelas 20h30, no Auditório do Ramo Grande. - Academia de Juventude de e das Artes da Ilha Terceira, de segunda a sexta-feira, das 08h30 às 16h30, com interrupção para almoço (13h – 14h);"
-  description_en: "The Alentejo musical group “Os Descendentes” will be performing in Praia da Vitória, with a show on December 19 at 20:30, at the Auditório do Ramo Grande. - Academia de Juventude de e das Artes da Ilha Terceira, Monday to Friday, from 08:30 to 16:30, with a break for lunch (13:00 – 14:00);"
+  description: "O trio alentejano atua na Praia. Bilhetes a 15 € na Ticketline, na Academia de Juventude e das Artes nos dias úteis ou no auditório nas duas horas antes do concerto."
+  description_en: "The trio from the Alentejo plays in Praia. Tickets cost €15 through Ticketline, at the youth academy on weekdays or at the auditorium in the two hours before showtime."
+  price: "€15"
   source_url: https://www.cmpv.pt/index.php?op=agenda&id=923
   source_uid: "cmpv-923-2026-12-19"
-  id: ceef264e-a3a4-4d60-97cf-c9f0540a5467
+  instagram: https://www.instagram.com/p/Dg91v9klgSN/
+  facebook: https://www.facebook.com/MunicipioPraiaVitoria/posts/pfbid027CCvy93r9fvytepHTjfGtz1KgyMBMQzXknNHwspETEFM9UBr2bFPHPgkUvymnoDKl
+  tags:
+  - live-music
 
 # Auto-ingested from CMAH (2026-11-25)
 - date: 2026-12-04
@@ -14050,22 +13989,26 @@ Come join us and support our festivities!"
 
 # Auto-ingested from CMAH (2026-11-26)
 - date: 2026-11-30
+  id: 53ab2c25-8517-412c-996b-f8abe23c3a2a
   end_date: 2026-12-30
   kind: exhibition
   name: "Exposição: Anjos de Natal"
   name_en: "Exhibition: Anjos de Natal"
-  venue: Praça Velha
-  address: "Praça Velha, Angra do Heroísmo, 9701-857"
-  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20Velha%20Angra%20do%20Hero%C3%ADsmo
+  venue: "Ermida de Nossa Senhora da Saúde"
+  locality: angra
+  address: "Ermida de Nossa Senhora da Saúde, Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Ermida+de+Nossa+Senhora+da+Sa%C3%BAde%2C+Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
   time: "17:00"
-  description: "A Ermida de N.ª Sr.ª da Saúde, na Praça Velha, acolhe, de 30 de novembro a 30 de dezembro de 2026, entre as 17h00 e as 22h00, a exposição «Anjos de Natal». A mostra reúne trabalhos manuais desenvolvidos pelos Centros de Convívio do concelho de Angra do Heroísmo, dando a conhecer a criatividade, o talento e a dedicação dos seus participantes, num ambiente marcado pelo espírito e pela tradição natalícia. A inauguração realiza-se no dia 30 de novembro, às 17h00. Entrada livre."
-  description_en: "The Chapel of N.ª Sr.ª da Saúde, in Praça Velha, hosts the exhibition “Anjos de Natal” from November 30 to December 30, 2026, between 5:00 p.m. and 10:00 p.m. The exhibition brings together handicrafts created by the Community Centers of the municipality of Angra do Heroísmo, showcasing the creativity, talent and dedication of their participants in an atmosphere marked by the spirit and traditions of Christmas. The opening takes place on November 30 at 5:00 p.m. Free admission."
-  source_url: https://angradoheroismo.pt/evento/exposicao-anjos-de-natal/
+  visiting_hours: "17:00–22:00"
+  visiting_hours_pt: "17h00–22h00"
+  description: "Os centros de convívio do concelho de Angra expõem os seus anjos de Natal na ermida da Praça Velha. Entrada livre."
+  description_en: "Christmas angels made by members of Angra’s community centres are on display inside the chapel in Praça Velha. Free admission."
+  source_url: https://whatson.azores.gov.pt/evento/exposicao-anjos-de-natal/
   source_uid: "2067@angradoheroismo.pt"
+  instagram: https://www.instagram.com/p/DgOBTjMIdpu/
   tags:
   - exhibition
-
-  id: 53ab2c25-8517-412c-996b-f8abe23c3a2a
+  - free
 - date: 2026-12-07
   name: "Sessão comemorativa: 43.º aniversário da Inscrição da Zona Central de Angra do Heroísmo na Lista do Património Mundial da UNESCO (1983-2026)"
   name_en: "Commemorative session: 43rd anniversary of the inscription of the Central Zone of Angra do Heroísmo on the UNESCO World Heritage List (1983-2026)"
@@ -14296,22 +14239,6 @@ Come join us and support our festivities!"
   tags: [exhibition]
 
 # Auto-ingested from What's On Azores (2026-12-05)
-- date: 2026-11-30
-  end_date: 2026-12-30
-  kind: exhibition
-  name: "Exposição “Anjos de Natal”"
-  name_en: "Exhibition “Anjos de Natal”"
-  venue: Ermida de N.ª Sr.ª da Saúde (Praça Velha)
-  time: "17:00"
-  description: "📅 Data: 30 de novembro a 30 de dezembro de 2026 🕒 Horário: 17:00 às 22:00 📍 Local: Ermida de Nossa Senhora da Saúde (Praça Velha), Angra do Heroísmo 🎟️ Preço: Entrada livre Os Centros de Convívio do concelho de Angra do Heroísmo dão vida ao espírito natalício através de trabalhos manuais que celebram a criatividade, a partilha e a tradição. Visite a exposição «Anjos de Natal» e descubra o talento, a dedicação e a criatividade dos participantes, numa iniciativa que torna esta época ainda mais…"
-  description_en: "📅 Date: 30 November to 30 December 2026 🕒 Hours: 17:00 to 22:00 📍 Location: Ermida de Nossa Senhora da Saúde (Praça Velha), Angra do Heroísmo 🎟️ Price: Free admission The Community Centres of the municipality of Angra do Heroísmo bring the Christmas spirit to life through handicrafts that celebrate creativity, sharing and tradition. Visit the “Anjos de Natal” exhibition and discover the talent, dedication and creativity of the participants, in an initiative that makes this season even more…"
-  source_url: https://whatson.azores.gov.pt/evento/exposicao-anjos-de-natal/
-  source_uid: "sDdCQN4fKa8Jqe7l:2026-11-30@whatson.azores.gov.pt"
-  tags:
-  - exhibition
-  - free
-
-  id: 68106947-4b09-4b24-baa8-4fc848057679
 - date: 2026-12-05
   name: "Apresentação da revista Ilhéu: António Dacosta, Paris e os Açores"
   name_en: "Presentation of the magazine Ilhéu: António Dacosta, Paris and the Azores"
@@ -14460,18 +14387,6 @@ Come join us and support our festivities!"
   source_uid: "sS5adv6E7xYwUpt2:2026-12-31@whatson.azores.gov.pt"
 
   id: 04589975-ad31-457c-b406-1ca90767fdc2
-- date: 2027-11-23
-  name: "Museu Fora de Portas – Jarra do Século XVII"
-  name_en: "Museum Outside Doors – 17th-Century Jug"
-  venue: Aerogare Civil das Lajes
-  description: "📅 Data: De 23 de novembro de 2026 a janeiro de 2027 📍 Local: Aerogare Civil das Lajes No âmbito da iniciativa Museu Fora de Portas, o Museu de Angra do Heroísmo apresenta uma jarra de barro, vidrada a preto e recuperada do fundo do mar, na Baía das Águas. A peça constitui um testemunho das duras condições de vida a bordo dos navios que cruzavam o Atlântico no século XVII. Destinada ao transporte de vinho, apresenta características adaptadas à navegação, como as faces achatadas e os orifícios na…"
-  description_en: "📅 Date: From 23 November 2026 to January 2027 📍 Location: Aerogare Civil das Lajes As part of the Museu Fora de Portas initiative, the Museu de Angra do Heroísmo presents a black-glazed clay jug recovered from the seabed in Baía das Águas. The piece bears witness to the harsh living conditions aboard the ships that crossed the Atlantic in the 17th century. Intended for transporting wine, it has features adapted to navigation, such as flattened sides and holes in the…"
-  source_url: https://whatson.azores.gov.pt/evento/museu-fora-de-portas-jarra-do-seculo-xvii/
-  source_uid: "sNbEkNiqPTAUn31M:2027-11-23@whatson.azores.gov.pt"
-  tags:
-  - exhibition
-  id: cd816950-dc82-4bcc-9bd5-fdc012985e10
-
 # Auto-ingested from What's On Azores (2026-12-06)
 - date: 2026-12-16
   name: "Santa Cruz Night Runners"
@@ -14558,20 +14473,6 @@ Come join us and support our festivities!"
   id: 2e0207b2-84ed-4d3d-bffb-51f28b4d8e45
   locality: angra
 
-# Auto-ingested from Ticketline (2026-12-07)
-- date: 2026-12-26
-  name: "CAVALO SELVAGEM NOVE"
-  name_en: "CAVALO SELVAGEM NOVE"
-  venue: C.C.C. Angra Do Heroísmo - Pequeno Auditório
-  map_url: https://www.google.com/maps/search/?api=1&query=C.C.C.%20Angra%20Do%20Hero%C3%ADsmo%20-%20Pequeno%20Audit%C3%B3rio%20Angra%20do%20Hero%C3%ADsmo
-  time: "21:00"
-  description: "No Chile de 1973, pouco antes do golpe militar que derrubou o governo eleito, dois agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo chefe de serviço, MJ (Steve Buscemi). Entre as famosas estátuas da ilha, os parceiros de longa data navegam entre passados obscuros e conspirações do presente. Ao mesmo tempo, o encontro com duas estudantes progressistas (Mariana di Girolamo e Ailín Salas) inicia um embate psicológico repleto de…"
-  description_en: "In Chile in 1973, shortly before the military coup that overthrew the elected government, two CIA agents, Chris (John Malkovich) and Lee (Sam Rockwell), are sent from Santiago to Easter Island by the station chief, MJ (Steve Buscemi). Among the island’s famous statues, the longtime partners navigate shadowy pasts and present-day conspiracies. At the same time, their encounter with two progressive students (Mariana di Girolamo and Ailín Salas) sparks a psychological clash full of…"
-  source_url: https://www.ticketline.pt/evento/cavalo-selvagem-nove-109249
-  source_uid: "109249@ticketline.pt"
-
-  id: 87eaf237-4c0c-46c6-b228-efe623070a9c
-
 # Auto-ingested from CMAH (2026-12-09)
 - date: 2026-12-12
   name: "Ciclo de visitas guiadas à Igreja de Nossa Senhora da Guia - Litanias da Conceição"
@@ -14635,21 +14536,22 @@ Come join us and support our festivities!"
 
   id: 59d0a264-20d1-4fa7-8055-74d9c1267b9a
 - date: 2026-12-19
-  name: "Sessão Especial de Natal - Tafiti e os seus amigos"
-  name_en: "Special Christmas Screening - Tafiti e os seus amigos"
-  venue: Recreio dos Artistas
-  address: "Rua Recreio dos Artistas, Angra do Heroísmo, 9700-026"
-  map_url: https://www.google.com/maps/search/?api=1&query=Recreio%20dos%20Artistas%20Angra%20do%20Hero%C3%ADsmo
+  id: e040b006-5719-43be-86a1-ed0f64b2c4ea
+  name: "Tafiti e os seus amigos — sessão especial de Natal"
+  name_en: "Tafiti and Friends — Christmas screening"
+  venue: "Recreio dos Artistas"
+  locality: angra
+  address: "Rua Recreio dos Artistas 52, Sé, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
   time: "15:00"
-  description: "Na Sessão Especial de Natal, o Cineclube da Ilha Terceira convida as famílias e as crianças a celebrarem a quadra com uma história cheia de coração e aventura. Numa época que nos chama ao encontro, ao afeto e ao cuidado com quem nos rodeia, o filme acompanha a improvável amizade entre o cauteloso suricata Tafiti e o entusiasta porco-do-mato Bristles numa travessia pelo deserto. Pelo caminho, brilham valores essenciais desta quadra: a abertura ao outro para lá das diferenças, a entreajuda, os…"
-  description_en: "For the Special Christmas Screening, Cineclube da Ilha Terceira invites families and children to celebrate the festive season with a story full of heart and adventure. At a time that calls us to come together, show affection and care for those around us, the film follows the unlikely friendship between the cautious meerkat Tafiti and the enthusiastic bush pig Bristles on a journey across the desert. Along the way, the essential values of this season shine through: openness to others beyond our differences, helping one another, …"
-  source_url: https://angradoheroismo.pt/evento/sessao-especial-de-natal-tafiti-e-os-seus-amigos/
+  description: "O Cineclube da Ilha Terceira apresenta a aventura de animação de Tafiti e Bristles. Entrada livre até aos 18 anos e para quem acompanha as crianças."
+  description_en: "The island film club screens the animated adventure of Tafiti and Bristles. Children and young people up to 18 and adults accompanying children enter free."
+  source_url: https://whatson.azores.gov.pt/evento/tafiti/
   source_uid: "2087@angradoheroismo.pt"
+  instagram: https://www.instagram.com/p/DggEGb_MBv5/
   tags:
   - cinema
-
-  id: e040b006-5719-43be-86a1-ed0f64b2c4ea
-  locality: angra
+  - kid-friendly
 - date: 2026-12-23
   name: "Espetáculo: Sozinho em Casa em Concerto"
   name_en: "Show: Sozinho em Casa em Concerto"
@@ -14699,21 +14601,6 @@ Come join us and support our festivities!"
 
   id: 431bf054-158e-4f18-9948-d1f9d2ccef79
   locality: angra
-- date: 2026-12-26
-  end_date: 2026-12-28
-  name: "Cinema – Cavalo Selvagem Nove"
-  name_en: "Cinema – Cavalo Selvagem Nove"
-  venue: Centro Cultural e de Congressos de Angra do Heroísmo
-  time: "21:00"
-  description: "📅 Data: 26 a 28 de dezembro de 2026 🕒 Hora: 21:00 📍 Local: Centro Cultural e de Congressos de Angra do Heroísmo Pouco antes do golpe chileno de 1973, os agentes da CIA Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa, por indicação do seu chefe, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha, os dois parceiros de longa data confrontam-se com um passado obscuro e conspirações do presente. Entretanto, o vínculo inesperado de Chris com duas…"
-  description_en: "📅 Date: December 26 to 28, 2026 🕒 Time: 21:00 📍 Venue: Centro Cultural e de Congressos de Angra do Heroísmo Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are sent from Santiago to Ilha de Páscoa, on the recommendation of their boss, MJ (Steve Buscemi). Among the island’s iconic statues, the two longtime partners confront a dark past and present-day conspiracies. Meanwhile, Chris’s unexpected bond with two…"
-  source_url: https://whatson.azores.gov.pt/evento/cinema-cavalo-selvagem-nove/
-  source_uid: "suglR6XIzPtqkHxu:2026-12-26@whatson.azores.gov.pt"
-  tags:
-  - cinema
-  id: d36abcba-bbed-488e-8d5c-3a5c5fd12632
-  locality: angra
-
 # Auto-ingested from What's On Azores (2026-12-11)
 - date: 2026-12-11
   name: "Workshop | Maquilhagem Festiva"
@@ -14754,21 +14641,6 @@ Come join us and support our festivities!"
   - cinema
 
   id: 0eacc0a3-a845-4334-87f0-342de09e7afe
-- date: 2026-12-19
-  name: "Tafiti"
-  name_en: "Tafiti"
-  venue: Recreio dos Artistas
-  time: "15:00"
-  description: "📅 19 de dezembro 🕒 15h00 📍 Recreio dos Artistas Sessão Especial de Natal do Cineclube da Ilha Terceira, com a exibição de um filme de animação que acompanha a amizade entre Tafiti, um suricata, e Bristles, um porco-do-mato, numa aventura pelo deserto. Uma sessão para toda a família, dedicada aos valores da amizade, solidariedade, empatia e entreajuda. Entrada livre para menores de 18 anos e respetivos acompanhantes. Mais informações."
-  description_en: "📅 December 19 🕒 3:00 p.m. 📍 Recreio dos Artistas Cineclube da Ilha Terceira’s special Christmas screening, featuring an animated film that follows the friendship between Tafiti, a meerkat, and Bristles, a bush pig, on an adventure through the desert. A screening for the whole family, dedicated to the values of friendship, solidarity, empathy and mutual support. Free admission for under-18s and their accompanying adults. More information."
-  source_url: https://whatson.azores.gov.pt/evento/tafiti/
-  source_uid: "sjHUFtgyN8RcBUls:2026-12-19@whatson.azores.gov.pt"
-  tags:
-  - cinema
-  - free
-  id: 53279010-a92d-463d-8b93-81f0ac77be54
-  locality: angra
-
 # Auto-ingested from What's On Azores (2026-12-11)
 - date: 2026-01-28
   end_date: 2026-12-30
@@ -14824,17 +14696,19 @@ Come join us and support our festivities!"
   tags: [live-music, outdoor, kid-friendly]
   id: fccf4a99-c4e9-480c-aab6-02d6363e1892
 - date: 2027-01-07
-  end_date: 2027-01-09
-  name: "MOB DICK — IX Minimaratona de Leitura"
-  name_en: "MOB DICK — 9th Mini Reading Marathon"
-  venue: Museu de Angra do Heroísmo
-  address: "Ladeira de São Francisco, 9700-181 Angra do Heroísmo"
-  locality: angra
-  description: "The Museu de Angra do Heroísmo January programme, announced on the museum's December agenda poster: the ninth edition of the Minimaratona de Leitura reading marathon, themed «MOB DICK», on 7, 8 and 9 January 2027 at the museum. The poster prints no session times or registration terms."
-  description_pt: "O programa de janeiro do Museu de Angra do Heroísmo, anunciado no cartaz da agenda mensal de dezembro do museu: a 9.ª edição da Minimaratona de Leitura, com o tema «MOB DICK», nos dias 7, 8 e 9 de janeiro de 2027, no museu. O cartaz não publica horários nem condições de inscrição."
-  source_url: https://museu-angra.cultura.azores.gov.pt/wp-content/uploads/2026/11/Agenda_MAH_Dezembro-2026-scaled.jpg
-  tags: [literature]
   id: bd1ba6f1-984a-46a3-b8b3-e7f3ca59936d
+  end_date: 2027-01-09
+  name: "Moby Dick — IX Minimaratona de Leitura"
+  name_en: "Moby Dick — 9th Mini Reading Marathon"
+  venue: "Museu de Angra do Heroísmo"
+  locality: angra
+  address: "Ladeira de São Francisco, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Museu+de+Angra+do+Hero%C3%ADsmo
+  description: "The museum dedicates three days to Melville’s novel. On 9 January the reading runs from 16:45 to 22:30, with music by Manuel Costa Júnior and a talk by Martinha Correia Martins on O Negrito das Baleias."
+  description_pt: "O museu dedica três dias ao romance de Melville. A leitura de 9 de janeiro decorre das 16h45 às 22h30, com música de Manuel Costa Júnior e a comunicação «O Negrito das Baleias», de Martinha Correia Martins."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - literature
 
 # Auto-ingested from CMPV (2026-12-12)
 - date: 2026-12-12
@@ -14848,45 +14722,55 @@ Come join us and support our festivities!"
 
   id: b9c38304-a28a-4669-bdf9-eb67f33c96f8
 - date: 2026-12-20
+  id: ce0dbdb7-d8f4-46d2-aa49-94534b1b67b5
   name: "Cortejos de Natal na Praia da Vitória"
   name_en: "Christmas Parades in Praia da Vitória"
-  venue: "Percurso: Largo da Luz - Praça Francisco Ornelas da Câmara"
-  map_url: https://www.google.com/maps/search/?api=1&query=Percurso%3A%20Largo%20da%20Luz%20-%20Pra%C3%A7a%20Francisco%20Ornelas%20da%20C%C3%A2mara%20Praia%20da%20Vit%C3%B3ria
+  venue: "Largo da Luz"
+  locality: praia
+  address: "Largo da Luz, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Largo+da+Luz%2C+Praia+da+Vit%C3%B3ria
   time: "18:30"
+  description: "The Christmas parade sets off from Largo da Luz and ends in Praça Francisco Ornelas da Câmara."
+  description_pt: "O cortejo de Natal parte do Largo da Luz e termina na Praça Francisco Ornelas da Câmara."
   source_url: https://www.cmpv.pt/index.php?op=agenda&id=925
   source_uid: "cmpv-925-2026-12-20"
-  id: ce0dbdb7-d8f4-46d2-aa49-94534b1b67b5
+  instagram: https://www.instagram.com/p/DgxcNCYlfFL/
+  tags:
+  - outdoor
+  - kid-friendly
 
 # Auto-ingested from CMAH (2026-12-15)
 - date: 2026-12-18
+  id: 9315e5d4-48e8-4987-9195-47a2deb8e675
   end_date: 2026-12-19
   name: "1.ª Mostra de Teatro Juvenil \"Ativamente\""
   name_en: "1st Youth Theatre Showcase \"Ativamente\""
-  venue: Centro Cultural e de Congressos de Angra do Heroísmo
-  address: "Canada Nova, Angra do Heroísmo, 9700-130"
-  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Cultural%20e%20de%20Congressos%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
-  description: "O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, nos dias 18 e 19 de dezembro de 2026, sexta-feira e sábado, a 1.ª Mostra de Teatro Juvenil Ativamente. Promovida pela Cães do Mar, no âmbito do projeto Ativamente, esta iniciativa reúne jovens da Terceira, de Santa Maria, da Graciosa, do Pico e do Faial, num encontro dedicado ao teatro de intervenção social, à criatividade e à reflexão. Ao longo de dois dias, os diferentes grupos apresentam interpretações de duas peças de curta…"
-  description_en: "The Centro Cultural e de Congressos de Angra do Heroísmo hosts, on 18 and 19 December 2026, Friday and Saturday, the 1st Youth Theatre Showcase Ativamente. Promoted by Cães do Mar, as part of the Ativamente project, this initiative brings together young people from Terceira, Santa Maria, Graciosa, Pico and Faial for a gathering dedicated to socially engaged theatre, creativity and reflection. Over two days, the different groups present interpretations of two short plays…"
+  venue: "Centro Cultural e de Congressos de Angra do Heroísmo"
+  locality: angra
+  address: "Canada Nova, Santa Luzia, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Canada+Nova%2C+Santa+Luzia%2C+Angra+do+Hero%C3%ADsmo
+  description: "A Cães do Mar reúne jovens de cinco ilhas em Angra. Na sexta-feira, À Procura de Violante começa às 21h30, com bilhete. No sábado, a entrada é livre. Há Ruthless pelas Cagarras em Palco às 11h30, Onde Reside a Verdade pelo Grupo Fusão às 12h30 e Ruthless pelos Ilhéus Navegantes às 16h00 e pelo grupo Sortes à Ventura às 17h00."
+  description_en: "Cães do Mar brings young actors from five islands to Angra. Friday’s ticketed À Procura de Violante starts at 21:30. Saturday’s free performances include Ruthless by Cagarras em Palco at 11:30, Onde Reside a Verdade by Grupo Fusão at 12:30, and Ruthless by Ilhéus Navegantes at 16:00 and Sortes à Ventura at 17:00."
   source_url: https://angradoheroismo.pt/evento/1-a-mostra-de-teatro-juvenil-ativamente/
   source_uid: "2106@angradoheroismo.pt"
+  instagram: https://www.instagram.com/caes.do.mar/p/Dg0ffSlANJU/
   tags:
   - theater
-
-  id: 9315e5d4-48e8-4987-9195-47a2deb8e675
-  locality: angra
 - date: 2027-01-10
+  id: be076346-d04f-454c-b57b-4a037eef7281
   name: "Corrida dos Reis 2027"
   name_en: "Kings Race 2027"
-  venue: Angra do Heroísmo
-  address: "Concelho de Angra do Heroísmo, Angra do Heroísmo"
-  map_url: https://www.google.com/maps/search/?api=1&query=Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  venue: "Largo de São Bento"
+  locality: angra
+  address: "Largo de São Bento, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Largo+de+S%C3%A3o+Bento%2C+Angra+do+Hero%C3%ADsmo
   time: "10:00"
-  description: "O Largo de São Bento acolhe, no dia 10 de janeiro de 2027, domingo, às 10h00, a Corrida dos Reis 2027. Uma iniciativa desportiva que convida à prática de atividade física e à participação numa manhã de convívio, promovendo o desporto e um estilo de vida ativo. Inscrições via: fpacompeticoes.pt"
-  description_en: "Largo de São Bento hosts, on Sunday, January 10, 2027, at 10:00 a.m., the Kings Race 2027. A sporting initiative that invites people to take part in physical activity and enjoy a morning together, promoting sport and an active lifestyle. Registrations via: fpacompeticoes.pt"
+  description: "Concentração no Largo de São Bento às 10h00 para a Corrida dos Reis."
+  description_en: "Meet in Largo de São Bento at 10:00 for the Three Kings road race."
   source_url: https://angradoheroismo.pt/evento/corrida-dos-reis-2027/
   source_uid: "2108@angradoheroismo.pt"
-
-  id: be076346-d04f-454c-b57b-4a037eef7281
+  tags:
+  - outdoor
 
 - name: "Vejo sempre mar em roda"
   name_pt: "Vejo sempre mar em roda"
@@ -14969,3 +14853,1107 @@ Come join us and support our festivities!"
   - theater
 
   id: 5044b16e-6510-4c25-afc0-fd2c712c7d65
+
+# Terceira — 2026-12-16
+- date: 2026-11-20
+  end_date: 2027-01-20
+  kind: exhibition
+  name: "Sons da Macaronésia — exposição"
+  name_en: "Sounds of Macaronesia — Exhibition"
+  venue: "Centro Cultural e de Congressos de Angra do Heroísmo"
+  locality: angra
+  address: "Canada Nova, Santa Luzia, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Canada+Nova%2C+Santa+Luzia%2C+Angra+do+Hero%C3%ADsmo
+  description: "FraterUne presents this exhibition in the congress centre foyer. It is scheduled to run through 20 January."
+  description_pt: "A associação FraterUne apresenta esta exposição no foyer do centro de congressos. O encerramento está previsto para 20 de janeiro."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - exhibition
+
+  id: 4128f17d-921c-49cd-9ad0-4dbce297ff65
+- date: 2026-12-02
+  end_date: 2027-01-04
+  kind: exhibition
+  name: "Vitrine de Curiosidades — Nossa Senhora da Alimpação"
+  name_en: "Cabinet of Curiosities — Our Lady of the Purification"
+  venue: "Museu de Angra do Heroísmo"
+  locality: angra
+  address: "Ladeira de São Francisco, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Museu+de+Angra+do+Hero%C3%ADsmo
+  description: "The museum’s December display features Nossa Senhora da Alimpação."
+  description_pt: "A mostra de dezembro apresenta Nossa Senhora da Alimpação no Museu de Angra do Heroísmo."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - exhibition
+
+  id: ee3e1b25-567e-42d7-984d-f791e7b634f4
+- date: 2026-12-16
+  name: "Poesia com Cobertor"
+  name_en: "Poetry under a blanket"
+  venue: "Lar Doce Livro"
+  locality: angra
+  address: "Rua de São João 22-24, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Hero%C3%ADsmo
+  time: "18:15"
+  description: "Madalena Ávila, Ana Santos and Vera Leal share poems at the bookshop."
+  description_pt: "Madalena Ávila, Ana Santos e Vera Leal leem poesia ao fim da tarde na livraria."
+  source_url: https://www.instagram.com/livraria_lardocelivro/p/Dg0SQWOiDM8/?img_index=2
+  tags:
+  - literature
+  - free
+
+  id: 3eacebc2-e6a8-4d4a-8269-f20294f6cf56
+- date: 2026-12-17
+  name: "Desfile Infantil de Natal"
+  name_en: "Children’s Christmas parade"
+  venue: "Alto das Covas"
+  locality: angra
+  address: "Alto das Covas, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Alto+das+Covas%2C+Angra+do+Hero%C3%ADsmo
+  time: "10:00"
+  festival: "Natal em Angra 2026"
+  description: "The children’s parade sets out from Alto das Covas and makes its way to Praça Velha."
+  description_pt: "O desfile das crianças percorre o centro de Angra desde o Alto das Covas até à Praça Velha."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - kid-friendly
+  - outdoor
+
+  id: bcaf5a1f-74fa-4c42-8b61-877fc19a25c6
+- date: 2026-12-17
+  name: "Lançamento de Não É Fácil Deixar de Ser Outono"
+  name_en: "Book launch — Não É Fácil Deixar de Ser Outono"
+  venue: "Lar Doce Livro"
+  locality: angra
+  address: "Rua de São João 22-24, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Hero%C3%ADsmo
+  time: "15:30"
+  description: "Joel Neto and Marta Cruz introduce José Júlio Rocha’s book."
+  description_pt: "Joel Neto e Marta Cruz apresentam o livro de José Júlio Rocha."
+  source_url: https://www.instagram.com/livraria_lardocelivro/p/Dg0SQWOiDM8/?img_index=2
+  tags:
+  - literature
+  - free
+
+  id: 961929f4-d0ad-458f-b338-a10f468186b1
+- date: 2026-12-17
+  name: "Um Abraço pela Paz — documentário"
+  name_en: "A Hug for Peace — Documentary"
+  venue: "Casa do Sal / Oficina d'Angra"
+  locality: angra
+  address: "Estrada Gaspar Corte-Real, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Casa+do+Sal+Oficina+Angra+do+Hero%C3%ADsmo
+  time: "19:00"
+  description: "A screening of the documentary about September’s 80 km relay for peace around Terceira, told through the people who passed the baton."
+  description_pt: "O filme acompanha a estafeta de setembro em que grupos da Terceira passaram um testemunho de mão em mão ao longo de cerca de 80 km."
+  source_url: https://www.instagram.com/p/Dg-CfholcLu/
+  tags:
+  - cinema
+
+  id: cbe0396c-6627-4cc1-a0b1-f80e4f585a35
+- date: 2026-12-18
+  name: "A Arte de Conversar — O Natal e o luto"
+  name_en: "A Arte de Conversar — Grief at Christmas"
+  venue: "Lar Doce Livro"
+  locality: angra
+  address: "Rua de São João 22-24, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Hero%C3%ADsmo
+  time: "18:15"
+  description: "Alexandra Manes interviews psychologist Filipa Miranda in a live podcast recording for Rádio Voz dos Açores."
+  description_pt: "Alexandra Manes conversa com a psicóloga Filipa Miranda numa gravação ao vivo do podcast da Rádio Voz dos Açores."
+  source_url: https://www.instagram.com/livraria_lardocelivro/p/Dg0SQWOiDM8/?img_index=2
+  tags:
+  - free
+
+  id: dbbee3a2-5421-478f-a004-06279a85b37b
+- date: 2026-12-18
+  name: "Concerto de Natal e Ano Novo dos alunos de Rodrigo Lima"
+  name_en: "Christmas and New Year concert by Rodrigo Lima’s students"
+  venue: "Lar Doce Livro"
+  locality: angra
+  address: "Rua de São João 22-24, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Hero%C3%ADsmo
+  time: "20:30"
+  description: "Rodrigo Lima leads his students in a holiday concert at the bookshop."
+  description_pt: "Rodrigo Lima dirige os seus alunos num concerto de boas festas na livraria."
+  source_url: https://www.instagram.com/livraria_lardocelivro/p/Dg0SQWOiDM8/?img_index=2
+  tags:
+  - live-music
+  - free
+
+  id: 67083ec1-62b8-41f3-a95b-41fbf9b4876e
+- date: 2026-12-18
+  name: "Dejavu na Praça Velha"
+  name_en: "Dejavu at Praça Velha"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "20:30"
+  festival: "Natal em Angra 2026"
+  description: "Dejavu performs in the Christmas village in Angra’s historic centre."
+  description_pt: "Concerto de Dejavu na Aldeia de Natal, no centro histórico de Angra."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+  - outdoor
+
+  id: 0eea3bac-4eb4-4a25-89f9-4f148668adb7
+- date: 2026-12-18
+  name: "Breeze Reggae Versions na Praça FOC"
+  name_en: "Breeze Reggae Versions in the square"
+  venue: "Praça Francisco Ornelas da Câmara"
+  locality: praia
+  address: "Praça Francisco Ornelas da Câmara, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Francisco+Ornelas+da+C%C3%A2mara%2C+Praia+da+Vit%C3%B3ria
+  time: "21:30"
+  festival: "Natal na Praia da Vitória"
+  description: "A Friday night reggae concert in Praia da Vitória’s historic centre."
+  description_pt: "Concerto de reggae ao ar livre no centro histórico da Praia da Vitória."
+  source_url: https://www.cmpv.pt/index.php?op=noticias&id=4617
+  tags:
+  - live-music
+  - outdoor
+
+  id: 016881bf-7d7c-4fd8-9b39-8cd6e4f88f05
+- date: 2026-12-18
+  name: "Praia Xmas Party"
+  name_en: "Praia Xmas Party"
+  venue: "Recinto do Music Resort"
+  locality: praia
+  address: "Recinto do Music Resort, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recinto+do+Music+Resort%2C+Praia+da+Vit%C3%B3ria
+  time: "22:00"
+  festival: "Natal na Praia da Vitória"
+  description: "Praia’s Friday night Christmas party takes place at the Music Resort grounds."
+  description_pt: "A festa de Natal da Praia continua na sexta-feira no recinto do Music Resort."
+  source_url: https://www.cmpv.pt/index.php?op=noticias&id=4617
+  tags:
+  - nightlife
+
+  id: 262e8e3c-4ace-4469-944f-d51dd59570b6
+- date: 2026-12-18
+  name: "Blush — Girls Night Out com DJ Victor"
+  name_en: "Blush — Girls Night Out with DJ Victor"
+  venue: "Twins Club"
+  locality: angra
+  address: "Rua Diogo de Teive 54, 9700-065 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Twins+Club+Angra+do+Hero%C3%ADsmo
+  description: "DJ Victor plays Latin house on Friday night, 18 December. The 00:30–06:00 slot falls early on Saturday 19 December. Confirm doors with Twins. Minimum spend is €10 for men and €5 for women, with a complimentary drink for women until 02:00."
+  description_pt: "Noite de sexta-feira, dia 18, com latin house de DJ Victor. O horário das 00h30 às 06h00 corresponde à madrugada de sábado, dia 19. Confirma a abertura de portas com o Twins. Consumo mínimo de 10 € para homens e 5 € para mulheres, com uma bebida de oferta para mulheres até às 02h00."
+  source_url: https://www.instagram.com/p/Dg6N-OVRccx/
+  tags:
+  - nightlife
+  - dance
+
+  id: b71d5ce9-4b16-43bb-b721-76ec72d432f0
+- date: 2026-12-19
+  name: "Animação de rua — Eh Palhaças"
+  name_en: "Street performance — Eh Palhaças"
+  venue: "Ruas de Angra do Heroísmo"
+  locality: angra
+  address: "Centro histórico de Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro+hist%C3%B3rico+de+Angra+do+Hero%C3%ADsmo
+  time: "10:00"
+  festival: "Natal em Angra 2026"
+  description: "Look for Eh Palhaças in Angra’s streets from 10:00 to 12:00 as part of the Christmas programme."
+  description_pt: "Animação de Natal nas ruas de Angra com Eh Palhaças, das 10h00 às 12h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - theater
+  - kid-friendly
+  - outdoor
+
+  id: 9a07d716-c784-42c1-9f65-51567316d335
+- date: 2026-12-19
+  name: "Insufláveis na Aldeia de Natal"
+  name_en: "Bouncy castles at the Christmas village"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "10:00"
+  festival: "Natal em Angra 2026"
+  description: "Children can play on the inflatables in Praça Velha from 10:00 to 13:00."
+  description_pt: "As crianças podem brincar nos insufláveis da Praça Velha das 10h00 às 13h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - outdoor
+  - kid-friendly
+
+  id: 0816d91a-3ee5-4db5-a7fe-969673ebee63
+- date: 2026-12-19
+  name: "Cozinha ao vivo com Carla Campos — 3 Bolotas"
+  name_en: "Cooking demonstration with Carla Campos of 3 Bolotas"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "15:00"
+  festival: "Natal em Angra 2026"
+  description: "Watch Carla Campos from 3 Bolotas cook at the Christmas village in Praça Velha."
+  description_pt: "Carla Campos, do projeto 3 Bolotas, cozinha ao vivo na Aldeia de Natal."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - outdoor
+  - food-drink
+
+  id: 57e3ae69-c641-47bc-9e27-e547bceb1a1b
+- date: 2026-12-19
+  name: "Animação de rua — Agrupamento 654 da Ribeirinha"
+  name_en: "Street performance — Agrupamento 654 da Ribeirinha"
+  venue: "Ruas de Angra do Heroísmo"
+  locality: angra
+  address: "Centro histórico de Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro+hist%C3%B3rico+de+Angra+do+Hero%C3%ADsmo
+  time: "16:00"
+  festival: "Natal em Angra 2026"
+  description: "Look for Agrupamento 654 da Ribeirinha in Angra’s streets from 16:00 to 18:00 as part of the Christmas programme."
+  description_pt: "Animação de Natal nas ruas de Angra com Agrupamento 654 da Ribeirinha, das 16h00 às 18h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - outdoor
+
+  id: f352099b-af89-400d-8399-950329d42e4d
+- date: 2026-12-19
+  name: "125 anos de Vitorino Nemésio — cerimónia evocativa"
+  name_en: "Commemorating 125 years since the birth of Vitorino Nemésio"
+  venue: "Praça Francisco Ornelas da Câmara"
+  locality: praia
+  address: "Praça Francisco Ornelas da Câmara, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Francisco+Ornelas+da+C%C3%A2mara%2C+Praia+da+Vit%C3%B3ria
+  time: "18:00"
+  festival: "Natal na Praia da Vitória"
+  description: "Praia honours the writer Vitorino Nemésio in the square by the town hall."
+  description_pt: "A Praia homenageia o escritor Vitorino Nemésio na praça em frente aos Paços do Concelho."
+  source_url: https://www.cmpv.pt/index.php?op=noticias&id=4617
+  instagram: https://www.instagram.com/p/DgpLqPuFIQB/
+  tags:
+  - literature
+  - outdoor
+
+  id: 08b22a82-f16d-4d44-ad2a-0359c1f92361
+- date: 2026-12-19
+  name: "Poetas da Ilha"
+  name_en: "Poets of the island"
+  venue: "Lar Doce Livro"
+  locality: angra
+  address: "Rua de São João 22-24, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Hero%C3%ADsmo
+  time: "18:30"
+  description: "Poetry readings with music by Paulo M."
+  description_pt: "Sessão de poesia com acompanhamento musical de Paulo M."
+  source_url: https://www.instagram.com/livraria_lardocelivro/p/Dg0SQWOiDM8/?img_index=2
+  tags:
+  - literature
+  - live-music
+  - free
+
+  id: 232d4026-33c3-4aab-994e-85e1e74ab8b1
+- date: 2026-12-19
+  name: "Entre Tons ao vivo no Garden Club"
+  name_en: "Entre Tons live at The Garden Club"
+  venue: "The Texan / The Garden Club"
+  locality: angra
+  address: "Rua Carreira dos Cavalos 37, 9700-167 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=The+Texan+Angra+do+Hero%C3%ADsmo
+  time: "20:00"
+  description: "Hear Entre Tons play in The Garden Club space in central Angra."
+  description_pt: "Os Entre Tons tocam no espaço do Garden Club, no centro de Angra."
+  source_url: https://www.instagram.com/p/DguirOwoIHw/
+  tags:
+  - live-music
+
+  id: cbc9b40e-db8a-4278-93d4-37d9d12ec175
+- date: 2026-12-19
+  name: "Canções de Natal com Tommy G"
+  name_en: "Christmas songs with Tommy G"
+  venue: "Lar Doce Livro"
+  locality: angra
+  address: "Rua de São João 22-24, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Hero%C3%ADsmo
+  time: "20:30"
+  description: "Tommy G performs Christmas songs at the bookshop."
+  description_pt: "Tommy G canta temas de Natal na livraria."
+  source_url: https://www.instagram.com/livraria_lardocelivro/p/Dg0SQWOiDM8/?img_index=2
+  tags:
+  - live-music
+  - free
+
+  id: c1e98b5d-cb1f-4737-ab56-4ab1253f8a60
+- date: 2026-12-19
+  name: "Jingle Jangles na Praça FOC"
+  name_en: "Jingle Jangles in the square"
+  venue: "Praça Francisco Ornelas da Câmara"
+  locality: praia
+  address: "Praça Francisco Ornelas da Câmara, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Francisco+Ornelas+da+C%C3%A2mara%2C+Praia+da+Vit%C3%B3ria
+  time: "21:30"
+  festival: "Natal na Praia da Vitória"
+  description: "Jingle Jangles perform in the town square on Saturday evening as part of Praia’s Christmas programme."
+  description_pt: "Os Jingle Jangles atuam na praça no sábado à noite, no âmbito do Natal na Praia."
+  source_url: https://www.cmpv.pt/index.php?op=noticias&id=4617
+  tags:
+  - live-music
+  - outdoor
+
+  id: 485b0e60-1d8f-4e32-b74d-e95a97bd5484
+- date: 2026-12-19
+  name: "Overule e DJ Victor no Twins"
+  name_en: "Overule and DJ Victor at Twins"
+  venue: "Twins Club"
+  locality: angra
+  address: "Rua Diogo de Teive 54, 9700-065 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Twins+Club+Angra+do+Hero%C3%ADsmo
+  description: "DJ Victor opens for Overule on Saturday night. Entry is €10 for men and €5 for women, with no minimum spend."
+  description_pt: "DJ Victor abre a noite de sábado para Overule. Entrada de 10 € para homens e 5 € para mulheres, sem consumo mínimo."
+  source_url: https://www.instagram.com/p/Dg8o10vRfCC/
+  tags:
+  - nightlife
+  - dance
+
+  id: ee622899-c06f-4d7c-a413-52af0c89f3b6
+- date: 2026-12-20
+  name: "III Liga Anual de Xadrez Lar Doce Livro — 1.º torneio"
+  name_en: "Lar Doce Livro’s third annual chess league — First tournament"
+  venue: "Lar Doce Livro"
+  locality: angra
+  address: "Rua de São João 22-24, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Hero%C3%ADsmo
+  time: "10:00"
+  description: "Register in advance at the counter or by email. Entry is free for under-10s, €2 for federation members and €4 for other players."
+  description_pt: "Inscrição prévia ao balcão ou por email. Entrada gratuita para menores de 10 anos, 2 € para federados e 4 € para os restantes participantes."
+  source_url: https://www.instagram.com/livraria_lardocelivro/p/Dg0SQWOiDM8/?img_index=2
+  tags: []
+
+  id: ce825230-703c-4120-8cb5-4dfe779d12c0
+- date: 2026-12-20
+  name: "Domingos com Música — órgão barroco"
+  name_en: "Sundays with Music — Baroque organ"
+  venue: "Igreja de Nossa Senhora da Guia"
+  locality: angra
+  address: "Igreja de Nossa Senhora da Guia, Ladeira de São Francisco, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Igreja+de+Nossa+Senhora+da+Guia%2C+Ladeira+de+S%C3%A3o+Francisco%2C+Angra+do+Hero%C3%ADsmo
+  time: "11:00"
+  festival: "Natal em Angra 2026"
+  description: "Hear Gustaaf van Manen play the baroque organ at the Church of Nossa Senhora da Guia."
+  description_pt: "Gustaaf van Manen toca o órgão barroco da Igreja de Nossa Senhora da Guia."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+
+  id: ddfffbda-3fe8-4ff6-a725-450b4ac62306
+- date: 2026-12-20
+  name: "Insufláveis na Aldeia de Natal"
+  name_en: "Bouncy castles at the Christmas village"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "13:00"
+  festival: "Natal em Angra 2026"
+  description: "Children can play on the inflatables in Praça Velha from 13:00 to 16:00."
+  description_pt: "As crianças podem brincar nos insufláveis da Praça Velha das 13h00 às 16h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - outdoor
+  - kid-friendly
+
+  id: 2ee49f35-e098-4fe9-a7f2-60a30ed1f550
+- date: 2026-12-20
+  name: "Insufláveis de Natal na Praia da Vitória"
+  name_en: "Christmas inflatables in Praia da Vitória"
+  venue: "Centro histórico da Praia da Vitória"
+  locality: praia
+  address: "Centro histórico, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro+hist%C3%B3rico%2C+Praia+da+Vit%C3%B3ria
+  festival: "Natal na Praia da Vitória"
+  description: "Children’s inflatables and a craft fair are part of Sunday’s Christmas programme. Check with the municipality for the exact location and hours."
+  description_pt: "O programa de Natal de domingo inclui insufláveis para as crianças e uma feira de artesanato. Confirma o local exato e o horário com o município."
+  source_url: https://www.cmpv.pt/index.php?op=noticias&id=4617
+  tags:
+  - kid-friendly
+
+  id: efa495d0-3690-4e0b-8575-21eecd271ed6
+- date: 2026-12-20
+  name: "Mercado de Natal a favor da Solisvita"
+  name_en: "Christmas market in aid of Solisvita"
+  venue: "Rua de Jesus, 42"
+  locality: praia
+  address: "Rua de Jesus 42, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Rua+de+Jesus+42%2C+Praia+da+Vit%C3%B3ria
+  time: "14:00"
+  description: "Browse handmade gifts at this benefit market. Sabores da Horta is among the stallholders."
+  description_pt: "Mercado solidário com presentes artesanais e a participação da Sabores da Horta."
+  source_url: https://www.instagram.com/p/Dg7sUajgANe/
+  tags: []
+
+  id: 29f56c57-c04b-414b-a7c8-2212cf45e57c
+- date: 2026-12-20
+  name: "Corrida de Natal da Praia da Vitória"
+  name_en: "Praia da Vitória Christmas run"
+  venue: "Praça Francisco Ornelas da Câmara"
+  locality: praia
+  address: "Praça Francisco Ornelas da Câmara, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Francisco+Ornelas+da+C%C3%A2mara%2C+Praia+da+Vit%C3%B3ria
+  time: "14:00"
+  festival: "Natal na Praia da Vitória"
+  description: "Meet at 14:00 in the square, where the race starts and finishes. Organised by the municipality and the island athletics association."
+  description_pt: "Concentração às 14h00 na Praça Francisco Ornelas da Câmara, onde começa e termina a prova organizada pelo município e pela Associação de Atletismo da Ilha Terceira."
+  source_url: https://www.cmpv.pt/index.php?op=noticias&id=4617
+  instagram: https://www.instagram.com/p/Dg7q7iIljX0/
+  tags:
+  - outdoor
+
+  id: 4cba85c8-5949-47dd-bb37-7549fac989fc
+- date: 2026-12-20
+  name: "Artesanato de Natal com Graça Rocha"
+  name_en: "Christmas craft demonstration with Graça Rocha"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "15:00"
+  festival: "Natal em Angra 2026"
+  description: "Graça Rocha demonstrates how she makes Christmas crafts at the village in Praça Velha."
+  description_pt: "Graça Rocha mostra como faz trabalhos de artesanato natalício na Praça Velha."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - outdoor
+
+  id: 3dd9c293-0b7d-425e-80fa-2f7b35332a70
+- date: 2026-12-20
+  name: "Animação de rua — Sociedade Filarmónica Rainha Santa Isabel das Doze Ribeiras"
+  name_en: "Street performance — Sociedade Filarmónica Rainha Santa Isabel das Doze Ribeiras"
+  venue: "Ruas de Angra do Heroísmo"
+  locality: angra
+  address: "Centro histórico de Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro+hist%C3%B3rico+de+Angra+do+Hero%C3%ADsmo
+  time: "16:00"
+  festival: "Natal em Angra 2026"
+  description: "Look for Sociedade Filarmónica Rainha Santa Isabel das Doze Ribeiras in Angra’s streets from 16:00 to 18:00 as part of the Christmas programme."
+  description_pt: "Animação de Natal nas ruas de Angra com Sociedade Filarmónica Rainha Santa Isabel das Doze Ribeiras, das 16h00 às 18h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+  - outdoor
+
+  id: efc36e12-b0cb-4f38-9ba3-fab429b8f69d
+- date: 2026-12-20
+  name: "Bel Cantus na Praça Velha"
+  name_en: "Bel Cantus at Praça Velha"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "16:30"
+  festival: "Natal em Angra 2026"
+  description: "Bel Cantus performs in the Christmas village in Angra’s historic centre."
+  description_pt: "Concerto de Bel Cantus na Aldeia de Natal, no centro histórico de Angra."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+  - outdoor
+
+  id: c9ee4a44-dcb2-43ef-8c0b-8b0f190c6e3d
+- date: 2026-12-20
+  name: "Desfile e atuação da Filarmónica União Praiense"
+  name_en: "Filarmónica União Praiense parade and concert"
+  venue: "Praça Francisco Ornelas da Câmara"
+  locality: praia
+  address: "Praça Francisco Ornelas da Câmara, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Francisco+Ornelas+da+C%C3%A2mara%2C+Praia+da+Vit%C3%B3ria
+  time: "17:00"
+  festival: "Natal na Praia da Vitória"
+  description: "The local band parades and performs in the square before the Christmas procession."
+  description_pt: "A Filarmónica União Praiense desfila e toca na Praça Francisco Ornelas da Câmara antes do cortejo de Natal."
+  source_url: https://www.cmpv.pt/index.php?op=noticias&id=4617
+  tags:
+  - live-music
+  - outdoor
+
+  id: 8c7d7e4e-0654-4aea-be21-353e8b7cc19f
+- date: 2026-12-20
+  name: "Sons do Planeta — A celebração da mulher, parte III"
+  name_en: "Sounds of the Planet — Celebrating women, part III"
+  venue: "Lar Doce Livro"
+  locality: angra
+  address: "Rua de São João 22-24, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Hero%C3%ADsmo
+  time: "18:30"
+  description: "Carlos Borges Ferreira presents a selection of world music with Rádio Voz dos Açores."
+  description_pt: "Carlos Borges Ferreira apresenta uma seleção de músicas do mundo com a Rádio Voz dos Açores."
+  source_url: https://www.instagram.com/livraria_lardocelivro/p/Dg0SQWOiDM8/?img_index=2
+  tags:
+  - free
+
+  id: 82d29095-5c0d-4122-a603-6ecce2024a76
+- date: 2026-12-20
+  name: "Allegro na Sé de Angra"
+  name_en: "Allegro at Angra Cathedral"
+  venue: "Sé Catedral de Angra"
+  locality: angra
+  address: "Sé Catedral, Rua da Sé, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=S%C3%A9+Catedral%2C+Rua+da+S%C3%A9%2C+Angra+do+Hero%C3%ADsmo
+  time: "19:00"
+  festival: "Natal em Angra 2026"
+  description: "The choir Allegro performs at Angra Cathedral as part of the Christmas programme."
+  description_pt: "Concerto de música coral pelo grupo Allegro na Sé Catedral de Angra."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+
+  id: 73ec909b-172d-4952-ab05-e9e16c4edbc2
+- date: 2026-12-20
+  name: "Tommy G na Praça FOC"
+  name_en: "Tommy G in the square"
+  venue: "Praça Francisco Ornelas da Câmara"
+  locality: praia
+  address: "Praça Francisco Ornelas da Câmara, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Francisco+Ornelas+da+C%C3%A2mara%2C+Praia+da+Vit%C3%B3ria
+  time: "21:00"
+  festival: "Natal na Praia da Vitória"
+  description: "Tommy G closes Sunday’s Christmas festivities in Praia with an outdoor concert."
+  description_pt: "Tommy G encerra a programação de domingo do Natal na Praia com um concerto ao ar livre."
+  source_url: https://www.cmpv.pt/index.php?op=noticias&id=4617
+  tags:
+  - live-music
+  - outdoor
+
+  id: 5bd9dbca-69e4-4d0f-9b31-6c3d0968a18f
+- date: 2026-12-21
+  end_date: 2026-12-22
+  name: "Oficina de impressão com Pedro Evangelho"
+  name_en: "Printmaking workshop with Pedro Evangelho"
+  venue: "Academia da Juventude e das Artes da Ilha Terceira (AJAIT)"
+  locality: praia
+  address: "Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Academia+da+Juventude+e+das+Artes+da+Ilha+Terceira+Praia+da+Vit%C3%B3ria
+  time: "10:00"
+  description: "Free printmaking workshop from 10:00 to 12:00 on both 21 and 22 December. Places are limited and registration is required. The municipal listing says over 12. Check eligibility for 12-year-olds when booking."
+  description_pt: "Oficina gratuita nos dias 21 e 22 de dezembro, das 10h00 às 12h00. Inscrição prévia obrigatória e vagas limitadas. A agenda municipal indica maiores de 12 anos. Para participantes de 12 anos, confirme a idade mínima na inscrição."
+  source_url: https://www.cmpv.pt/index.php?op=agenda&id=926
+  tags:
+  - workshop
+  - free
+
+  id: d92345cc-1906-4250-b08a-2397387064c3
+- date: 2026-12-21
+  name: "Tolkien Talk — encontro de fãs"
+  name_en: "Tolkien Talk — Fan gathering"
+  venue: "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro"
+  locality: angra
+  address: "Rua do Morrão 42, 9700-054 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Rua+do+Morr%C3%A3o+42%2C+9700-054+Angra+do+Hero%C3%ADsmo
+  time: "15:00"
+  description: "Join fellow readers in Sala Abracadabra from 15:00 to 17:00 to discuss J. R. R. Tolkien’s life, books and characters. Everyone is welcome."
+  description_pt: "Encontro na Sala Abracadabra, das 15h00 às 17h00, para conversar sobre a vida, os livros e as personagens de J. R. R. Tolkien. Aberto aos fãs e ao público em geral."
+  source_url: https://bparlsr.azores.gov.pt/destaque/tolkien-talk-encontro-de-fas/
+  instagram: https://www.instagram.com/p/Dg7WYhOiXc3/
+  tags:
+  - literature
+
+  id: b6f105cd-171d-4e76-9997-e62872f673ad
+- date: 2026-12-21
+  name: "Praticar inglês com Daniel Burg"
+  name_en: "Practise English with Daniel Burg"
+  venue: "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro"
+  locality: angra
+  address: "Rua do Morrão 42, 9700-054 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Rua+do+Morr%C3%A3o+42%2C+9700-054+Angra+do+Hero%C3%ADsmo
+  time: "17:00"
+  description: "Adults can practise basic English in the children’s and young people’s area from 17:00 to 18:00. Register with the library."
+  description_pt: "Sessão de inglês básico para adultos no Espaço Infantojuvenil, das 17h00 às 18h00. Inscrições na biblioteca."
+  source_url: https://bparlsr.azores.gov.pt/destaque/intercambio-de-voluntariado-praticar-ingles-com-daniel-burg/
+  tags:
+  - workshop
+
+  id: 7a2e1ea0-6f98-4b5a-88d4-ce3c987ede7b
+- date: 2026-12-22
+  name: "A Playlist de Rúben Couto — Rock cristão e o Natal"
+  name_en: "Rúben Couto’s playlist — Christmas and Christian rock"
+  venue: "Lar Doce Livro"
+  locality: angra
+  address: "Rua de São João 22-24, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Hero%C3%ADsmo
+  time: "18:30"
+  description: "Rúben Couto shares a Christmas selection of Christian rock."
+  description_pt: "Rúben Couto escolhe temas de rock cristão para uma sessão dedicada ao Natal."
+  source_url: https://www.instagram.com/livraria_lardocelivro/p/Dg0SQWOiDM8/?img_index=2
+  tags:
+  - free
+
+  id: c7a689d6-00b6-448a-bae2-6d2ecafeca52
+- date: 2026-12-23
+  name: "Apresentação de O Caminho Primitivo"
+  name_en: "Book presentation — O Caminho Primitivo"
+  venue: "Lar Doce Livro"
+  locality: angra
+  address: "Rua de São João 22-24, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Hero%C3%ADsmo
+  time: "18:15"
+  description: "José Júlio Rocha introduces O Caminho Primitivo by Tomaz Dentinho."
+  description_pt: "José Júlio Rocha apresenta O Caminho Primitivo, de Tomaz Dentinho."
+  source_url: https://www.instagram.com/livraria_lardocelivro/p/Dg0SQWOiDM8/?img_index=2
+  tags:
+  - literature
+  - free
+
+  id: a1d547f2-ebf5-41a4-a9e6-a0cb14e397a9
+- date: 2026-12-24
+  name: "Animação de rua — Fanfarra 139 do Porto Judeu"
+  name_en: "Street performance — Fanfarra 139 do Porto Judeu"
+  venue: "Ruas de Angra do Heroísmo"
+  locality: angra
+  address: "Centro histórico de Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro+hist%C3%B3rico+de+Angra+do+Hero%C3%ADsmo
+  time: "10:00"
+  festival: "Natal em Angra 2026"
+  description: "Look for Fanfarra 139 do Porto Judeu in Angra’s streets from 10:00 to 12:00 as part of the Christmas programme."
+  description_pt: "Animação de Natal nas ruas de Angra com Fanfarra 139 do Porto Judeu, das 10h00 às 12h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+  - outdoor
+
+  id: c8c10662-cf85-4735-973e-283bbb7391dd
+- date: 2026-12-24
+  name: "Insufláveis na Aldeia de Natal"
+  name_en: "Bouncy castles at the Christmas village"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "10:00"
+  festival: "Natal em Angra 2026"
+  description: "Children can play on the inflatables in Praça Velha from 10:00 to 13:00."
+  description_pt: "As crianças podem brincar nos insufláveis da Praça Velha das 10h00 às 13h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - outdoor
+  - kid-friendly
+
+  id: ecfea351-c6a3-4ba1-bb91-801f540fd380
+- date: 2026-12-24
+  name: "Missa do Galo na Sé de Angra"
+  name_en: "Christmas Eve Mass at Angra Cathedral"
+  venue: "Sé Catedral de Angra"
+  locality: angra
+  address: "Sé Catedral, Rua da Sé, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=S%C3%A9+Catedral%2C+Rua+da+S%C3%A9%2C+Angra+do+Hero%C3%ADsmo
+  time: "23:00"
+  festival: "Natal em Angra 2026"
+  description: "Angra Cathedral holds its traditional Christmas Eve Mass at 23:00."
+  description_pt: "A Missa do Galo na Sé começa às 23h00 da véspera de Natal."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags: []
+
+  id: 0487d4c8-4328-4344-85c0-353e9eea80b8
+- date: 2026-12-24
+  name: "Jantar de Consoada no Azores Book Hotel"
+  name_en: "Christmas Eve dinner at Azores Book Hotel"
+  venue: "Azores Book Hotel"
+  locality: angra
+  address: "Portões de São Pedro 6, 9700-219 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Azores+Book+Hotel+Port%C3%B5es+de+S%C3%A3o+Pedro+6+Angra+do+Hero%C3%ADsmo
+  description: "The five-course dinner costs €45 per person. An optional package with dinner and an overnight stay in a double room costs €90 per person. Message the hotel to book and confirm the start time."
+  description_pt: "O jantar de cinco momentos custa 45 € por pessoa. A opção com jantar e estadia em quarto duplo custa 90 € por pessoa. Envie uma mensagem ao hotel para reservar e confirmar a hora."
+  price: "€45"
+  source_url: https://www.instagram.com/azoresbookhotel/p/Dg-rBARM5_i/?img_index=3
+  facebook: https://www.facebook.com/permalink.php?story_fbid=pfbid02eKZLgCw7Bj6ZybZRPjSQZrsGc6M6eJef6ghWBLw9oo5EsSSa9snfDfUQ3CmHzobAl&id=61556135734547
+  tags:
+  - food-drink
+
+  id: 31e646d1-351b-4b3b-a990-22f53e66f395
+- date: 2026-12-26
+  name: "Animação de rua — Agrupamento 942 da Conceição"
+  name_en: "Street performance — Agrupamento 942 da Conceição"
+  venue: "Ruas de Angra do Heroísmo"
+  locality: angra
+  address: "Centro histórico de Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro+hist%C3%B3rico+de+Angra+do+Hero%C3%ADsmo
+  time: "10:00"
+  festival: "Natal em Angra 2026"
+  description: "Look for Agrupamento 942 da Conceição in Angra’s streets from 10:00 to 12:00 as part of the Christmas programme."
+  description_pt: "Animação de Natal nas ruas de Angra com Agrupamento 942 da Conceição, das 10h00 às 12h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - outdoor
+
+  id: 6ee3884d-5da0-42ba-ae11-3491c48e6b6d
+- date: 2026-12-26
+  name: "Insufláveis na Aldeia de Natal"
+  name_en: "Bouncy castles at the Christmas village"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "10:00"
+  festival: "Natal em Angra 2026"
+  description: "Children can play on the inflatables in Praça Velha from 10:00 to 13:00."
+  description_pt: "As crianças podem brincar nos insufláveis da Praça Velha das 10h00 às 13h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - outdoor
+  - kid-friendly
+
+  id: 6c9efcdb-72c1-4a4b-8851-0117403fcdd1
+- date: 2026-12-26
+  name: "Animação de rua — Charanga dos Escuteiros de Santa Bárbara"
+  name_en: "Street performance — Charanga dos Escuteiros de Santa Bárbara"
+  venue: "Ruas de Angra do Heroísmo"
+  locality: angra
+  address: "Centro histórico de Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro+hist%C3%B3rico+de+Angra+do+Hero%C3%ADsmo
+  time: "16:00"
+  festival: "Natal em Angra 2026"
+  description: "Look for Charanga dos Escuteiros de Santa Bárbara in Angra’s streets from 16:00 to 18:00 as part of the Christmas programme."
+  description_pt: "Animação de Natal nas ruas de Angra com Charanga dos Escuteiros de Santa Bárbara, das 16h00 às 18h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+  - outdoor
+
+  id: 78a16022-5e75-43d2-a73f-c8371cc99236
+- date: 2026-12-26
+  name: "Concerto de Boxing Day"
+  name_en: "Boxing Day concert"
+  venue: "Lar Doce Livro"
+  locality: angra
+  address: "Rua de São João 22-24, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Hero%C3%ADsmo
+  time: "20:30"
+  description: "Marshall A. Jones and Randy Hough join fellow musicians for a Boxing Day concert."
+  description_pt: "Marshall A. Jones e Randy Hough juntam-se a outros músicos no concerto de Boxing Day."
+  source_url: https://www.instagram.com/livraria_lardocelivro/p/Dg0SQWOiDM8/?img_index=2
+  tags:
+  - live-music
+  - free
+
+  id: 89aa7791-670f-4b8b-9592-187305c1f10a
+- date: 2026-12-26
+  name: "Francisco Ourique na Praça Velha"
+  name_en: "Francisco Ourique at Praça Velha"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "20:30"
+  festival: "Natal em Angra 2026"
+  description: "Francisco Ourique performs in the Christmas village in Angra’s historic centre."
+  description_pt: "Concerto de Francisco Ourique na Aldeia de Natal, no centro histórico de Angra."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+  - outdoor
+
+  id: d45a5808-a439-424f-8e73-30ed3e282c53
+- date: 2026-12-27
+  name: "Domingos com Música — órgão barroco"
+  name_en: "Sundays with Music — Baroque organ"
+  venue: "Igreja de Nossa Senhora da Guia"
+  locality: angra
+  address: "Igreja de Nossa Senhora da Guia, Ladeira de São Francisco, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Igreja+de+Nossa+Senhora+da+Guia%2C+Ladeira+de+S%C3%A3o+Francisco%2C+Angra+do+Hero%C3%ADsmo
+  time: "11:00"
+  festival: "Natal em Angra 2026"
+  description: "Hear Gustaaf van Manen play the baroque organ at the Church of Nossa Senhora da Guia."
+  description_pt: "Gustaaf van Manen toca o órgão barroco da Igreja de Nossa Senhora da Guia."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+
+  id: 00026f39-292f-47e7-9b99-cca6f3521850
+- date: 2026-12-27
+  name: "Insufláveis na Aldeia de Natal"
+  name_en: "Bouncy castles at the Christmas village"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "13:00"
+  festival: "Natal em Angra 2026"
+  description: "Children can play on the inflatables in Praça Velha from 13:00 to 16:00."
+  description_pt: "As crianças podem brincar nos insufláveis da Praça Velha das 13h00 às 16h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - outdoor
+  - kid-friendly
+
+  id: 76192df4-f156-476f-9ea2-b25fb9dd365c
+- date: 2026-12-27
+  name: "Animação de rua — Charanga N8 dentro"
+  name_en: "Street performance — Charanga N8 dentro"
+  venue: "Ruas de Angra do Heroísmo"
+  locality: angra
+  address: "Centro histórico de Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro+hist%C3%B3rico+de+Angra+do+Hero%C3%ADsmo
+  time: "16:00"
+  festival: "Natal em Angra 2026"
+  description: "Look for Charanga N8 dentro in Angra’s streets from 16:00 to 18:00 as part of the Christmas programme."
+  description_pt: "Animação de Natal nas ruas de Angra com Charanga N8 dentro, das 16h00 às 18h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+  - outdoor
+
+  id: 2297fa58-42ee-49bc-b838-0fd7f189a923
+- date: 2026-12-27
+  name: "Contos do Rei na Praça Velha"
+  name_en: "Contos do Rei at Praça Velha"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "16:30"
+  festival: "Natal em Angra 2026"
+  description: "Contos do Rei performs in the Christmas village in Angra’s historic centre."
+  description_pt: "Concerto de Contos do Rei na Aldeia de Natal, no centro histórico de Angra."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+  - outdoor
+
+  id: 9d802f0d-d43c-4158-adec-54be29e77b43
+- date: 2026-12-27
+  name: "Sons do Planeta — A celebração da mulher, parte IV"
+  name_en: "Sounds of the Planet — Celebrating women, part IV"
+  venue: "Lar Doce Livro"
+  locality: angra
+  address: "Rua de São João 22-24, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Hero%C3%ADsmo
+  time: "18:30"
+  description: "Carlos Borges Ferreira presents a selection of world music with Rádio Voz dos Açores."
+  description_pt: "Carlos Borges Ferreira apresenta uma seleção de músicas do mundo com a Rádio Voz dos Açores."
+  source_url: https://www.instagram.com/livraria_lardocelivro/p/Dg0SQWOiDM8/?img_index=2
+  tags:
+  - free
+
+  id: 50bb6747-7d88-4cea-a2e2-c8caff0e115d
+- date: 2026-12-27
+  name: "Orfeão da Praia da Vitória na Sé de Angra"
+  name_en: "Orfeão da Praia da Vitória at Angra Cathedral"
+  venue: "Sé Catedral de Angra"
+  locality: angra
+  address: "Sé Catedral, Rua da Sé, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=S%C3%A9+Catedral%2C+Rua+da+S%C3%A9%2C+Angra+do+Hero%C3%ADsmo
+  time: "19:00"
+  festival: "Natal em Angra 2026"
+  description: "The choir Orfeão da Praia da Vitória performs at Angra Cathedral as part of the Christmas programme."
+  description_pt: "Concerto de música coral pelo grupo Orfeão da Praia da Vitória na Sé Catedral de Angra."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+
+  id: b99f1a26-d92d-4874-8bb9-9ef15592a9ac
+- date: 2026-12-28
+  name: "Praticar inglês com Daniel Burg"
+  name_en: "Practise English with Daniel Burg"
+  venue: "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro"
+  locality: angra
+  address: "Rua do Morrão 42, 9700-054 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Rua+do+Morr%C3%A3o+42%2C+9700-054+Angra+do+Hero%C3%ADsmo
+  time: "17:00"
+  description: "Adults can practise basic English in the children’s and young people’s area from 17:00 to 18:00. Register with the library."
+  description_pt: "Sessão de inglês básico para adultos no Espaço Infantojuvenil, das 17h00 às 18h00. Inscrições na biblioteca."
+  source_url: https://bparlsr.azores.gov.pt/destaque/intercambio-de-voluntariado-praticar-ingles-com-daniel-burg/
+  tags:
+  - workshop
+
+  id: 24e442b4-af3a-43cd-9e9e-0783e3e50467
+- date: 2026-12-31
+  name: "Brinde de fim de ano na Lar Doce Livro"
+  name_en: "New Year’s toast at Lar Doce Livro"
+  venue: "Lar Doce Livro"
+  locality: angra
+  address: "Rua de São João 22-24, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Lar+Doce+Livro+Angra+do+Hero%C3%ADsmo
+  time: "16:00"
+  description: "Join the year-end toast before the shop closes at 17:00. It reopens on 29 January."
+  description_pt: "Despedida do ano com um brinde. A livraria encerra às 17h00 e reabre a 29 de janeiro."
+  source_url: https://www.instagram.com/livraria_lardocelivro/p/Dg0SQWOiDM8/?img_index=2
+  tags:
+  - free
+
+  id: 9d49034d-586c-45a4-b7d0-76836043a509
+- date: 2026-12-31
+  name: "Passagem de ano na Praia com Os Kotas e DJ Fernando S"
+  name_en: "New Year’s Eve in Praia with Os Kotas and DJ Fernando S"
+  venue: "Praça Francisco Ornelas da Câmara"
+  locality: praia
+  address: "Praça Francisco Ornelas da Câmara, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Francisco+Ornelas+da+C%C3%A2mara%2C+Praia+da+Vit%C3%B3ria
+  time: "23:00"
+  festival: "Natal na Praia da Vitória"
+  description: "Os Kotas play at 23:00. Stay for the midnight fireworks and DJ Fernando S at 01:00."
+  description_pt: "Os Kotas sobem ao palco às 23h00. Há fogo de artifício à meia-noite e DJ Fernando S à 01h00."
+  source_url: https://www.cmpv.pt/index.php?op=noticias&id=4617
+  tags:
+  - live-music
+  - outdoor
+  - nightlife
+
+  id: 16df8645-35c6-4e68-8ba1-a647d0f5ca51
+- date: 2026-12-31
+  name: "Passagem de ano no Texan e no Garden Club"
+  name_en: "New Year’s Eve at The Texan and The Garden Club"
+  venue: "The Texan / The Garden Club"
+  locality: angra
+  address: "Rua Carreira dos Cavalos 37, 9700-167 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=The+Texan+Angra+do+Hero%C3%ADsmo
+  description: "Book a table for 19:00, 19:30 or 20:00. The €95 price per person includes a five-course dinner, drinks and live music. Celebrations continue until 02:00."
+  description_pt: "Jantar de cinco momentos com bebidas incluídas e música ao vivo. Reservas para as 19h00, 19h30 ou 20h00, a 95 € por pessoa. A festa prolonga-se até às 02h00."
+  price: "€95"
+  source_url: https://tableamigo.com/e/new-years-eve
+  tags:
+  - food-drink
+  - live-music
+  - nightlife
+
+  id: a407caf5-6bbe-4a92-9278-f682d10100d4
+- date: 2027-01-02
+  name: "Insufláveis na Aldeia de Natal"
+  name_en: "Bouncy castles at the Christmas village"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "13:00"
+  festival: "Natal em Angra 2026"
+  description: "Children can play on the inflatables in Praça Velha from 13:00 to 16:00."
+  description_pt: "As crianças podem brincar nos insufláveis da Praça Velha das 13h00 às 16h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - outdoor
+  - kid-friendly
+
+  id: b2eb4295-16f4-44fb-ac9e-8b4121324216
+- date: 2027-01-02
+  name: "Alma Popular na Praça Velha"
+  name_en: "Alma Popular at Praça Velha"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "20:30"
+  festival: "Natal em Angra 2026"
+  description: "Alma Popular performs in the Christmas village in Angra’s historic centre."
+  description_pt: "Concerto de Alma Popular na Aldeia de Natal, no centro histórico de Angra."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+  - outdoor
+
+  id: 96e62bdd-a71d-48ea-bd61-4570dab3e430
+- date: 2027-01-03
+  name: "Domingos com Música — órgão barroco"
+  name_en: "Sundays with Music — Baroque organ"
+  venue: "Igreja de Nossa Senhora da Guia"
+  locality: angra
+  address: "Igreja de Nossa Senhora da Guia, Ladeira de São Francisco, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Igreja+de+Nossa+Senhora+da+Guia%2C+Ladeira+de+S%C3%A3o+Francisco%2C+Angra+do+Hero%C3%ADsmo
+  time: "11:00"
+  festival: "Natal em Angra 2026"
+  description: "Hear Gustaaf van Manen play the baroque organ at the Church of Nossa Senhora da Guia."
+  description_pt: "Gustaaf van Manen toca o órgão barroco da Igreja de Nossa Senhora da Guia."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+
+  id: d65ca2e7-7acd-4cf6-bbe6-2c264c6afdad
+- date: 2027-01-03
+  name: "Cantar aos Reis — desfile e atuação"
+  name_en: "Singing for the Three Kings — Parade and performance"
+  venue: "Praça Velha"
+  locality: angra
+  address: "Praça Velha, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Velha%2C+Angra+do+Hero%C3%ADsmo
+  time: "16:30"
+  festival: "Natal em Angra 2026"
+  description: "A parade and traditional songs for the Three Kings fill Praça Velha on Sunday afternoon."
+  description_pt: "Os grupos levam o tradicional Cantar aos Reis à Praça Velha, com desfile e atuação."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+  - outdoor
+  - kid-friendly
+
+  id: 33796ed2-3df7-4b7a-8289-5d16ad0979d5
+- date: 2027-01-06
+  name: "Noite de Reis na Praia da Vitória"
+  name_en: "Twelfth Night procession in Praia da Vitória"
+  venue: "Largo da Luz"
+  locality: praia
+  address: "Largo da Luz, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Largo+da+Luz%2C+Praia+da+Vit%C3%B3ria
+  time: "19:00"
+  festival: "Natal na Praia da Vitória"
+  description: "The procession leaves Largo da Luz and crosses the historic centre to Praça Francisco Ornelas da Câmara."
+  description_pt: "Os participantes partem do Largo da Luz e percorrem as ruas do centro histórico até à Praça Francisco Ornelas da Câmara."
+  source_url: https://www.cmpv.pt/index.php?op=noticias&id=4617
+  tags:
+  - outdoor
+
+  id: b0854d8b-fe1c-4e21-ba5d-4c0b3763b2bc
+- date: 2027-01-08
+  name: "Manuel Costa Júnior — concerto da Minimaratona de Leitura"
+  name_en: "Manuel Costa Júnior — Reading marathon concert"
+  venue: "Núcleo de História Militar Manuel Coelho Baptista de Lima"
+  locality: angra
+  address: "Núcleo de História Militar Manuel Coelho Baptista de Lima, Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=N%C3%BAcleo+de+Hist%C3%B3ria+Militar+Manuel+Coelho+Baptista+de+Lima%2C+Angra+do+Hero%C3%ADsmo
+  time: "20:00"
+  festival: "Natal em Angra 2026"
+  description: "Manuel Costa Júnior performs at the military history museum as part of the ninth Moby Dick reading marathon."
+  description_pt: "Concerto de Manuel Costa Júnior no Núcleo de História Militar, integrado na IX Minimaratona de Leitura de Moby Dick."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - live-music
+  - literature
+
+  id: bdfdf4d4-05d7-48f3-ab41-74067d9f4ae9
+- date: 2027-01-09
+  name: "Retiro popular da Ouvidoria de Angra nos Biscoitos"
+  name_en: "Community retreat in Biscoitos"
+  venue: "Igreja Paroquial do Imaculado Coração de Maria"
+  locality: other
+  address: "Igreja Paroquial do Imaculado Coração de Maria, Biscoitos, Ilha Terceira"
+  map_url: https://www.google.com/maps/search/?api=1&query=Igreja+Paroquial+do+Imaculado+Cora%C3%A7%C3%A3o+de+Maria%2C+Biscoitos%2C+Ilha+Terceira
+  time: "10:00"
+  description: "Canon Gregório Rocha leads a day of prayer and reflection. The retreat is free. Register with your parish priest by 27 December. Everyone is welcome at the 17:30 Mass."
+  description_pt: "Dia de reflexão e oração orientado pelo cónego Gregório Rocha. Participação gratuita com inscrição junto do pároco até 27 de dezembro. A missa das 17h30 é aberta a todos."
+  source_url: https://www.diocesedeangra.pt/ouvidoria-de-angra-promove-retiro-popular-aberto-a-todas-as-paroquias-da-ilha-terceira/
+  tags:
+  - free
+
+  id: 603d4ec8-3a6f-4634-ba6f-27f10bf9b94a
+- date: 2027-01-09
+  name: "Oficinas da Minimaratona de Leitura de Moby Dick"
+  name_en: "Moby Dick reading marathon workshops"
+  venue: "Museu de Angra do Heroísmo"
+  locality: angra
+  address: "Ladeira de São Francisco, 9700-182 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Museu+de+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  festival: "Natal em Angra 2026"
+  description: "Join the museum education team for workshops in the São Francisco building’s library from 18:00 to 21:00."
+  description_pt: "O Serviço Educativo do museu organiza oficinas na biblioteca do Edifício de São Francisco, das 18h00 às 21h00."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - workshop
+  - literature
+
+  id: 55be599b-72cb-41fe-bf4c-61eeee22b472
+- date: 2027-02-14
+  name: "Festa do Super Bowl LXI no Texan"
+  name_en: "Super Bowl LXI watch party at The Texan"
+  venue: "The Texan / The Garden Club"
+  locality: angra
+  address: "Rua Carreira dos Cavalos 37, 9700-167 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=The+Texan+Angra+do+Hero%C3%ADsmo
+  description: "Watch the Super Bowl at The Texan with American food and two-for-one draught beer. Check the start time with the bar."
+  description_pt: "Transmissão do Super Bowl no Texan com comida americana e cerveja à pressão a dobrar. Confirme a hora com o espaço."
+  source_url: https://tableamigo.com/e/super-bowl-party
+  tags:
+  - food-drink
+  id: 177a5872-31ea-48fc-b312-b58fb8cc8510

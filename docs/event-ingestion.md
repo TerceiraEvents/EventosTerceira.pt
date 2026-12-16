@@ -42,6 +42,8 @@ Scraped text is untrusted. Each event is sent in its own request, with a system 
 
 ## Duplicate matching
 
+When the organiser confirms a different date from What's On, keep the event's `id` and primary `source_uid`. Put the exact conflicting session ID from the dry run in `superseded_whatson_uid` and link the organiser's dated evidence in the scan ledger. The ID includes the portal record, ISO date and `@whatson.azores.gov.pt`. Only this session matches across dates. Other sessions from the same programme still go through normal matching.
+
 `run_ingester` skips a candidate that `_duplicate` (`scripts/ingest_health.py`) matches to a stored event, or to an earlier candidate of the same run, whose date range covers the candidate's day. A match is any of:
 
 - the same `source_uid` or `source_url`;

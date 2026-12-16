@@ -98,6 +98,17 @@ class DuplicatePairTests(unittest.TestCase):
         self.assertTrue(_duplicate(candidate, [stored]), "candidate should match the stored event")
         self.assertTrue(_duplicate(stored, [candidate]), "stored event should match the candidate")
 
+    def test_only_the_superseded_whatson_session_matches_across_dates(self):
+        uid = "sWCYYopqdp4dw5bc:2026-12-26" + WHATSON
+        race = event("São Silvestre", "2026-12-27", "19:00", "Praça Velha",
+                     source_uid="2054@angradoheroismo.pt", superseded_whatson_uid=uid)
+        mirror = event("São Silvestre", "2026-12-26", "19:00", "Praça Velha", source_uid=uid)
+        self.assertTrue(_duplicate(mirror, [race]))
+        for different in [None, "another:2026-12-26" + WHATSON, "sWCYYopqdp4dw5bc:2026-12-25" + WHATSON]:
+            with self.subTest(uid=different):
+                self.assertFalse(_duplicate(dict(mirror, source_uid=different), [race]))
+        self.assertFalse(_duplicate(mirror, [dict(race, superseded_whatson_uid=None)]))
+
     def test_issue_326_pairs_are_duplicates(self):
         for label, (stored, candidate) in ISSUE_326_PAIRS.items():
             with self.subTest(label):
