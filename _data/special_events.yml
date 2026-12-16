@@ -14920,3 +14920,52 @@ Come join us and support our festivities!"
     - live-music
     - theater
   id: f31eab05-509b-412b-ae64-c5963e4bd3f4
+
+# Auto-ingested from CMAH (2026-12-16)
+- date: 2027-01-14
+  name: "Lançamento do livro: Álbum Terceirense - Volume I (2.ª Edição)"
+  name_en: "Book launch: Álbum Terceirense - Volume I (2nd Edition)"
+  venue: Paços do Concelho de Angra do Heroísmo
+  address: "Praça Velha, Angra do Heroísmo, 9701-857"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pa%C3%A7os%20do%20Concelho%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "20:00"
+  description: "Os Paços do Concelho acolhem, no dia 14 de janeiro de 2027, quinta-feira, às 20h00, o lançamento da 2.ª edição do primeiro volume da obra «Álbum Terceirense», de Carlos Enes. Esta sessão constitui uma oportunidade para conhecer a nova edição da obra, dedicada à ilha Terceira, valorizando a sua história, memória e património cultural. Entrada livre."
+  description_en: "The Town Hall will host, on 14 January 2027, Thursday, at 20:00, the launch of the 2nd edition of the first volume of the work «Álbum Terceirense», by Carlos Enes. This event is an opportunity to discover the new edition of the work, dedicated to Terceira Island, highlighting its history, memory and cultural heritage. Free entry."
+  source_url: https://angradoheroismo.pt/evento/lancamento-do-livro-album-terceirense-volume-i-2-a-edicao/
+  source_uid: "2114@angradoheroismo.pt"
+  tags:
+  - literature
+
+  id: 85940eb6-2291-4913-877b-7b1235fdc267
+- date: 2027-01-18
+  name: "Conferência: A Casa Real em República"
+  name_en: "Conference: A Casa Real em República"
+  venue: Paços do Concelho de Angra do Heroísmo
+  address: "Praça Velha, Angra do Heroísmo, 9701-857"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pa%C3%A7os%20do%20Concelho%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "20:00"
+  description: "Os Paços do Concelho acolhem, no dia 18 de janeiro de 2027, segunda-feira, às 20h00, a conferência «A Casa Real em República», por Tomás de Carvalho de Araújo Moreira, com apresentação de José Gabriel do Álamo de Meneses. A sessão propõe uma reflexão sobre a Casa Real e o seu lugar no contexto republicano, proporcionando uma oportunidade de aprofundar conhecimentos e debater esta temática. Entrada livre."
+  description_en: "Paços do Concelho will host, on 18 January 2027, Monday, at 20:00, the conference «A Casa Real em República», by Tomás de Carvalho de Araújo Moreira, with an introduction by José Gabriel do Álamo de Meneses. The session proposes a reflection on the Royal House and its place in the republican context, providing an opportunity to deepen knowledge and discuss this topic. Free admission."
+  source_url: https://angradoheroismo.pt/evento/conferencia-a-casa-real-em-republica/
+  source_uid: "2113@angradoheroismo.pt"
+  tags:
+  - literature
+
+  id: af1a7d3e-b62f-47bf-b24e-0f9b1cddb865
+- date: 2027-02-06
+  end_date: 2027-02-09
+  name: "Carnaval 2027 no Teatro Angrense"
+  name_en: "Carnival 2027 at Teatro Angrense"
+  venue: Teatro Angrense
+  address: "Rua da Esperança, n.º 48-52, Angra do Heroísmo, 9700-073"
+  map_url: https://www.google.com/maps/search/?api=1&query=Teatro%20Angrense%20Angra%20do%20Hero%C3%ADsmo
+  description: "O Teatro Angrense recebe, de 6 a 9 de fevereiro de 2027, o Carnaval 2027, com sessões a partir das 16h00. Durante quatro dias, a tradição carnavalesca volta a subir ao palco, proporcionando momentos de animação e convívio. Os bilhetes estarão disponíveis exclusivamente online, através da plataforma Ticketline, a partir do meio-dia de 18 de janeiro de 2027. O bilhete diário tem o custo de 10€ por pessoa, com preço único para todos os lugares. A aquisição está limitada a 5 bilhetes por…"
+  description_en: "Teatro Angrense will host Carnival 2027 from 6 to 9 February 2027, with sessions starting at 4:00 pm. For four days, the carnival tradition returns to the stage, offering moments of fun and socialising. Tickets will be available exclusively online through the Ticketline platform, from noon on 18 January 2027. The daily ticket costs €10 per person, with a single price for all seats. Purchase is limited to 5 tickets per…"
+  source_url: https://angradoheroismo.pt/evento/carnaval-2027-no-teatro-angrense/
+  source_uid: "2110@angradoheroismo.pt"
+  tags:
+  - bullfighting
+  - live-music
+  - theater
+
+  id: 5044b16e-6510-4c25-afc0-fd2c712c7d65
