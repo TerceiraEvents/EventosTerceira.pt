@@ -117,7 +117,19 @@ if File.exist?(special_path)
     en_start = special_html.index(exhibition_marker)
     en_end = special_html.index('<script type="application/ld+json">', en_start)
     card = special_html[en_start...en_end]
-    err(errors, "/special/: Marcos exhibition missing its English status") unless card.include?("Exhibition until 31 December")
+    # The include renders different English statuses depending on the build
+    # date: "Ended" after the end date, "Ending soon" within its 13-day
+    # window, "Exhibition until" beyond it. Derive the expectation from the
+    # entry's end date instead of hardcoding one phase.
+    exhibition_end = Date.new(2026, 12, 31)
+    expected_en_status = if exhibition_end < Date.today
+      "Ended 31 December"
+    elsif exhibition_end <= Date.today + 13
+      "Ending soon · until 31 December"
+    else
+      "Exhibition until 31 December"
+    end
+    err(errors, "/special/: Marcos exhibition missing its English status") unless card.include?(expected_en_status)
     err(errors, "/special/: Marcos exhibition renders an attendance time") if card.include?('class="event-attendance"')
     jsonld_end = special_html.index("</script>", en_end)
     jsonld = special_html[en_end...jsonld_end]
