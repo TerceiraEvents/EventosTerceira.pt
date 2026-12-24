@@ -16017,3 +16017,105 @@ Come join us and support our festivities!"
   source_url: https://whatson.azores.gov.pt/evento/passeio-por-uma-causa/
   source_uid: "sM2tjG2YrKvbCIth:2026-12-26@whatson.azores.gov.pt"
   id: 3b2222b1-3d4c-4ac3-9e1f-63bc8ecb0010
+
+# Auto-ingested from CMAH (2026-12-24)
+- date: 2027-01-07
+  end_date: 2027-01-11
+  name: "Cinema: Eu Sou Rocky"
+  name_en: "Cinema: Eu Sou Rocky"
+  venue: Centro Cultural e de Congressos de Angra do Heroísmo
+  address: "Canada Nova, Angra do Heroísmo, 9700-130"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Cultural%20e%20de%20Congressos%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "21:00"
+  description: "Um ator em dificuldades, com parte do rosto paralisada e dificuldades na fala, escreve um argumento que desperta o interesse de um grande estúdio de cinema. Recusa, porém, vendê-lo sem assegurar o papel principal. Determinado a concretizar o seu projeto, abdica de uma proposta financeira irrecusável e decide produzir o filme com recursos limitados, assumindo o protagonismo. Nasce assim «Rocky», um dos maiores sucessos cinematográficos de 1976, distinguido com dez nomeações para os Óscares e…"
+  description_en: "A struggling actor, with part of his face paralysed and difficulty speaking, writes a screenplay that attracts the interest of a major film studio. However, he refuses to sell it without securing the leading role. Determined to bring his project to life, he turns down an irresistible financial offer and decides to produce the film with limited resources, taking the starring role. Thus «Rocky» is born, one of the biggest cinematic successes of 1976, honoured with ten Oscar nominations and…"
+  source_url: https://angradoheroismo.pt/evento/cinema-eu-sou-rocky/
+  source_uid: "2116@angradoheroismo.pt"
+  tags:
+  - cinema
+
+  id: 31482a42-fa5c-4a1e-aef7-2306f6089427
+  locality: angra
+- date: 2027-01-09
+  end_date: 2027-01-10
+  name: "Cinema: Angry Birds 3 (VP)"
+  name_en: "Cinema: Angry Birds 3 (VP)"
+  venue: Centro Cultural e de Congressos de Angra do Heroísmo
+  address: "Canada Nova, Angra do Heroísmo, 9700-130"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Cultural%20e%20de%20Congressos%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "15:00"
+  description: "Red e Silver, agora pais de três filhos, precisam de encontrar o equilíbrio entre a vida familiar e uma nova missão de proporções mundiais. Quando uma nova vilã ameaça provocar o aquecimento global, os protagonistas terão de unir esforços para enfrentar esta ameaça e salvar o mundo da extinção. Uma nova aventura repleta de comédia, ação e diversão para toda a família. Em exibição: 9 e 10 de janeiro de 2027, às 15h00 e às 18h00, no Centro Cultural e de Congressos de Angra do Heroísmo. Trailer…"
+  description_en: "Red and Silver, now parents of three children, need to find a balance between family life and a new mission of global proportions. When a new villain threatens to cause global warming, the protagonists will have to join forces to face this threat and save the world from extinction. A new adventure full of comedy, action and fun for the whole family. Screening: January 9 and 10, 2027, at 3:00 p.m. and 6:00 p.m., at Centro Cultural e de Congressos de Angra do Heroísmo. Trailer…"
+  source_url: https://angradoheroismo.pt/evento/cinema-angry-birds-3-vp/
+  source_uid: "2117@angradoheroismo.pt"
+  tags:
+  - cinema
+
+  id: a1a3b6ff-42f5-4afa-b49e-70249e32d63a
+  locality: angra
+- date: 2027-01-14
+  end_date: 2027-01-18
+  name: "Cinema: Vingadores — Doomsday"
+  name_en: "Cinema: Vingadores — Doomsday"
+  venue: Centro Cultural e de Congressos de Angra do Heroísmo
+  address: "Canada Nova, Angra do Heroísmo, 9700-130"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Cultural%20e%20de%20Congressos%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "21:00"
+  description: "Os universos colidem e a Saga do Multiverso inicia o seu capítulo final em «Vingadores — Doomsday», da Marvel Studios. Os adorados heróis de três universos distintos entram numa rota de colisão mortal e enfrentam, por fim, uma ameaça existencial diferente de tudo o que já encontraram. Este filme épico estabelece as bases para o futuro do Universo Cinematográfico Marvel. Em exibição: de 14 a 18 de janeiro de 2027, às 21h00, no Centro Cultural e de Congressos de Angra do Heroísmo. Trailer…"
+  description_en: "Universes collide and the Multiverse Saga begins its final chapter in Marvel Studios’ «Vingadores — Doomsday». The beloved heroes of three distinct universes are on a deadly collision course and finally face an existential threat unlike anything they have ever encountered. This epic film lays the foundations for the future of the Marvel Cinematic Universe. Screening: from January 14 to 18, 2027, at 9:00 p.m., at the Centro Cultural e de Congressos de Angra do Heroísmo. Trailer…"
+  source_url: https://angradoheroismo.pt/evento/cinema-vingadores-doomsday/
+  source_uid: "2118@angradoheroismo.pt"
+  tags:
+  - cinema
+
+  id: 3b8e529e-659c-489c-a8a8-e81c8620e6fe
+  locality: angra
+- date: 2027-01-21
+  end_date: 2027-01-25
+  name: "Cinema: Duna — Parte Três"
+  name_en: "Cinema: Duna — Parte Três"
+  venue: Centro Cultural e de Congressos de Angra do Heroísmo
+  address: "Canada Nova, Angra do Heroísmo, 9700-130"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Cultural%20e%20de%20Congressos%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "21:00"
+  description: "Decorreram quase duas décadas após Paul Atreides ter tomado o controlo do Império. Impiedoso, Paul enfrenta as consequências do seu reinado e vê regressar antigos aliados, enquanto ameaças e traições espreitam a cada sombra. Assombrado por visões do colapso imperial e pelo reaparecimento do grande amor da sua vida, Paul é arrastado para uma conspiração com Chani no centro do mistério. Ao mesmo tempo, a rebelião alastra e os seus inimigos aproximam-se. Paul vê-se obrigado a enfrentar o custo do…"
+  description_en: "Nearly two decades have passed since Paul Atreides took control of the Empire. Merciless, Paul faces the consequences of his reign and sees old allies return, while threats and betrayals lurk in every shadow. Haunted by visions of the Empire’s collapse and by the reappearance of the great love of his life, Paul is drawn into a conspiracy with Chani at the centre of the mystery. At the same time, the rebellion spreads and his enemies close in. Paul is forced to face the cost of the…"
+  source_url: https://angradoheroismo.pt/evento/cinema-duna-parte-tres/
+  source_uid: "2119@angradoheroismo.pt"
+  tags:
+  - cinema
+
+  id: 61f4398c-157e-420c-971b-e1cba2484b8a
+  locality: angra
+- date: 2027-01-28
+  end_date: 2027-01-30
+  name: "Cinema: Jumanji — Mundo Aberto"
+  name_en: "Cinema: Jumanji — Mundo Aberto"
+  venue: Centro Cultural e de Congressos de Angra do Heroísmo
+  address: "Canada Nova, Angra do Heroísmo, 9700-130"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Cultural%20e%20de%20Congressos%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "21:00"
+  description: "Dwayne Johnson, Jack Black, Kevin Hart e Karen Gillan estão de volta ao grande ecrã no hilariante capítulo final da trilogia que conquistou o mundo. Desta vez, as regras mudaram: depois de terem escapado às selvas perigosas do jogo, o perigo salta fora da consola e Jumanji ganha vida no mundo real, espalhando o caos por onde passa. Uma aventura repleta de ação, comédia e adrenalina para juntar toda a família no cinema. Em exibição: 28 a 30 de janeiro de 2027, às 21h00, no Centro Cultural e de…"
+  description_en: "Dwayne Johnson, Jack Black, Kevin Hart and Karen Gillan are back on the big screen in the hilarious final chapter of the trilogy that conquered the world. This time, the rules have changed: after escaping the game's dangerous jungles, danger jumps out of the console and Jumanji comes to life in the real world, spreading chaos wherever it goes. An adventure packed with action, comedy and adrenaline to bring the whole family together at the cinema. Showing: 28 to 30 January 2027, at 21:00, at Centro Cultural e de…"
+  source_url: https://angradoheroismo.pt/evento/cinema-jumanji-mundo-aberto/
+  source_uid: "2120@angradoheroismo.pt"
+  tags:
+  - cinema
+
+  id: b981138e-468a-42da-b07b-99f849c82f4a
+  locality: angra
+- date: 2027-01-31
+  end_date: 2027-02-01
+  name: "Cinema: Tudo Pelo Prazer"
+  venue: Centro Cultural e de Congressos de Angra do Heroísmo
+  address: "Canada Nova, Angra do Heroísmo, 9700-130"
+  map_url: https://www.google.com/maps/search/?api=1&query=Centro%20Cultural%20e%20de%20Congressos%20de%20Angra%20do%20Hero%C3%ADsmo%20Angra%20do%20Hero%C3%ADsmo
+  time: "21:00"
+  description: "Após vinte anos de casamento e de todos os desafios que a vida em comum comporta, Fanny confessa ao marido, Thomas, que nunca teve um orgasmo. Inicialmente surpreendido, Thomas decide não desistir e mergulha no desconhecido mundo do prazer feminino. Entre sessões de terapia, workshops de grupo e experiências inesperadas, o casal embarca numa aventura que os leva a conceber o brinquedo sexual perfeito, pensado para a mulher. O que começa como um projeto caseiro transforma-se numa viagem…"
+  source_url: https://angradoheroismo.pt/evento/cinema-tudo-pelo-prazer/
+  source_uid: "2121@angradoheroismo.pt"
+  tags:
+  - cinema
+
+  id: f45b21f0-0354-4485-8eaa-a652c59bf066
+  locality: angra
