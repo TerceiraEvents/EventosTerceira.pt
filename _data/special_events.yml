@@ -15977,36 +15977,23 @@ Come join us and support our festivities!"
 
 # Auto-ingested from CMAH (2026-12-21)
 - date: 2026-12-23
-  name: "Um Abraço Pela Paz - Documentário"
-  name_en: "Um Abraço Pela Paz - Documentary"
+  name: "Wednesgays — Nem Todos os Natais São Iguais"
+  name_en: "Wednesgays — Not All Christmases Are the Same"
   venue: Casa do Sal
   address: "Estrada Gaspar Corte-Real, Angra do Heroísmo, 9700-030"
   map_url: https://www.google.com/maps/search/?api=1&query=Casa%20do%20Sal%20Angra%20do%20Hero%C3%ADsmo
   time: "19:00"
-  description: "Nem Todos os Natais São Iguais! E ainda bem! O último Wednesgays do ano veste-se de Natal para uma noite de conversa, humor, cultura queer e muita diversão! Vamos pôr à prova os conhecimentos, descobrir curiosidades, celebrar ícones improváveis e fazer algumas escolhas difíceis. Tudo com uma boa dose de irreverência, gargalhadas e espírito natalício (do nosso jeito!). Pelo meio, há jantar partilhado e espaço para todas as formas de viver, ou não viver, esta época do ano. Para o jantar, basta…"
-  description_en: "Not All Christmases Are the Same! And thank goodness! The last Wednesgays of the year dresses up for Christmas for an evening of conversation, humour, queer culture and lots of fun! Let’s put our knowledge to the test, discover curious facts, celebrate unlikely icons and make some difficult choices. All with a good dose of irreverence, laughter and Christmas spirit (our way!). In between, there’s a shared dinner and space for every way of experiencing—or not experiencing—this time of year. For dinner, all you need to…"
+  description: "O último Wednesgays do ano junta conversa, humor e cultura queer a um jantar partilhado. A entrada é livre. Para o jantar, traz um prato salgado ou doce para partilhar."
+  description_en: "The last Wednesgays of the year brings together conversation, humour and queer culture over a shared dinner. Admission is free. Bring a savoury or sweet dish to share."
   source_url: https://angradoheroismo.pt/evento/um-abraco-pela-paz-documentario-2/
   source_uid: "2115@angradoheroismo.pt"
   tags:
-  - cinema
-  - literature
+  - free
+  - food-drink
 
   id: 32ee9aca-5a71-4642-9213-071ab11b0481
 
 # Auto-ingested from What's On Azores (2026-12-23)
-- date: 2026-12-23
-  name: "Wednesgays | Nem Todos os Natais São Iguais"
-  name_en: "Wednesgays | Not All Christmases Are the Same"
-  venue: "Casa do Sal, Angra do Heroísmo"
-  time: "19:00"
-  description: "📅 23 de dezembro 🕒 19h00 📍 Casa do Sal A Casa do Sal recebe a última edição do ano do Wednesgays, com uma noite dedicada à cultura queer, conversa, humor e atividades temáticas de Natal, num ambiente de convívio e celebração da diversidade. Entrada livre. Jantar partilhado: cada participante deverá levar um prato doce ou salgado. Mais informações."
-  description_en: "📅 December 23 🕒 7:00 pm 📍 Casa do Sal Casa do Sal hosts the last edition of the year of Wednesgays, with an evening dedicated to queer culture, conversation, humor and Christmas-themed activities, in an atmosphere of socializing and celebrating diversity. Free admission. Shared dinner: each participant should bring a sweet or savory dish. More information."
-  source_url: https://whatson.azores.gov.pt/evento/wednesgays-or-nem-todos-os-natais-sao-iguais/
-  source_uid: "sa4BgFWqPRxonP9B:2026-12-23@whatson.azores.gov.pt"
-  tags:
-  - free
-
-  id: 60f1c5b7-2889-49db-a77e-eb963c8c8f73
 - date: 2026-12-26
   name: "Passeio por uma Causa"
   name_en: "A Walk for a Cause"
