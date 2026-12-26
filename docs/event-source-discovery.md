@@ -1,6 +1,6 @@
 # Terceira event-source discovery
 
-Companion to [the scan runbook](runbook-social-scan.md). The [16 December 2026 scan ledger](audit-2026-12-16.md) covers the public routes and their limits.
+Companion to [the scan runbook](runbook-social-scan.md). The [26 December 2026 deep scan ledger](audit-2026-12-26.md) covers the latest automated dry-runs, signed-in social corpus, newly qualified sources, and access limits.
 
 ## Pair social announcements with programmes
 
@@ -77,6 +77,8 @@ Replace `{year}` and `{month}` at scan time; do not keep a hard-coded previous y
 | Family/literature | `"Ilha Terceira" (crianças OR famílias OR "apresentação de livro") {month} {year}` | Check libraries, bookshops, museums, schools, and associations; distinguish public events from school-only sessions. |
 | Music/nightlife | `"Angra do Heroísmo" (concerto OR DJ OR karaoke) {month} {year}`; `"Praia da Vitória" concerto {year}` | Follow artist/promoter/venue posts, then compare weekly schedules and one-off guests. |
 | Social-source discovery | `site:instagram.com "Ilha Terceira" eventos {year}`; `site:facebook.com "Praia da Vitória" programa {year}` | Search results are leads, not a substitute for opening posts and reading dates/slides. Record login gaps. |
+| Seasonal festivals & carnival | `"Ilha Terceira" ("Passagem de Ano" OR Réveillon OR "Noite de Reis" OR Carnaval OR Bailinhos) {year}` | Check parish societies, Teatro Angrense, Auditório do Ramo Grande, and municipal announcements; distinguish unconfirmed annual pattern dates from announced dates. |
+| Regional press | `site:diarioinsular.pt OR site:praiaexpresso.com OR site:auniao.com ("Angra" OR "Praia" OR "Terceira") {month} {year}` | Follow press announcements back to the organizer, municipality, or federation before publishing. |
 
 On engines without Boolean support, split alternatives into separate searches. If results are sparse, try unaccented names and individual parish/venue names. A low-yield query is not evidence that no events exist.
 
