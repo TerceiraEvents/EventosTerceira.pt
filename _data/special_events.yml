@@ -4035,6 +4035,8 @@ Come join us and support our festivities!"
   - live-music
 
 - date: 2026-06-08
+  end_date: 2027-06-08
+  kind: exhibition
   id: e2ffb2a4-febf-437a-9955-7f74134ef0ba
   name: "Exposição: Coleção Francisco Ernesto Oliveira Martins — Um Percurso Sentimental"
   name_en: "Exhibition: Francisco Ernesto Oliveira Martins Collection — A Sentimental Journey"
@@ -4042,8 +4044,9 @@ Come join us and support our festivities!"
   address: "Angra do Heroísmo"
   map_url: https://www.google.com/maps/search/?api=1&query=Centro+Interpretativo+Angra+do+Heroísmo
   time: "17:30"
-  description: "Opening of an exhibition exploring the artistic and heritage legacy of the Francisco Ernesto Oliveira Martins collection, revealing Azorean cultural richness and the collector's contribution to the study of Azorean furniture and art. Free entry."
-  description_pt: "Abertura de exposição que revela o legado artístico e patrimonial da coleção de Francisco Ernesto Oliveira Martins, e o contributo do investigador para o estudo do mobiliário e da arte dos Açores. Entrada livre."
+  description: "Exhibition exploring the artistic and heritage legacy of the Francisco Ernesto Oliveira Martins collection, revealing Azorean cultural richness and the collector's contribution to the study of Azorean furniture and art. On view through 8 June 2027 (per CMAH Christmas programme). Free entry."
+  description_pt: "Exposição que revela o legado artístico e patrimonial da coleção de Francisco Ernesto Oliveira Martins e o contributo do investigador para o estudo do mobiliário e da arte dos Açores. Patente até 8 de junho de 2027 (conforme o programa de Natal da CMAH). Entrada livre."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
   instagram: https://www.instagram.com/p/DYo0Bykl_4v/
   tags:
   - exhibition
@@ -8252,8 +8255,8 @@ Come join us and support our festivities!"
   venue: "Parque Multissetorial da Ilha Terceira"
   address: "Vinha Brava, 9700-240 Angra do Heroísmo"
   time: "10:00"
-  description: "Gaming and esports festival with tournaments, guests, workshops, panels, and family-oriented activities at the Parque Multissetorial's Pavilhão Multiusos."
-  description_pt: "Festival de gaming e esports com torneios, convidados, workshops, painéis e atividades para toda a família no Pavilhão Multiusos do Parque Multissetorial."
+  description: "Gaming and esports festival with tournaments, guests (host Optimuz), a Free-to-Play zone, a Virtual Reality area, an Artists' Alley, workshops, panels, and family-oriented activities at the Parque Multissetorial's Pavilhão Multiusos."
+  description_pt: "Festival de gaming e esports com torneios, convidados (host Optimuz), Área Free to Play, Área de Realidade Virtual, Artists' Alley, workshops, painéis e atividades para toda a família no Pavilhão Multiusos do Parque Multissetorial."
   source_url: https://angradoheroismo.pt/evento/azores-gamefest/
   source_uid: "1937@angradoheroismo.pt"
   instagram: https://www.instagram.com/p/DgPkEAUiXYf/
@@ -8269,8 +8272,8 @@ Come join us and support our festivities!"
   venue: Auditório do Ramo Grande
   address: "Largo Conde da Praia da Vitória, 9760-438 Praia da Vitória"
   time: "21:00"
-  description: "Luís Trigacheiro performs in the fifth Concertos Únicos season, with Terceira singer Pedro Xavier opening the concert."
-  description_pt: "Luís Trigacheiro atua na quinta edição dos Concertos Únicos, com o cantor terceirense Pedro Xavier na primeira parte."
+  description: "Luís Trigacheiro performs in the fifth Concertos Únicos season, with Terceira singer Pedro Xavier opening the concert. SOLD OUT according to the municipality's 17 December poster; an extra 17:00 session has been added on the same day."
+  description_pt: "Luís Trigacheiro atua na quinta edição dos Concertos Únicos, com o cantor terceirense Pedro Xavier na primeira parte. ESGOTADO segundo o cartaz municipal de 17 de dezembro; foi aberta uma 2.ª sessão às 17h00 no mesmo dia."
   source_url: https://www.cmpv.pt/index.php?op=noticias&id=4604
   tags:
   - live-music
@@ -12274,7 +12277,7 @@ Come join us and support our festivities!"
 
   id: 31d3d902-6288-48d7-a9f1-7d02fa755473
 - date: 2026-11-13
-  end_date: 2027-01-30
+  end_date: 2027-01-29
   kind: exhibition
   name: "Diversas são as Cores das Histórias"
   name_en: "Diversas são as Cores das Histórias"
@@ -13856,8 +13859,9 @@ Come join us and support our festivities!"
   address: "Praça Velha, Angra do Heroísmo, 9701-857"
   map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20Velha%20Angra%20do%20Hero%C3%ADsmo
   time: "23:00"
-  description: "Angra do Heroísmo irá celebrar a Passagem de Ano 2026-2027. A noite será marcada por música e animação, num programa que reúne vários artistas e conta com um espetáculo pirotécnico sobre a baía, à meia-noite. A iniciativa convida residentes e visitantes a juntarem-se à celebração e a darem as boas-vindas a 2027. O programa tem início às 23h00, com Tommy G & Convidados, na Praça Velha. Às 00h00, o fogo de artifício ilumina a baía. A animação regressa à Praça Velha à 01h00, com Joana Perez x MC…"
-  description_en: "Angra do Heroísmo will celebrate New Year's Eve 2026-2027. The evening will feature music and entertainment, in a programme bringing together several artists and including a fireworks display over the bay at midnight. The event invites residents and visitors to join the celebration and welcome 2027. The programme begins at 11:00 p.m., with Tommy G & Guests, at Praça Velha. At 12:00 a.m., the fireworks light up the bay. The entertainment returns to Praça Velha at 1:00 a.m., with Joana Perez x MC…"
+  description: "Angra do Heroísmo celebrates New Year's Eve 2026-2027 on Praça Velha with free admission. Programme: 23:00 Tommy G & Friends, 00:00 fireworks over Angra Bay, 01:00 Joana Perez x Filipa Correia, 02:30 John Goulart x MC Bernardo, 04:00 DJ Cristiano."
+  description_en: "Angra do Heroísmo celebrates New Year's Eve 2026-2027 on Praça Velha with free admission. Programme: 23:00 Tommy G & Friends, 00:00 fireworks over Angra Bay, 01:00 Joana Perez x Filipa Correia, 02:30 John Goulart x MC Bernardo, 04:00 DJ Cristiano."
+  description_pt: "Angra do Heroísmo celebra a Passagem de Ano 2026-2027 na Praça Velha, com entrada livre. Programa: 23h00 Tommy G & Friends, 00h00 fogo de artifício sobre a baía, 01h00 Joana Perez x Filipa Correia, 02h30 John Goulart x MC Bernardo e 04h00 DJ Cristiano."
   source_url: https://angradoheroismo.pt/evento/passagem-de-ano-2026-2027-em-angra-do-heroismo/
   source_uid: "2065@angradoheroismo.pt"
   tags:
@@ -14708,8 +14712,8 @@ Come join us and support our festivities!"
   locality: angra
   address: "Ladeira de São Francisco, 9700-182 Angra do Heroísmo"
   map_url: https://www.google.com/maps/search/?api=1&query=Museu+de+Angra+do+Hero%C3%ADsmo
-  description: "The museum dedicates three days to Melville’s novel. On 9 January the reading runs from 16:45 to 22:30, with music by Manuel Costa Júnior and a talk by Martinha Correia Martins on O Negrito das Baleias."
-  description_pt: "O museu dedica três dias ao romance de Melville. A leitura de 9 de janeiro decorre das 16h45 às 22h30, com música de Manuel Costa Júnior e a comunicação «O Negrito das Baleias», de Martinha Correia Martins."
+  description: "The museum dedicates three days to Melville’s novel with free admission and bar service. Programme: 7 Jan documentary «Fortuna Escorregadia» (21:00, Sociedade Filarmónica de Instrução e Recreio dos Artistas), 8 Jan Manuel Costa Júnior «O Cancioneiro Baleeiro» concert (20:00 per CMAH programme / 21:00 per Museu page — confirm locally, Núcleo de História Militar), and 9 Jan live-streamed reading from 16:45 to 22:30 with music by Manuel Costa Júnior, Martinha Correia Martins’s talk «O Negrito das Baleias», and youth workshops."
+  description_pt: "O museu dedica três dias ao romance de Melville, com livre acesso e serviço de bar. Programa: 7 jan. documentário «Fortuna Escorregadia» (21h00, SFIR dos Artistas), 8 jan. concerto «O Cancioneiro Baleeiro» de Manuel Costa Júnior (20h00 no programa da CMAH / 21h00 na página do Museu — confirmar localmente, Núcleo de História Militar) e 9 jan. leitura transmitida em direto das 16h45 às 22h30, com apontamento musical de Manuel Costa Júnior, comunicação «O Negrito das Baleias» de Martinha Correia Martins e oficinas infantojuvenis."
   source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
   tags:
   - literature
@@ -15787,10 +15791,10 @@ Come join us and support our festivities!"
   locality: praia
   address: "Praça Francisco Ornelas da Câmara, Praia da Vitória"
   map_url: https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Francisco+Ornelas+da+C%C3%A2mara%2C+Praia+da+Vit%C3%B3ria
-  time: "23:00"
+  time: "21:00"
   festival: "Natal na Praia da Vitória"
-  description: "Os Kotas play at 23:00. Stay for the midnight fireworks and DJ Fernando S at 01:00."
-  description_pt: "Os Kotas sobem ao palco às 23h00. Há fogo de artifício à meia-noite e DJ Fernando S à 01h00."
+  description: "Official New Year’s Eve celebration in Praia da Vitória runs from 21:00 to 04:00 (per the municipal poster): Os Kotas play at 23:00, midnight fireworks at 00:00, and DJ Fernando S at 01:00."
+  description_pt: "A Passagem de Ano oficial na Praia da Vitória decorre das 21h00 às 04h00 (conforme cartaz municipal): concerto de Os Kotas às 23h00, momento pirotécnico às 00h00 e DJ Fernando S. à 01h00."
   source_url: https://www.cmpv.pt/index.php?op=noticias&id=4617
   tags:
   - live-music
@@ -15805,10 +15809,11 @@ Come join us and support our festivities!"
   locality: angra
   address: "Rua Carreira dos Cavalos 37, 9700-167 Angra do Heroísmo"
   map_url: https://www.google.com/maps/search/?api=1&query=The+Texan+Angra+do+Hero%C3%ADsmo
-  description: "Book a table for 19:00, 19:30 or 20:00. The €95 price per person includes a five-course dinner, drinks and live music. Celebrations continue until 02:00."
-  description_pt: "Jantar de cinco momentos com bebidas incluídas e música ao vivo. Reservas para as 19h00, 19h30 ou 20h00, a 95 € por pessoa. A festa prolonga-se até às 02h00."
+  description: "Book a table for 19:00, 19:30 or 20:00. The €95 price per person includes a five-course dinner, unlimited specialty drinks, live concert with Low Key, and karaoke. Celebrations continue until 02:00."
+  description_pt: "Jantar especial de cinco pratos com bebidas ilimitadas, concerto ao vivo com Low Key e karaoke. Reservas para as 19h00, 19h30 ou 20h00, a 95 € por pessoa. A festa prolonga-se até às 02h00."
   price: "€95"
   source_url: https://tableamigo.com/e/new-years-eve
+  instagram: https://www.instagram.com/p/DhSd2c0spxN/
   tags:
   - food-drink
   - live-music
@@ -15908,8 +15913,8 @@ Come join us and support our festivities!"
   map_url: https://www.google.com/maps/search/?api=1&query=N%C3%BAcleo+de+Hist%C3%B3ria+Militar+Manuel+Coelho+Baptista+de+Lima%2C+Angra+do+Hero%C3%ADsmo
   time: "20:00"
   festival: "Natal em Angra 2026"
-  description: "Manuel Costa Júnior performs at the military history museum as part of the ninth Moby Dick reading marathon."
-  description_pt: "Concerto de Manuel Costa Júnior no Núcleo de História Militar, integrado na IX Minimaratona de Leitura de Moby Dick."
+  description: "Manuel Costa Júnior performs «O Cancioneiro Baleeiro» at the military history museum as part of the ninth Moby Dick reading marathon. Free admission and bar service. Note: CMAH’s Christmas programme lists 20:00 while the Museu de Angra event page lists 21:00 — confirm locally."
+  description_pt: "Concerto «O Cancioneiro Baleeiro» de Manuel Costa Júnior no Núcleo de História Militar, integrado na IX Minimaratona de Leitura de Moby Dick. Livre acesso e serviço de bar. Nota: o programa de Natal da CMAH indica 20h00 e a página do Museu de Angra indica 21h00 — confirmar localmente."
   source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
   tags:
   - live-music
@@ -16119,3 +16124,551 @@ Come join us and support our festivities!"
 
   id: f45b21f0-0354-4485-8eaa-a652c59bf066
   locality: angra
+
+# Deep scan 2026-12-26 (verified from Museu de Angra RSS/pages, BPARLSR FB,
+# CMAH, CMPV FB poster, FPB, FPG, and Praia Expresso; see docs/audit-2026-12-26.md)
+- date: 2025-11-15
+  end_date: 2027-03-15
+  kind: exhibition
+  name: "Exposição: Olhar o Outro — O Retrato na Coleção do Museu de Angra do Heroísmo"
+  name_en: "Exhibition: Looking at the Other — Portraiture in the Museu de Angra do Heroísmo Collection"
+  venue: Museu de Angra do Heroísmo
+  locality: angra
+  address: "Ladeira de São Francisco, 9700-181 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Museu+de+Angra+do+Hero%C3%ADsmo
+  description: "Long-running exhibition in the Sala do Capítulo exploring portraiture from the 17th to the 21st century in the museum’s collection. On view through 15 March 2027 per the CMAH Christmas programme."
+  description_pt: "Exposição patente na Sala do Capítulo que explora o retrato do século XVII ao século XXI no acervo do Museu de Angra do Heroísmo. Em exibição até 15 de março de 2027, conforme o programa de Natal da CMAH."
+  source_url: https://angradoheroismo.pt/evento/programa-do-natal-em-angra-2026/
+  tags:
+  - exhibition
+
+  id: 0637d234-4dbd-4b34-b37a-f182161f684b
+- date: 2026-11-30
+  end_date: 2027-01-29
+  kind: exhibition
+  name: "Exposição: Meio Século em Cena — 50 Anos do Alpendre – Grupo de Teatro"
+  name_en: "Exhibition: Half a Century on Stage — 50 Years of Alpendre Theatre Group"
+  venue: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro
+  locality: angra
+  address: "Rua do Morrão 42, 9700-054 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Biblioteca+P%C3%BAblica+e+Arquivo+Regional+Lu%C3%ADs+da+Silva+Ribeiro+Angra+do+Hero%C3%ADsmo
+  description: "Commemorative exhibition celebrating 50 years of Alpendre – Grupo de Teatro, on view in the library’s Espaço Criativo through 29 January 2027."
+  description_pt: "Exposição comemorativa dos 50 anos do Alpendre – Grupo de Teatro, patente no Espaço Criativo da BPARLSR até 29 de janeiro de 2027."
+  source_url: https://www.facebook.com/BPARLSR/posts/pfbid0y5JC6pfmFn5ViKVdEXnQvVJgeajZ7edsBTcNhowSKfxhoFkYGshWaKFCozdH8wGGl
+  facebook: https://www.facebook.com/BPARLSR/posts/pfbid0y5JC6pfmFn5ViKVdEXnQvVJgeajZ7edsBTcNhowSKfxhoFkYGshWaKFCozdH8wGGl
+  tags:
+  - exhibition
+  - theater
+
+  id: b5a529c7-9f02-467a-b553-61f66e085f26
+- date: 2026-12-07
+  end_date: 2026-12-31
+  kind: exhibition
+  name: "Cartografias da Memória | O Natal na Imprensa Açoriana"
+  name_en: "Cartographies of Memory | Christmas in the Azorean Press"
+  venue: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro
+  locality: angra
+  address: "Rua do Morrão 42, 9700-054 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Biblioteca+P%C3%BAblica+e+Arquivo+Regional+Lu%C3%ADs+da+Silva+Ribeiro+Angra+do+Hero%C3%ADsmo
+  description: "December edition of BPARLSR’s Cartografias da Memória series, revisiting historic Azorean Christmas traditions, charity appeals, and festive adverts through archival newspapers."
+  description_pt: "Edição de dezembro da rubrica «Cartografias da Memória» da BPARLSR, que revisita o Natal de antigamente pela perspetiva dos periódicos açorianos."
+  source_url: https://angradoheroismo.pt/evento/cartografias-da-memoria-o-natal-na-imprensa-acoriana/
+  tags:
+  - exhibition
+  - literature
+
+  id: 38a40dc9-b469-4f9c-b47e-af22c3561c7c
+- date: 2026-12-22
+  end_date: 2027-03-01
+  kind: exhibition
+  name: "Veleiro em Moldura com Cenário | Museu Fora de Portas"
+  name_en: "Framed Sailing Ship Diorama | Museum Beyond Walls"
+  venue: Aerogare Civil das Lajes
+  locality: praia
+  address: "Aerogare Civil das Lajes, Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Aerogare+Civil+das+Lajes+Praia+da+Vit%C3%B3ria
+  description: "Museu de Angra do Heroísmo off-site display at Lajes Civil Air Terminal presenting a model sailing ship (patacho) in a harbour diorama, on view through 1 March 2027."
+  description_pt: "Rubrica Museu Fora de Portas do Museu de Angra do Heroísmo na Aerogare Civil das Lajes, apresentando um modelo de veleiro (patacho) em cenário portuário até 1 de março de 2027."
+  source_url: https://museu-angra.cultura.azores.gov.pt/exhibitions/veleiro-em-moldura-com-cenario-museu-fora-de-portas/
+  tags:
+  - exhibition
+
+  id: 0d38bb17-82d7-411c-8580-a6ede1337c20
+- date: 2026-12-28
+  end_date: 2027-03-01
+  kind: exhibition
+  name: "Vitrine de Curiosidades — Trompa"
+  name_en: "Curiosity Cabinet — Brass Horn"
+  venue: Museu de Angra do Heroísmo
+  locality: angra
+  address: "Ladeira de São Francisco, 9700-181 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Museu+de+Angra+do+Hero%C3%ADsmo
+  description: "Display in the São Francisco Building (Memórias) featuring an early 20th-century semicircular brass horn from the estate of maestro Francisco de Lacerda, on view through 1 March 2027."
+  description_pt: "Mostra na Sala do Edifício de São Francisco (Memórias) dedicada a uma trompa em latão amarelo do século XX pertencente ao espólio do maestro Francisco de Lacerda, patente até 1 de março de 2027."
+  source_url: https://museu-angra.cultura.azores.gov.pt/exhibitions/trompa-vitrine-de-curiosidades/
+  tags:
+  - exhibition
+
+  id: ca48c606-247c-4aae-879e-5a8368eb5120
+- date: 2027-01-07
+  name: "Documentário: Fortuna Escorregadia (IX Minimaratona de Leitura de Moby Dick)"
+  name_en: "Documentary: Fortuna Escorregadia (9th Moby Dick Reading Marathon)"
+  venue: Sociedade Filarmónica de Instrução e Recreio dos Artistas
+  locality: angra
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Sociedade+Filarm%C3%B3nica+de+Instru%C3%A7%C3%A3o+e+Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "21:00"
+  description: "Documentary screening opening the 9th Moby Dick Reading Marathon programme, presented in partnership with Cine-Clube da Ilha Terceira and Comunicar Atitude. Free admission."
+  description_pt: "Projeção do documentário «Fortuna Escorregadia» integrada na preparação da 9.ª Minimaratona de Leitura de Moby Dick, em parceria com o Cine-Clube da Ilha Terceira e a Comunicar Atitude. Livre acesso."
+  source_url: https://museu-angra.cultura.azores.gov.pt/events/9-a-minimaratona-de-leitura-de-moby-dick/
+  tags:
+  - cinema
+  - literature
+  - free
+
+  id: 4e6b0d14-971e-4f0c-80b3-52f0617c1166
+- date: 2027-01-09
+  name: "Basquetebol (Proliga): SC Lusitânia vs Sampaense INSPECENTRO"
+  name_en: "Basketball (Proliga): SC Lusitânia vs Sampaense INSPECENTRO"
+  venue: Pavilhão Municipal de Angra do Heroísmo
+  locality: angra
+  address: "Rua Gonçalo Velho Cabral, 9700-200 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pavilh%C3%A3o+Municipal+de+Angra+do+Hero%C3%ADsmo
+  time: "15:00"
+  description: "Men’s Proliga national basketball league fixture between SC Lusitânia and Sampaense INSPECENTRO at the Angra municipal pavilion, listed on the Portuguese Basketball Federation schedule."
+  description_pt: "Jogo do Campeonato da Proliga (seniores masculinos) entre o SC Lusitânia e o Sampaense INSPECENTRO no Pavilhão Municipal de Angra do Heroísmo, conforme o calendário da Federação Portuguesa de Basquetebol."
+  source_url: https://www.fpb.pt/recinto/9197/
+  tags:
+  - outdoor
+
+  id: ab3b3fff-1bd1-414f-8168-264c57ec4ed7
+- date: 2027-01-10
+  name: "Domingos com Música — órgão barroco"
+  name_en: "Sundays with Music — Baroque organ"
+  venue: Igreja de Nossa Senhora da Guia
+  locality: angra
+  address: "Ladeira de São Francisco, 9700-181 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Igreja+de+Nossa+Senhora+da+Guia%2C+Ladeira+de+S%C3%A3o+Francisco%2C+Angra+do+Hero%C3%ADsmo
+  time: "11:00"
+  description: "Baroque organ recital performed by resident organist Gustaaf van Manen on the historic 1788 organ in the upper choir of Igreja de Nossa Senhora da Guia (Museu de Angra do Heroísmo). Free admission."
+  description_pt: "Concerto barroco interpretado pelo organista residente Gustaaf van Manen no órgão histórico de 1788 no coro alto da Igreja de Nossa Senhora da Guia (Museu de Angra do Heroísmo). Livre acesso."
+  source_url: https://museu-angra.cultura.azores.gov.pt/events/domingos-com-musica-53/
+  tags:
+  - live-music
+  - free
+
+  id: a199c5d4-7050-472f-a244-b15f86e1b5db
+- date: 2027-01-16
+  name: "Oficina de Dança: Danças Tradicionais do Mundo"
+  name_en: "Dance Workshop: Traditional Dances of the World"
+  venue: Museu de Angra do Heroísmo
+  locality: angra
+  address: "Ladeira de São Francisco, 9700-181 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Museu+de+Angra+do+Hero%C3%ADsmo
+  time: "17:00"
+  description: "Beginner-friendly circle, partner, and line dance workshop with Joana Loura and Ana Carvalho, promoted by Shivana Eventos in the São Francisco Building Auditorium (17:00–19:00). Prior registration and payment required via bailhosbravos@gmail.com or 961 299 506."
+  description_pt: "Oficina de iniciação a danças tradicionais de roda, de par e de linha com Joana Loura e Ana Carvalho, promovida pela Shivana Eventos no Auditório do Edifício de São Francisco (17h00–19h00). Requer inscrição prévia e pagamento através de bailhosbravos@gmail.com ou 961 299 506."
+  source_url: https://museu-angra.cultura.azores.gov.pt/events/oficina-de-danca-dancas-tradicionais-do-mundo-com-joana-loura-ana-carvalho/
+  tags:
+  - dance
+  - workshop
+
+  id: ef79bad6-ac70-4388-9ad9-a0bf37266527
+- date: 2027-01-16
+  name: "Basquetebol (1.ª Divisão Feminina): Boa Viagem Angra Açores vs Académico FC"
+  name_en: "Basketball (1st Women's Division): Boa Viagem Angra Açores vs Académico FC"
+  venue: Pavilhão Municipal de Angra do Heroísmo
+  locality: angra
+  address: "Rua Gonçalo Velho Cabral, 9700-200 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Pavilh%C3%A3o+Municipal+de+Angra+do+Hero%C3%ADsmo
+  time: "20:30"
+  description: "National women’s 1st Division basketball fixture between Boa Viagem Angra Açores and Académico FC at the Angra municipal pavilion, listed on the Portuguese Basketball Federation schedule."
+  description_pt: "Jogo do Campeonato Nacional da 1.ª Divisão Feminina entre o Boa Viagem Angra Açores e o Académico FC no Pavilhão Municipal de Angra do Heroísmo, conforme o calendário da Federação Portuguesa de Basquetebol."
+  source_url: https://www.fpb.pt/recinto/9197/
+  tags:
+  - outdoor
+
+  id: 47d1baa7-5e9b-42b5-922a-136ab099593f
+- date: 2027-01-17
+  name: "Domingos com Música — órgão barroco"
+  name_en: "Sundays with Music — Baroque organ"
+  venue: Igreja de Nossa Senhora da Guia
+  locality: angra
+  address: "Ladeira de São Francisco, 9700-181 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Igreja+de+Nossa+Senhora+da+Guia%2C+Ladeira+de+S%C3%A3o+Francisco%2C+Angra+do+Hero%C3%ADsmo
+  time: "11:00"
+  description: "Baroque organ recital performed by resident organist Gustaaf van Manen on the historic 1788 organ in the upper choir of Igreja de Nossa Senhora da Guia (Museu de Angra do Heroísmo). Free admission."
+  description_pt: "Concerto barroco interpretado pelo organista residente Gustaaf van Manen no órgão histórico de 1788 no coro alto da Igreja de Nossa Senhora da Guia (Museu de Angra do Heroísmo). Livre acesso."
+  source_url: https://museu-angra.cultura.azores.gov.pt/events/domingos-com-musica-53/
+  tags:
+  - live-music
+  - free
+
+  id: 07d9b3ab-2c4e-46f2-86bd-123802033d59
+- date: 2027-01-23
+  name: "1.º Torneio Drive Challenge Açores — Terceira"
+  name_en: "1st Drive Challenge Azores Tournament — Terceira"
+  venue: Ilha Terceira
+  address: "Ilha Terceira, Açores"
+  map_url: https://www.google.com/maps/search/?api=1&query=Clube+de+Golfe+da+Ilha+Terceira
+  description: "First 2027 Terceira leg of the Portuguese Golf Federation (FPG) youth Drive Challenge Azores circuit. Confirm course and tee times with FPG or Clube de Golfe da Ilha Terceira."
+  description_pt: "Primeira etapa de 2027 na Ilha Terceira do circuito jovem Drive Challenge Açores da Federação Portuguesa de Golfe (FPG). Confirmar campo e horários junto da FPG ou do Clube de Golfe da Ilha Terceira."
+  source_url: https://competicoes.fpg.pt/wp-content/uploads/2026/12/Calendario-Geral-Oficial_09_12_26.pdf
+  tags:
+  - outdoor
+  - kid-friendly
+
+  id: 967b44c2-9168-49f3-8683-8ed18a767951
+- date: 2027-01-24
+  name: "Domingos com Música — órgão barroco"
+  name_en: "Sundays with Music — Baroque organ"
+  venue: Igreja de Nossa Senhora da Guia
+  locality: angra
+  address: "Ladeira de São Francisco, 9700-181 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Igreja+de+Nossa+Senhora+da+Guia%2C+Ladeira+de+S%C3%A3o+Francisco%2C+Angra+do+Hero%C3%ADsmo
+  time: "11:00"
+  description: "Baroque organ recital performed by resident organist Gustaaf van Manen on the historic 1788 organ in the upper choir of Igreja de Nossa Senhora da Guia (Museu de Angra do Heroísmo). Free admission."
+  description_pt: "Concerto barroco interpretado pelo organista residente Gustaaf van Manen no órgão histórico de 1788 no coro alto da Igreja de Nossa Senhora da Guia (Museu de Angra do Heroísmo). Livre acesso."
+  source_url: https://museu-angra.cultura.azores.gov.pt/events/domingos-com-musica-53/
+  tags:
+  - live-music
+  - free
+
+  id: 49612381-dd0a-4a6d-afa5-356f1d69896f
+- date: 2027-01-31
+  name: "Domingos com Música — órgão barroco"
+  name_en: "Sundays with Music — Baroque organ"
+  venue: Igreja de Nossa Senhora da Guia
+  locality: angra
+  address: "Ladeira de São Francisco, 9700-181 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Igreja+de+Nossa+Senhora+da+Guia%2C+Ladeira+de+S%C3%A3o+Francisco%2C+Angra+do+Hero%C3%ADsmo
+  time: "11:00"
+  description: "Baroque organ recital performed by resident organist Gustaaf van Manen on the historic 1788 organ in the upper choir of Igreja de Nossa Senhora da Guia (Museu de Angra do Heroísmo). Free admission."
+  description_pt: "Concerto barroco interpretado pelo organista residente Gustaaf van Manen no órgão histórico de 1788 no coro alto da Igreja de Nossa Senhora da Guia (Museu de Angra do Heroísmo). Livre acesso."
+  source_url: https://museu-angra.cultura.azores.gov.pt/events/domingos-com-musica-53/
+  tags:
+  - live-music
+  - free
+
+  id: 060c363a-9f57-4ce6-9ac5-d49eac360591
+- date: 2027-02-27
+  name: "2.º Torneio Drive Challenge Açores — Terceira"
+  name_en: "2nd Drive Challenge Azores Tournament — Terceira"
+  venue: Ilha Terceira
+  address: "Ilha Terceira, Açores"
+  map_url: https://www.google.com/maps/search/?api=1&query=Clube+de+Golfe+da+Ilha+Terceira
+  description: "Second 2027 Terceira leg of the Portuguese Golf Federation (FPG) youth Drive Challenge Azores circuit. Confirm course and tee times with FPG or Clube de Golfe da Ilha Terceira."
+  description_pt: "Segunda etapa de 2027 na Ilha Terceira do circuito jovem Drive Challenge Açores da Federação Portuguesa de Golfe (FPG). Confirmar campo e horários junto da FPG ou do Clube de Golfe da Ilha Terceira."
+  source_url: https://competicoes.fpg.pt/wp-content/uploads/2026/12/Calendario-Geral-Oficial_09_12_26.pdf
+  tags:
+  - outdoor
+  - kid-friendly
+
+  id: c6c3f33a-da52-4dcd-993c-8e0bb44cf265
+- date: 2027-03-13
+  locality: praia
+  name: "Concertos Únicos 2027: Luís Trigacheiro com Pedro Xavier (2.ª sessão)"
+  name_en: "Unique Concerts 2027: Luís Trigacheiro with Pedro Xavier (2nd session)"
+  venue: Auditório do Ramo Grande
+  address: "Largo Conde da Praia da Vitória, 9760-438 Praia da Vitória"
+  map_url: https://www.google.com/maps/search/?api=1&query=Audit%C3%B3rio+do+Ramo+Grande+Praia+da+Vit%C3%B3ria
+  time: "17:00"
+  description: "Extra afternoon session added after the 21:00 concert sold out. Tickets are available on MEO Blueticket and at the AJAIT box office (Monday–Friday, 08:30–13:00 and 14:00–16:30)."
+  description_pt: "Segunda sessão adicionada depois de o concerto das 21h00 esgotar. Bilhetes disponíveis na MEO Blueticket e na bilheteira da AJAIT (segunda a sexta-feira, 08h30–13h00 e 14h00–16h30)."
+  source_url: https://www.facebook.com/MunicipioPraiaVitoria/posts/pfbid0TLm4EVedNUdGNod6umvF7sjHCJpaNoARqNKRgvuSfg54sChD5DVaKv8wPFKdrXzol
+  facebook: https://www.facebook.com/MunicipioPraiaVitoria/posts/pfbid0TLm4EVedNUdGNod6umvF7sjHCJpaNoARqNKRgvuSfg54sChD5DVaKv8wPFKdrXzol
+  tags:
+  - live-music
+
+  id: 7579aa25-f5c3-4685-96a0-c25a0185d6a6
+- date: 2027-07-30
+  end_date: 2027-08-08
+  locality: praia
+  name: "Festas da Praia 2027"
+  name_en: "Festas da Praia 2027"
+  venue: Praia da Vitória
+  address: "Praia da Vitória, Ilha Terceira"
+  map_url: https://www.google.com/maps/search/?api=1&query=Praia+da+Vit%C3%B3ria+Ilha+Terceira
+  description: "Praia da Vitória’s annual municipal festival, announced for 30 July to 8 August 2027. Full programme and stage lineups to be published closer to the dates."
+  description_pt: "Festas municipais anuais da Praia da Vitória, anunciadas para o período de 30 de julho a 8 de agosto de 2027. Programação completa a divulgar mais perto da data."
+  source_url: https://praiaexpresso.com/2026/08/10/francisca-toledo-coordena-festas-da-praia-2027/
+  tags:
+  - live-music
+  - food-drink
+  - outdoor
+
+  id: 696259c8-0fff-463a-abaf-8fb1dee15174
+- date: 2027-11-13
+  locality: angra
+  name: "Concerto: Angra Convida – Alcoolémia – 35 anos – Não Há Tretas"
+  name_en: "Concert: Angra Convida – Alcoolémia – 35 Years – Não Há Tretas"
+  venue: Centro Cultural e de Congressos de Angra do Heroísmo
+  address: "Canada Nova, Santa Luzia, 9700-178 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=CCCAH+Angra+do+Hero%C3%ADsmo
+  time: "21:30"
+  description: "Portuguese rock band Alcoolémia celebrate 35 years with their Tour 2027 concert at CCCAH. Tickets available online via Ticketline, at Angra City Hall (Mon–Fri 08:30–16:00), and at the CCCAH box office (Thu–Mon, 1h30 before events)."
+  description_pt: "Os Alcoolémia celebram 35 anos de carreira com a Tour 2027 no CCCAH. Bilhetes à venda na Ticketline, na Câmara Municipal (seg–sex 08h30–16h00) e na bilheteira do CCCAH (qui–seg, 1h30 antes de cada iniciativa)."
+  source_url: https://angradoheroismo.pt/evento/concerto-angra-convida-alcoolemia/
+  tags:
+  - live-music
+  id: c2ffb0e3-e2a8-4029-bd34-64c68e9e2b1e
+
+- date: 2026-12-26
+  locality: angra
+  name: "After Xmas — Pedro Alves & DJ Victor"
+  name_en: "After Xmas — Pedro Alves & DJ Victor"
+  venue: Twins Club
+  address: "Rua Diogo de Teive 54, 9700-065 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Twins+Club+Angra+do+Hero%C3%ADsmo
+  description: "Saturday club night at Twins The Club featuring special guest Pedro Alves and DJ Victor. Entry: €10 men / €5 women. Note: the poster states no minimum consumption while the Instagram caption states mandatory minimum consumption — confirm at the door."
+  description_pt: "Noite de sábado na Twins The Club com o convidado especial Pedro Alves e DJ Victor. Entradas: 10 € homens / 5 € mulheres. Nota: o cartaz indica sem consumo obrigatório enquanto a legenda do Instagram refere consumo obrigatório — confirmar à porta."
+  price: "€10 men / €5 women"
+  source_url: https://www.instagram.com/p/DhT_Io3IyLD/
+  instagram: https://www.instagram.com/p/DhT_Io3IyLD/
+  tags:
+  - nightlife
+  - live-music
+  id: 2a03e459-b63d-4e7a-adb3-a7b6f774d47a
+
+# Cine-Clube da Ilha Terceira — O Cinema da Minha Vida (2027, 1.ª Temporada)
+# Posted 2026-12-25: https://www.instagram.com/p/DhYRFoTMkuJ/
+- date: 2027-01-10
+  locality: angra
+  name: "O Cinema da Minha Vida: A Comédia Francesa"
+  name_en: "O Cinema da Minha Vida: A Comédia Francesa"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Opening screening of Cine-Clube da Ilha Terceira’s 2027 Season 1. «A Comédia Francesa» (Martin Darondeau & Bertrand Usclat, comedy, 2026, M/12, 75 min; French audio, Portuguese subtitles). Entry: free under 18, €1.50 members, €3.00 non-members."
+  description_pt: "Sessão de abertura da 1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «A Comédia Francesa» (Martin Darondeau e Bertrand Usclat, comédia, 2026, M/12, 75 min; VO: francês, legendado em português). Entrada: livre menores de 18 anos, 1,50 € sócios, 3,00 € não sócios."
+  price: "€3.00 (€1.50 members, free <18)"
+  source_url: https://www.instagram.com/p/DhYeW3esDWI/
+  instagram: https://www.instagram.com/p/DhYeW3esDWI/
+  tags:
+  - cinema
+
+  id: 77ef8f77-7ee8-4b08-87af-4fe72b73e9d1
+- date: 2027-01-24
+  locality: angra
+  name: "O Cinema da Minha Vida: Congo Boy"
+  name_en: "O Cinema da Minha Vida: Congo Boy"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «Congo Boy» (Rafiki Fariala, drama, 2026, M/12, 95 min; Sango & French audio, Portuguese subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «Congo Boy» (Rafiki Fariala, drama, 2026, M/12, 95 min; VO: sango e francês, legendado em português)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+
+  id: 82a6143e-3ecb-4604-be30-f3924e83b818
+- date: 2027-01-31
+  locality: angra
+  name: "O Cinema da Minha Vida: The Loneliest Man in Town"
+  name_en: "O Cinema da Minha Vida: The Loneliest Man in Town"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «The Loneliest Man in Town» (Tizza Covi & Rainer Frimmel, drama/comedy, 2026, M/14, 86 min; German audio, Portuguese subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «The Loneliest Man in Town» (Tizza Covi e Rainer Frimmel, drama/comédia, 2026, M/14, 86 min; VO: alemão, legendado em português)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+
+  id: 8c0dcedf-593d-47f9-84c2-59fa7a7b1130
+- date: 2027-02-14
+  locality: angra
+  name: "O Cinema da Minha Vida: Confidente"
+  name_en: "O Cinema da Minha Vida: Confidente"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «Confidente» (Çağla Zencirci & Guillaume Giovanetti, drama, 2025, M/16, 76 min; Turkish audio, Portuguese subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «Confidente» (Çağla Zencirci e Guillaume Giovanetti, drama, 2025, M/16, 76 min; VO: turco, legendado em português)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+
+  id: 93ffe35d-18a2-4687-807d-43962b50b39e
+- date: 2027-02-21
+  locality: angra
+  name: "O Cinema da Minha Vida: Little Trouble Girls"
+  name_en: "O Cinema da Minha Vida: Little Trouble Girls"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «Little Trouble Girls» (Urška Djukić, drama, 2025, M/12, 89 min; German, French & English audio, Portuguese subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «Little Trouble Girls» (Urška Djukić, drama, 2025, M/12, 89 min; VO: alemão, francês e inglês, legendado em português)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+
+  id: cbc79e9b-7300-42a2-b12f-2c469b27f15a
+- date: 2027-02-28
+  locality: angra
+  name: "O Cinema da Minha Vida: Crash - 30.º Aniversário"
+  name_en: "O Cinema da Minha Vida: Crash - 30th Anniversary"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «Crash - 30.º Aniversário» (David Cronenberg, drama, 2026 reissue, M/18, 100 min; English audio, Portuguese subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «Crash - 30.º Aniversário» (David Cronenberg, drama, 2026 reposição, M/18, 100 min; VO: inglês, legendado em português)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+
+  id: bd94af57-6253-486f-84cc-3883e4de190b
+- date: 2027-03-07
+  locality: angra
+  name: "O Cinema da Minha Vida: Os Christophers"
+  name_en: "O Cinema da Minha Vida: Os Christophers"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «Os Christophers» (Steven Soderbergh, dark comedy, 2025, M/12, 100 min; English audio, Portuguese subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «Os Christophers» (Steven Soderbergh, comédia negra, 2025, M/12, 100 min; VO: inglês, legendado em português)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+
+  id: 029fe19e-19c7-43fa-b10a-5c4c78b5d2fc
+- date: 2027-03-14
+  locality: angra
+  name: "O Cinema da Minha Vida: A Cronologia da Água"
+  name_en: "O Cinema da Minha Vida: A Cronologia da Água"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «A Cronologia da Água» (Kristen Stewart, drama, 2025, M/16, 128 min; English audio, Portuguese subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «A Cronologia da Água» (Kristen Stewart, drama, 2025, M/16, 128 min; VO: inglês, legendado em português)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+
+  id: ef7a9647-9de9-49f5-b9bc-8a018d787f8c
+- date: 2027-03-28
+  locality: angra
+  name: "O Cinema da Minha Vida: Fatherland"
+  name_en: "O Cinema da Minha Vida: Fatherland"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «Fatherland» (Paweł Pawlikowski, drama, 2026, M/12, 82 min; German, English, French & Russian audio, Portuguese subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «Fatherland» (Paweł Pawlikowski, drama, 2026, M/12, 82 min; VO: alemão, inglês, francês e russo, legendado em português)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+
+  id: 1533085f-ba50-473d-a366-78562284d5cd
+- date: 2027-04-11
+  locality: angra
+  name: "O Cinema da Minha Vida: Franz"
+  name_en: "O Cinema da Minha Vida: Franz"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «Franz» (Agnieszka Holland, fiction, 2025, M/16, 127 min; German, Czech, Yiddish, English, French & Japanese audio, Portuguese subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «Franz» (Agnieszka Holland, ficção, 2025, M/16, 127 min; VO: alemão, checo, iídiche, inglês, francês e japonês, legendado em português)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+
+  id: cbe67aad-a095-4bf5-8b64-bfef5fce92ae
+- date: 2027-04-18
+  locality: angra
+  name: "O Cinema da Minha Vida: Naza"
+  name_en: "O Cinema da Minha Vida: Naza"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «Naza» (Yuval Abraham & Rachel Szor, documentary, 2026, M/14, 80 min; Hebrew, English & Arabic audio, Portuguese & English subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «Naza» (Yuval Abraham e Rachel Szor, documentário, 2026, M/14, 80 min; VO: hebraico, inglês e árabe, legendado em português e inglês)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+
+  id: d3e59e8f-42b6-401a-860b-2b0388982137
+- date: 2027-04-25
+  locality: angra
+  name: "O Cinema da Minha Vida: As Águias da República"
+  name_en: "O Cinema da Minha Vida: As Águias da República"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «As Águias da República» (Tarik Saleh, drama, 2025, M/14, 129 min; Arabic audio, Portuguese subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «As Águias da República» (Tarik Saleh, drama, 2025, M/14, 129 min; VO: árabe, legendado em português)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+
+  id: d345b6c0-14cd-4162-8e08-310c97cdf14a
+- date: 2027-05-02
+  locality: angra
+  name: "O Cinema da Minha Vida: Yalda - A Noite do Perdão"
+  name_en: "O Cinema da Minha Vida: Yalda - A Noite do Perdão"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «Yalda - A Noite do Perdão» (Massoud Bakhshi, drama, 2019, M/12, 89 min; Persian audio, Portuguese subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «Yalda - A Noite do Perdão» (Massoud Bakhshi, drama, 2019, M/12, 89 min; VO: persa, legendado em português)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+
+  id: af733edc-411b-4a1f-a4fc-7e55f3860c3a
+- date: 2027-05-09
+  locality: angra
+  name: "O Cinema da Minha Vida: Minotauro"
+  name_en: "O Cinema da Minha Vida: Minotauro"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «Minotauro» (Andrey Zvyagintsev, drama, 2026, M/14, 142 min; Russian audio, Portuguese subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «Minotauro» (Andrey Zvyagintsev, drama, 2026, M/14, 142 min; VO: russo, legendado em português)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+
+  id: 6c2d32c5-1dae-4c69-9722-f73d75a2ca60
+- date: 2027-05-16
+  locality: angra
+  name: "O Cinema da Minha Vida: Os Miseráveis: A História de Jean Valjean"
+  name_en: "O Cinema da Minha Vida: Os Miseráveis: A História de Jean Valjean"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas 52, 9700-026 Angra do Heroísmo"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio+dos+Artistas+Angra+do+Hero%C3%ADsmo
+  time: "18:00"
+  description: "Cine-Clube da Ilha Terceira 2027 Season 1. «Os Miseráveis: A História de Jean Valjean» (Éric Besnard, drama, 2025, M/12, 98 min; French audio, Portuguese subtitles)."
+  description_pt: "1.ª temporada de 2027 do Cine-Clube da Ilha Terceira. «Os Miseráveis: A História de Jean Valjean» (Éric Besnard, drama, 2025, M/12, 98 min; VO: francês, legendado em português)."
+  source_url: https://www.instagram.com/p/DhYRFoTMkuJ/
+  instagram: https://www.instagram.com/p/DhYRFoTMkuJ/
+  tags:
+  - cinema
+  id: 70c7d4b2-3e40-4b58-936f-0acff866bdef

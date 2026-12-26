@@ -114,14 +114,34 @@ def _split_category_label(name: str) -> tuple[str | None, str]:
     return None, _words(normalize_name(name))
 
 
+# Common film edition / dubbing suffixes that Ticketline and CMAH disagree on
+# ("Cinema: Angry Birds 3 (VP)" vs "ANGRY BIRDS 3: O FILME (VERSÃO PORTUGUESA)").
+# Note: `_split_category_label` strips punctuation via `_words()`, so match
+# word-bounded phrases without requiring parentheses or colons.
+_FILM_NOISE_RE = re.compile(
+    r"\b(?:vp|vo|versao\s+portuguesa|versao\s+original|o\s+filme|2d|3d|dob|leg)\b",
+    re.IGNORECASE,
+)
+
+
+def _strip_film_noise(text: str) -> str:
+    return _words(_FILM_NOISE_RE.sub(" ", text))
+
+
 def same_title(a_name: str, b_name: str) -> bool:
     """Return True if two titles are equal once case, accents and punctuation are ignored.
 
     A leading event-type label is ignored on one side or both, but two
     different labels ("Concerto: X", "Cinema: X") are different titles.
+    Common film edition/dubbing noise is ignored when comparing titles.
     """
     (a_label, a_core), (b_label, b_core) = _split_category_label(a_name), _split_category_label(b_name)
-    return bool(a_core) and a_core == b_core and (a_label is None or b_label is None or a_label == b_label)
+    if a_label is not None and b_label is not None and a_label != b_label:
+        return False
+    if bool(a_core) and a_core == b_core:
+        return True
+    a_film, b_film = _strip_film_noise(a_core), _strip_film_noise(b_core)
+    return bool(a_film) and a_film == b_film
 
 
 def is_contained_title(a_name: str, b_name: str, minimum: int = 3) -> bool:

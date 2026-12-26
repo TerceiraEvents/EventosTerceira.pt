@@ -112,9 +112,9 @@ if File.exist?(special_path)
   title_rule = css.match(/\.event-summary \.event-name a\s*\{([^}]+)\}/m)
   title_height = title_rule && title_rule[1].match(/min-height:\s*(\d+)px/)
   err(errors, '/special/: primary title link requires a 44px normal-flow target') unless title_height && title_height[1].to_i >= 44 && title_rule[1].match?(/display:\s*(?:block|flex)/)
-  exhibition_marker = 'data-event-kind="exhibition"'
-  if special_html.include?(exhibition_marker) && special_html.include?("Milestones of Autonomy: from the Administrative Board to the First Regional Government")
-    en_start = special_html.index(exhibition_marker)
+  marcos_marker = 'data-event-id="5e8e1bc9-514b-41b1-99bb-88405ec4cc71"'
+  if special_html.include?(marcos_marker) && special_html.include?("Milestones of Autonomy: from the Administrative Board to the First Regional Government")
+    en_start = special_html.index(marcos_marker)
     en_end = special_html.index('<script type="application/ld+json">', en_start)
     card = special_html[en_start...en_end]
     # The include renders different English statuses depending on the build
@@ -171,8 +171,9 @@ end
 pt_special_path = "#{SITE}/pt/special/index.html"
 if File.exist?(pt_special_path)
   pt_html = File.read(pt_special_path)
-  if pt_html.include?('data-event-kind="exhibition"') && pt_html.include?("Milestones of Autonomy: from the Administrative Board to the First Regional Government")
-    start = pt_html.index('data-event-kind="exhibition"')
+  marcos_marker = 'data-event-id="5e8e1bc9-514b-41b1-99bb-88405ec4cc71"'
+  if pt_html.include?(marcos_marker) && pt_html.include?("Milestones of Autonomy: from the Administrative Board to the First Regional Government")
+    start = pt_html.index(marcos_marker)
     finish = pt_html.index('<script type="application/ld+json">', start)
     err(errors, "/pt/special/: Marcos exhibition missing its Portuguese status") unless pt_html[start...finish].include?("Exposição até 31 de dezembro")
   end
