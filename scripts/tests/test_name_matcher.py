@@ -23,6 +23,8 @@ class NameMatcherTests(unittest.TestCase):
             ("STREET FIGHTER", "Cinema: Street Fighter"),
             ("A ILHA ESQUECIDA", "Cinema: A Ilha Esquecida"),
             ("Aurora", "Concerto: Aurora"),
+            ("ANGRY BIRDS 3: O FILME (VERSÃO PORTUGUESA)", "Cinema: Angry Birds 3 (VP)"),
+            ("MUFASA (2D)", "Cinema: Mufasa (3D)"),
         )
         for bare, labelled in cases:
             with self.subTest(bare=bare, labelled=labelled):
@@ -34,6 +36,7 @@ class NameMatcherTests(unittest.TestCase):
             ("CLAYFACE", "Cinema: Street Fighter"),
             ("Cinema: Verity", "Cinema: Clayface"),
             ("Romance", "Cinema: Romance à Italiana"),
+            ("ANGRY BIRDS 2: O FILME (VERSÃO PORTUGUESA)", "Cinema: Angry Birds 3 (VP)"),
         )
         for first, second in cases:
             with self.subTest(first=first, second=second):

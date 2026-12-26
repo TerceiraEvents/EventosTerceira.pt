@@ -38,8 +38,8 @@ lang_alt: /resources/
 <div class="venue-card">
   <h3>byA&ccedil;ores &mdash; Agenda da Terceira</h3>
   <div class="venue-regulars">
-    <p>Fonte secundária de descoberta para festas, música, eventos comunitários e exposições. A página portuguesa da Terceira apresentava listagens atuais a 4 de setembro de 2026, ao contrário da versão inglesa anteriormente consultada. Confirma datas e locais junto da organização original. O antigo endereço Agenda&ccedil;ores redireciona para aqui.</p>
-    <p><a href="https://byacores.com/terceira/">byacores.com/terceira</a></p>
+    <p>Fonte secundária de descoberta para festas, música, eventos comunitários e exposições. A agenda estruturada da ilha (<a href="https://byacores.com/agenda/terceira/">byacores.com/agenda/terceira</a>) apresenta listagens datadas juntamente com a página portuguesa da Terceira. Confirma datas e locais junto da organização original. O antigo endereço Agenda&ccedil;ores redireciona para aqui.</p>
+    <p><a href="https://byacores.com/agenda/terceira/">Agenda estruturada</a> &middot; <a href="https://byacores.com/terceira/">byacores.com/terceira</a></p>
   </div>
 </div>
 
@@ -108,10 +108,18 @@ lang_alt: /resources/
 </div>
 
 <div class="venue-card">
-  <h3>Ticketline, Eventbrite e Shotgun</h3>
+  <h3>Ticketline, MEO Blueticket, Eventbrite e Shotgun</h3>
   <div class="venue-regulars">
-    <p>Bilheteiras e listagens das organizações para espetáculos em digressão, oficinas, festivais e artes independentes. Na Ticketline, confirma com cuidado a data e o local da Terceira quando uma página reúne várias cidades.</p>
-    <p><a href="https://ticketline.sapo.pt/">Ticketline</a> &middot; <a href="https://www.eventbrite.pt/d/portugal--terceira/events/">Eventbrite</a> &middot; <a href="https://shotgun.live/">Shotgun</a></p>
+    <p>Bilheteiras e listagens das organizações para espetáculos em digressão, oficinas, festivais e artes independentes. O Auditório do Ramo Grande vende bilhetes dos Concertos Únicos através da MEO Blueticket. Na Ticketline, confirma com cuidado a data e o local da Terceira quando uma página reúne várias cidades.</p>
+    <p><a href="https://ticketline.sapo.pt/">Ticketline</a> &middot; <a href="https://blueticket.meo.pt/">MEO Blueticket</a> &middot; <a href="https://www.eventbrite.pt/d/portugal--terceira/events/">Eventbrite</a> &middot; <a href="https://shotgun.live/">Shotgun</a></p>
+  </div>
+</div>
+
+<div class="venue-card">
+  <h3>Calendários Desportivos e Comunitários</h3>
+  <div class="venue-regulars">
+    <p>Agendas oficiais de competição e da comunidade para basquetebol na Terceira (Pavilhão Municipal de Angra), corridas de estrada, torneios de golfe e eventos diocesanos. Confirma sempre horários locais e inscrições na página da organização.</p>
+    <p><a href="https://www.fpb.pt/recinto/9197/">FPB (Pavilhão Municipal)</a> &middot; <a href="https://app.fpacompeticoes.pt/">FPA Competições</a> &middot; <a href="https://terceiragolf.com/atividade-desportiva/">Clube de Golfe da Ilha Terceira</a> &middot; <a href="https://www.diocesedeangra.pt/agenda/">Diocese de Angra</a></p>
   </div>
 </div>
 
@@ -163,7 +171,7 @@ lang_alt: /resources/
       <li><a href="https://www.instagram.com/sala.319/">@sala.319</a> &mdash; Sala 319</li>
       <li><a href="https://www.instagram.com/havannaangra/">@havannaangra</a> &middot; <a href="https://www.facebook.com/p/Havanna-Terceira-100059128671983/">Facebook</a> &mdash; Havanna Club</li>
       <li><a href="https://www.instagram.com/livraria_lardocelivro/">@livraria_lardocelivro</a> &middot; <a href="https://www.facebook.com/livrarialardocelivro/">Facebook</a> &mdash; Lar Doce Livro</li>
-      <li><a href="https://www.instagram.com/cineclubedailhaterceira/">@cineclubedailhaterceira</a> &middot; <a href="https://www.facebook.com/cineclubeilhaterceira">Facebook</a> &mdash; Cine-Clube da Ilha Terceira</li>
+      <li><a href="https://www.instagram.com/cineclubedailhaterceira/">@cineclubedailhaterceira</a> &middot; <a href="https://www.facebook.com/cineclubeilhaterceira">Facebook</a> &middot; <a href="https://www.cineclubeilhaterceira.eu/">Site</a> &mdash; Cine-Clube da Ilha Terceira</li>
       <li><a href="https://www.instagram.com/sabores_dahort_a/">@sabores_dahort_a</a> &mdash; Sabores da Horta</li>
       <li><a href="https://www.instagram.com/amit.academiamusical/">@amit.academiamusical</a> &mdash; AMIT / Academia Musical da Ilha Terceira</li>
       <li><a href="https://www.instagram.com/espacoamit/">@espacoamit</a> &middot; <a href="https://www.instagram.com/cjazzamit/">@cjazzamit</a> &mdash; espaço de eventos da AMIT e curso de jazz</li>

@@ -222,11 +222,20 @@ def main() -> int:
         return 0
 
     existing = load_existing_yaml(args.yaml_path)
-    date_to_names, source_uids = build_dedup_index(existing)
+    date_to_names, _source_uids = build_dedup_index(existing)
+    # CMAH occasionally reuses a WordPress event ID for a later edition on a
+    # different date (observed with post 1546: 2026-10-17 and 2027-11-13). Match
+    # a source_uid only when the stored event is within 30 days of the feed date.
+    uid_dates: dict[str, list[dt.date]] = {}
+    for ev in existing:
+        sid = ev.get("source_uid")
+        ev_date = ev.get("date")
+        if sid and isinstance(ev_date, dt.date):
+            uid_dates.setdefault(str(sid), []).append(ev_date)
     logger.info(
         "loaded %d existing events (%d with source_uid)",
         len(existing),
-        len(source_uids),
+        len(uid_dates),
     )
 
     today = dt.date.today()
@@ -249,7 +258,7 @@ def main() -> int:
             if date < today or date > lookahead:
                 skipped_window += 1
                 continue
-            if uid and uid in source_uids:
+            if uid and any(abs((d - date).days) <= 30 for d in uid_dates.get(uid, ())):
                 skipped_dedup += 1
                 continue
             if matches_existing(summary, date, date_to_names):

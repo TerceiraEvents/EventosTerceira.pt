@@ -50,6 +50,33 @@ from ingest_translate import translate_events
 
 BASE_URL = "https://www.ticketline.pt"
 LISTING_URL = f"{BASE_URL}/pesquisa?district=29"  # Ilha Terceira
+# Ticketline omits district=29 on several CCCAH / Angra listings, so default
+# discovery unions the district page with municipality and venue queries and
+# filters non-district results through `is_terceira_event`.
+DEFAULT_LISTING_URLS = (
+    LISTING_URL,
+    f"{BASE_URL}/pesquisa?query=Angra+do+Heroismo",
+    f"{BASE_URL}/pesquisa?query=Praia+da+Vitoria",
+    f"{BASE_URL}/pesquisa?query=CCCAH",
+    f"{BASE_URL}/pesquisa?query=Teatro+Angrense",
+    f"{BASE_URL}/pesquisa?query=Ramo+Grande",
+)
+TERCEIRA_LOCATION_RE = re.compile(
+    r"\b(?:"
+    r"angra\s+do\s+hero[ií]smo|"
+    r"praia\s+da\s+vit[oó]ria|"
+    r"ilha\s+terceira|"
+    r"c\.?\s*c\.?\s*c\.?\s*(?:de\s+)?angra|"
+    r"centro\s+cultural\s+e\s+de\s+congressos\s+de\s+angra|"
+    r"teatro\s+angrense|"
+    r"ramo\s+grande|"
+    r"biscoitos|"
+    r"lajes|"
+    r"pra[cç]a\s+de\s+to[iu]ros\s+(?:da\s+)?ilha\s+terceira|"
+    r"parque\s+multissetorial\s+da\s+ilha\s+terceira"
+    r")\b",
+    re.IGNORECASE,
+)
 
 # Ticketline's WAF redirects any request whose User-Agent identifies as a
 # bot (even our honest TerceiraEventsBot/1.0) to /404, returning infinite
@@ -101,7 +128,7 @@ def _fetch_html(url: str, timeout: int = 30) -> str:
 
 
 def fetch_listing_urls(listing_url: str = LISTING_URL) -> list[str]:
-    """Fetch the district listing page and return the set of /evento/ URLs."""
+    """Fetch a listing page and return the ordered unique /evento/ URLs."""
     html = _fetch_html(listing_url)
     seen: set[str] = set()
     urls: list[str] = []
@@ -112,6 +139,44 @@ def fetch_listing_urls(listing_url: str = LISTING_URL) -> list[str]:
         seen.add(path)
         urls.append(urllib.parse.urljoin(BASE_URL, path))
     return urls
+
+
+def fetch_all_listing_urls(
+    listing_urls: list[str] | tuple[str, ...] = DEFAULT_LISTING_URLS,
+) -> tuple[list[tuple[str, bool]], int]:
+    """Fetch multiple Ticketline listing pages and deduplicate event URLs.
+
+    Returns ``(entries, failed_count)`` where each entry is
+    ``(event_url, from_district_listing)``. If a query URL matches an event
+    already seen on the district listing, ``from_district_listing`` stays True.
+    """
+    seen: dict[str, bool] = {}
+    failed = 0
+    for listing_url in listing_urls:
+        is_district = "district=29" in listing_url
+        try:
+            found = fetch_listing_urls(listing_url)
+        except Exception as e:  # noqa: BLE001
+            failed += 1
+            logger.warning(
+                "failed to fetch Ticketline listing %s: %s — continuing",
+                listing_url,
+                e,
+            )
+            continue
+        logger.info("found %d event URLs on %s", len(found), listing_url)
+        for url in found:
+            seen[url] = seen.get(url, False) or is_district
+    return list(seen.items()), failed
+
+
+def is_terceira_event(event: dict) -> bool:
+    """Return True when venue, address, or description places the event on Terceira."""
+    haystack = " ".join(
+        str(event.get(field) or "")
+        for field in ("venue", "address", "name", "description")
+    )
+    return bool(TERCEIRA_LOCATION_RE.search(haystack))
 
 
 # ---------------------------------------------------------------------------
@@ -266,8 +331,8 @@ def main() -> int:
     )
     parser.add_argument(
         "--listing-url",
-        default=LISTING_URL,
-        help="Ticketline district listing URL (default: %(default)s)",
+        default=None,
+        help="Override with a single Ticketline listing URL (default: district=29 plus Terceira venue/city queries)",
     )
     parser.add_argument(
         "--yaml-path",
@@ -283,19 +348,18 @@ def main() -> int:
         format="%(levelname)s %(message)s",
     )
 
-    try:
-        event_urls = fetch_listing_urls(args.listing_url)
-    except Exception as e:  # noqa: BLE001
-        logger.warning(
-            "failed to fetch Ticketline listing %s: %s — exiting cleanly",
-            args.listing_url,
-            e,
-        )
+    listing_targets = (args.listing_url,) if args.listing_url else DEFAULT_LISTING_URLS
+    event_entries, failed_listings = fetch_all_listing_urls(listing_targets)
+    if not event_entries:
+        if failed_listings == len(listing_targets):
+            logger.warning("all Ticketline listing fetches failed — exiting cleanly")
         return 0
-    logger.info("found %d event URLs on %s", len(event_urls), args.listing_url)
-
-    if not event_urls:
-        return 0
+    logger.info(
+        "collected %d unique event URLs across %d listing(s) (%d failed)",
+        len(event_entries),
+        len(listing_targets),
+        failed_listings,
+    )
 
     existing = load_existing_yaml(args.yaml_path)
     date_to_names, source_uids = build_dedup_index(existing)
@@ -312,8 +376,9 @@ def main() -> int:
     skipped_dedup = 0
     skipped_window = 0
     skipped_parse = 0
+    skipped_location = 0
 
-    for url in event_urls:
+    for url, from_district in event_entries:
         # Fast-path dedup: skip the detail fetch if the URL's event id is
         # already present in source_uids. Saves HTTP round-trips on re-runs.
         m = EVENT_ID_RE.search(url)
@@ -336,6 +401,11 @@ def main() -> int:
             logger.warning("could not parse %s — skipping", url)
             continue
 
+        if not from_district and not is_terceira_event(event):
+            skipped_location += 1
+            logger.info("skipping non-Terceira query match: %s (%s)", event["name"], event["venue"])
+            continue
+
         if event["date"] < today or event["date"] > lookahead:
             skipped_window += 1
             continue
@@ -349,10 +419,11 @@ def main() -> int:
         candidates.append(event)
 
     logger.info(
-        "found %d new candidate events (skipped %d dedup, %d out-of-window, %d parse failures)",
+        "found %d new candidate events (skipped %d dedup, %d out-of-window, %d non-Terceira, %d parse failures)",
         len(candidates),
         skipped_dedup,
         skipped_window,
+        skipped_location,
         skipped_parse,
     )
 

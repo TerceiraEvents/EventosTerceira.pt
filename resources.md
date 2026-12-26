@@ -36,8 +36,8 @@ lang_alt: /pt/resources/
 <div class="venue-card">
   <h3>byA&ccedil;ores &mdash; Terceira Agenda</h3>
   <div class="venue-regulars">
-    <p>Secondary discovery source for festivals, music, community events, and exhibitions. The Portuguese Terceira page showed current listings on 4 September 2026, unlike the previously checked English route. Confirm dates and venues with the original organizer. The former Agenda&ccedil;ores address redirects here.</p>
-    <p><a href="https://byacores.com/terceira/">byacores.com/terceira</a></p>
+    <p>Secondary discovery source for festivals, music, community events, and exhibitions. The structured island agenda (<a href="https://byacores.com/agenda/terceira/">byacores.com/agenda/terceira</a>) exposes dated upcoming listings alongside the Portuguese island hub. Confirm dates and venues with the original organizer. The former Agenda&ccedil;ores address redirects here.</p>
+    <p><a href="https://byacores.com/agenda/terceira/">Structured agenda</a> &middot; <a href="https://byacores.com/terceira/">byacores.com/terceira</a></p>
   </div>
 </div>
 
@@ -106,10 +106,18 @@ lang_alt: /pt/resources/
 </div>
 
 <div class="venue-card">
-  <h3>Ticketline, Eventbrite, and Shotgun</h3>
+  <h3>Ticketline, MEO Blueticket, Eventbrite, and Shotgun</h3>
   <div class="venue-regulars">
-    <p>Ticket and organizer listings for touring shows, workshops, festivals, and independent arts. On Ticketline, verify the Terceira date and venue carefully when one page contains several cities.</p>
-    <p><a href="https://ticketline.sapo.pt/">Ticketline</a> &middot; <a href="https://www.eventbrite.pt/d/portugal--terceira/events/">Eventbrite</a> &middot; <a href="https://shotgun.live/">Shotgun</a></p>
+    <p>Ticket and organizer listings for touring shows, workshops, festivals, and independent arts. Audit&oacute;rio do Ramo Grande sells Concertos &Uacute;nicos tickets through MEO Blueticket. On Ticketline, verify the Terceira date and venue carefully when one page contains several cities.</p>
+    <p><a href="https://ticketline.sapo.pt/">Ticketline</a> &middot; <a href="https://blueticket.meo.pt/">MEO Blueticket</a> &middot; <a href="https://www.eventbrite.pt/d/portugal--terceira/events/">Eventbrite</a> &middot; <a href="https://shotgun.live/">Shotgun</a></p>
+  </div>
+</div>
+
+<div class="venue-card">
+  <h3>Sports &amp; Community Calendars</h3>
+  <div class="venue-regulars">
+    <p>First-party competition and community schedules covering Terceira basketball (Pavilh&atilde;o Municipal de Angra), road races, golf circuits, and diocesan events. Always confirm local start times and registration rules on the organizer page.</p>
+    <p><a href="https://www.fpb.pt/recinto/9197/">FPB (Pavilh&atilde;o Municipal)</a> &middot; <a href="https://app.fpacompeticoes.pt/">FPA Competi&ccedil;&otilde;es</a> &middot; <a href="https://terceiragolf.com/atividade-desportiva/">Clube de Golfe da Ilha Terceira</a> &middot; <a href="https://www.diocesedeangra.pt/agenda/">Diocese de Angra</a></p>
   </div>
 </div>
 
@@ -161,7 +169,7 @@ lang_alt: /pt/resources/
       <li><a href="https://www.instagram.com/sala.319/">@sala.319</a> &mdash; Sala 319</li>
       <li><a href="https://www.instagram.com/havannaangra/">@havannaangra</a> &middot; <a href="https://www.facebook.com/p/Havanna-Terceira-100059128671983/">Facebook</a> &mdash; Havanna Club</li>
       <li><a href="https://www.instagram.com/livraria_lardocelivro/">@livraria_lardocelivro</a> &middot; <a href="https://www.facebook.com/livrarialardocelivro/">Facebook</a> &mdash; Lar Doce Livro</li>
-      <li><a href="https://www.instagram.com/cineclubedailhaterceira/">@cineclubedailhaterceira</a> &middot; <a href="https://www.facebook.com/cineclubeilhaterceira">Facebook</a> &mdash; Cine-Clube da Ilha Terceira</li>
+      <li><a href="https://www.instagram.com/cineclubedailhaterceira/">@cineclubedailhaterceira</a> &middot; <a href="https://www.facebook.com/cineclubeilhaterceira">Facebook</a> &middot; <a href="https://www.cineclubeilhaterceira.eu/">Website</a> &mdash; Cine-Clube da Ilha Terceira</li>
       <li><a href="https://www.instagram.com/sabores_dahort_a/">@sabores_dahort_a</a> &mdash; Sabores da Horta</li>
       <li><a href="https://www.instagram.com/amit.academiamusical/">@amit.academiamusical</a> &mdash; AMIT / Academia Musical da Ilha Terceira</li>
       <li><a href="https://www.instagram.com/espacoamit/">@espacoamit</a> &middot; <a href="https://www.instagram.com/cjazzamit/">@cjazzamit</a> &mdash; AMIT event space and jazz course</li>

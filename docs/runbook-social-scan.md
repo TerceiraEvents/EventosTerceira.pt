@@ -3,7 +3,7 @@
 > **Purpose:** Find and verify Terceira events across official calendars, organizer websites, search, Instagram, and Facebook, then update the data through a PR.
 > **Cadence:** Run once a week (or whenever you notice the upcoming-events list is getting thin).
 > **Time required:** ~30–60 minutes depending on how active venues have been.
-> The [16 December 2026 public scan](audit-2026-12-16.md) records which sources were visible and where access stopped.
+> The [26 December 2026 deep scan](audit-2026-12-26.md) records the latest additions, ingester fixes, newly qualified sources, and access limits.
 
 ---
 
@@ -47,19 +47,22 @@ Use this as a maintained starting list for Angra and Praia scans. It is not a gu
 | Casa Museu Vitorino Nemésio / Biblioteca Municipal Silvestre Ribeiro | Praia | Check CMPV and Agenda Praia Cultural directly. |
 | Cultura Açores (`culturacores.azores.gov.pt/agenda/`) | All islands | Current official culture agenda, readable in Chrome. Select Terceira and an overlapping date range, then read every results page. Its 2026-10-10 search returned 36 records on 4 pages, including ongoing exhibitions. Publications and virtual tours are not physical events. |
 | What's On Azores | All islands | The public website data query was readable on 2026-10-10. Paginate every advertised page, require an explicit Terceira reference, and use Portuguese displayed dates rather than administrative CMS timestamps. |
-| byAçores Terceira agenda | Terceira | Discovery-only cross-check. The Portuguese `/terceira/` page showed September/October 2026 listings in a browser on 2026-09-04; the previously checked English route appeared stale. Check the exact route and year, then follow original sources. `agendacores.pt` redirects here. |
+| byAçores Terceira agenda | Terceira | Discovery-only cross-check. Prefer the structured island agenda (`byacores.com/agenda/terceira/`, 35 listings observed 2026-12-26) over the hub page; confirm dates and venues with original sources (it echoed the stale 26 Dec São Silvestre date). `agendacores.pt` redirects here. |
 | AIR Centre (`aircentre.org/pt/events`) | Regional/international | Primary source for citizen science and marine activities. Inspect event location and registration eligibility; the Terceira headquarters address does not make every event local. |
 | Montanheiros (`montanheiros.com/category/agenda/`) | Terceira | First-party nature, volunteering and club programme. Read dated SOS Cagarro locations and meeting/departure times; check training eligibility and booking-page date conflicts. |
 | Azores Bravos Trail (`azoresbravostrail.com`) | Terceira | Primary organizer programme for races and walking. Check the current edition, actual start locations, and registration deadlines, not just a tourism summary. |
 | Clube de Golfe da Ilha Terceira (`terceiragolf.com/atividade-desportiva/`) | Terceira | First-party sporting calendar. Read the full dated table, including individual and pairs competitions beyond the 90-day social-post window. |
 | Festing (`festingapp.com/en/events`) | Portugal/all islands | Secondary discovery source with current local listings. Use browser pagination and place search, then follow organizer links; do not treat all results as Terceira events. |
 | PortugalEvents.eu | Portugal/all islands | Secondary discovery lead source. Filter by Terceira and follow the organizer or public-institution page before publishing. It can surface workshops omitted by the automated feeds. |
-| Ticketline | Angra + Praia | Useful for paid shows. Multi-session event pages can be assigned the wrong city/date by the current parser, so verify the Terceira session manually before adding it. |
+| Ticketline | Angra + Praia | Useful for paid shows. `ingest_ticketline.py` now unions `district=29` with Angra/Praia/venue queries because Ticketline omits `district=29` on several CCCAH listings. Verify multi-city pages manually. |
+| MEO Blueticket (`blueticket.meo.pt`) | Praia | Primary online seller for *Concertos Únicos* at Auditório do Ramo Grande; automated requests may hit Queue-it. |
+| FPB (`fpb.pt/recinto/9197/`) / FPA Competições (`app.fpacompeticoes.pt`) | Angra / Terceira | First-party basketball fixtures (Pavilhão Municipal de Angra) and road/track athletics calendar. Confirm local times on the organizer page. |
+| Diocese de Angra (`diocesedeangra.pt/agenda/`) | All islands | Community, parish, and diocesan calendar; filter to Terceira events. |
 | Songkick + Bandsintown | Angra/Terceira | Secondary music discovery. Bandsintown exposed more current local listings than Songkick on 2026-09-04. Confirm the date and venue with the artist, promoter, or venue. |
 | Eventbrite + Shotgun | Terceira | Discovery for organizer-posted workshops, festivals, and independent arts. Expect bot/rate limits and verify local venue details. |
 | Touradas à corda | Terceira | Covered by `ingest-touradas.yml`. Do not transcribe manually unless the workflow is broken. |
 | Ilha Terceira - Eventos and Eventos Ilha Terceira Facebook groups | Terceira | Community discovery only. Report explicitly when the group feed could not be scanned completely. |
-| Cine-Clube da Ilha Terceira (`@cineclubedailhaterceira`) | Angra | First-party cinema source. Use its season announcement plus the CMAH season page; enter the actual dated screenings rather than a generic every-Sunday recurrence. |
+| Cine-Clube da Ilha Terceira (`@cineclubedailhaterceira`, `cineclubeilhaterceira.eu`) | Angra | First-party cinema source. Use its season announcement poster plus website and CMAH season page; enter the actual dated screenings rather than a generic every-Sunday recurrence. |
 | Sabores da Horta (`@sabores_dahort_a`) | Praia | First-party source for strawberry-picking hours and family activities. Recheck the profile because hours can be seasonal. |
 
 Earlier checks on 2026-09-04 found `@fullrange_rave`, `@auditorioamit`, and the direct Casa do Sal Facebook page unavailable; Agenda da Terceira had not posted a current agenda since February 2026; Explore Terceira was a business directory rather than an event calendar; Songkick had substantially fewer current listings than Bandsintown; the old Cultura Açores domain failed DNS; and the configured Visit Azores endpoint returned 404. These are dated, route-specific observations, not permanent closures. The later browser check recovered a useful Portuguese byAçores route.
@@ -472,8 +475,9 @@ These sources have configured daily GitHub Actions workflows. Configuration or a
 | Source | Workflow file | Latest verified status |
 |---|---|---|
 | CMAH iCal feed | `ingest-cmah.yml` | Live dry-run produced current candidates, but the source contains duplicate records with title/venue variation; manually deduplicate against the full YAML |
-| Ticketline (Angra + Praia) | `ingest-ticketline.yml` | Reachable; the 2026-10-08 dry-run found candidates and parse failures, and multi-session pages still require manual city/date verification |
-| Museu de Angra do Heroísmo | `ingest-museu-angra.yml` | 2026-10-10: dated native archives verified in Chrome; unattended HTTP 403. The tested repair reports degraded status and exits 1 without editing YAML |
+| Ticketline (Angra + Praia) | `ingest-ticketline.yml` | 2026-12-26: `district=29` alone missed 4 CCCAH listings; updated to union municipality/venue queries with `is_terceira_event` filtering |
+| Museu de Angra do Heroísmo | `ingest-museu-angra.yml` | 2026-12-26: direct urllib still HTTP 403 Cloudflare challenge (degraded exit 1); WordPress RSS (`/events/feed/`, `/agenda/feed/`) and pages remain readable via non-challenged fetchers |
+| CMAH iCal feed | `ingest-cmah.yml` | 2026-12-26: fixed `source_uid` date-window check (30 days) so reused WordPress IDs (e.g. `1546@angradoheroismo.pt`) do not suppress next year's edition |
 | Câmara Municipal Praia da Vitória | `ingest-cmpv.yml` | 2026-10-10: repaired adapter reads the real public agenda, all linked pages, details, and calendar IDs; 16 cards and 4 upcoming cultural duplicates in the live dry-run |
 | Whatson Azores (government) | `ingest-whatson-azores.yml` | 2026-10-10: repaired adapter reads all 11 advertised website-data pages; 208 records, 24 Terceira records, 25 sessions; 22 duplicates and 2 candidates before manual reconciliation |
 | Touradas à corda | `ingest-touradas.yml` | Keep as the canonical automated source and spot-check Actions |
