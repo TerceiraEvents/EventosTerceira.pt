@@ -16674,3 +16674,22 @@ Come join us and support our festivities!"
   tags:
   - cinema
   id: 70c7d4b2-3e40-4b58-936f-0acff866bdef
+
+# Auto-ingested from CMAH (2026-12-28)
+- date: 2027-01-10
+  end_date: 2027-05-16
+  name: "O CINEMA DA MINHA VIDA 1.ª temporada 2027"
+  name_en: "O CINEMA DA MINHA VIDA 1st season 2027"
+  venue: Recreio dos Artistas
+  address: "Rua Recreio dos Artistas, Angra do Heroísmo, 9700-026"
+  map_url: https://www.google.com/maps/search/?api=1&query=Recreio%20dos%20Artistas%20Angra%20do%20Hero%C3%ADsmo
+  time: "18:00"
+  description: "«O Cinema da Minha Vida» — 1.ª temporada de 2027 O Cine-Clube da Ilha Terceira apresenta a primeira temporada de 2027 de «O Cinema da Minha Vida», ciclo regular de cinema de autor que reúne filmes de diferentes países, géneros e olhares. Uma programação para descobrir, rever e conversar, pensada para todos os que gostam de cinema — sócios e público em geral."
+  description_en: "«O Cinema da Minha Vida» — 1st season of 2027 Cine-Clube da Ilha Terceira presents the first season of 2027 of «O Cinema da Minha Vida», a regular art-house cinema series bringing together films from different countries, genres and perspectives. A programme to discover, revisit and discuss, designed for everyone who enjoys cinema — members and the general public."
+  source_url: https://angradoheroismo.pt/evento/o-cinema-da-minha-vida-1-a-temporada-2027/
+  source_uid: "2123@angradoheroismo.pt"
+  tags:
+  - cinema
+
+  id: 4f5d76d5-f7f3-49cc-bd69-fb749329e2f9
+  locality: angra
